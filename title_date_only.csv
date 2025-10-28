@@ -1,0 +1,1463 @@
+title,publication_date
+Retrieval-Augmented Generation-based Relation Extraction,11/Jul/2025
+A Systematic Literature Review on RDF Triple Generation from Natural Language Texts,02/Jul/2025
+Towards Explainable Automated Knowledge Engineering with Human-in-the-loop,01/Jul/2025
+LLM4Schema.org: Generating Schema.org Markups with Large Language Models,12/Jun/2025
+ChronoGrapher: Event-centric Knowledge Graph Construction via Informed Graph Traversal,03/Jul/2025
+Transformer-Based Architectures versus Large Language Models in Semantic Event Extraction: Evaluating Strengths and Limitations,23/May/2025
+Algebraic Mapping Operators for Knowledge Graph Generation,28/May/2025
+CaLiGraph: A Knowledge Graph from Wikipedia Categories and Lists,07/Jul/2025
+HiHo: A Hierarchical and Homogenous Subgraph Learning Model for Knowledge Graph Relation Prediction,07/Jul/2025
+The Epistemology of Fine-Grained News Classification,01/Jul/2025
+Testing Prompt Engineering Methods for Knowledge Extraction from Text,05/Sep/2024
+Editorial: Neuro-Symbolic AI and the Semantic Web,17/Jul/2024
+Temporal Relevance for Representing Learning over Temporal Knowledge Graphs,12/Feb/2025
+Editorial: Towards a Global Food Systems Datahub,17/Jul/2024
+Declarative Generation of RDF-star Datasets from Heterogeneous Data,23/Feb/2024
+Using Wikidata Lexemes and Items to Generate Text from Abstract Representations,19/Apr/2024
+The RDF2vec Family of Knowledge Graph Embedding Methods,04/Dec/2023
+A Benchmark Dataset with Knowledge Graph Generation for Industry 4.0 Production Lines,30/May/2023
+LOD4Culture: Easy Exploration of Cultural Heritage Linked Open Data,01/Jun/2023
+Is Neuro-Symbolic AI Meeting its Promises in Natural Language Processing? A Structured Review,20/Oct/2022
+Generation of Training Data for Named Entity Recognition of Artworks,28/Jul/2022
+Typed properties and negative typed properties: dealing with type observations and negative statements in the CIDOC CRM,11/Aug/2022
+Learning SHACL Shapes from Knowledge Graphs,19/Sep/2022
+Digital Humanities on the Semantic Web: Sampo Model and Portal Series,10/Aug/2022
+Using Natural Language Generation to Bootstrap Missing Wikipedia Articles: A Human-centric Perspective,25/Mar/2021
+Using the Semantic Web in Digital Humanities: Shift from Data Publishing to Data-analysis and Serendipitous Knowledge Discovery,19/Dec/2019
+Semantics for Cyber-Physical Systems: A Cross-Domain Perspective,16/Dec/2019
+A More Decentralized Vision for Linked Data,16/Dec/2019
+Are We Better Off With Just One Ontology on the Web?,16/Dec/2019
+"Knowledge Graphs: Construction, Querying and Management",07/Oct/2019
+Automatic Detection of Relation Assertion Errors and Induction of Relation Constraints,02/Apr/2020
+"Neural Language Models for the Multilingual, Transcultural, and Multimodal Semantic Web",16/Dec/2019
+metaphactory: A Platform for Knowledge Graph Management,04/Jun/2019
+Vecsigrafo: Corpus-based Word-Concept Embeddings - Bridging the Statistic-Symbolic Representational Gap in Natural Language Processing,04/Jun/2019
+Extracting Entity-specific Substructures for RDF Graph Embeddings,20/May/2019
+Information Extraction meets the Semantic Web: A Survey,19/Oct/2018
+Extracting common sense knowledge via triple ranking using supervised and unsupervised distributional models,05/Aug/2018
+Evaluating the Quality of the LOD Cloud: An Empirical Investigation,05/Aug/2018
+RDF2Vec: RDF Graph Embeddings and Their Applications,07/Aug/2018
+Weaving a Web of Linked Resources,08/Apr/2018
+GERBIL – Benchmarking Named Entity Recognition and Linking Consistently,13/Nov/2017
+Lessons Learnt from the Named Entity rEcognition and Linking (NEEL) Challenge Series,23/May/2018
+FrameBase: Enabling Integration of Heterogeneous Knowledge,08/Apr/2018
+Discovery of Emerging Design Patterns in Ontologies Using Tree Mining,25/Apr/2017
+Special Issue on Ontology and Linked Data Matching,30/Nov/2016
+Robust Named Entity Disambiguation with Random Walks,15/Mar/2017
+N-ary Relation Extraction for Simultaneous T-Box and A-Box Knowledge Base Augmentation,15/Mar/2017
+Semantic Web Machine Reading with FRED,08/Apr/2018
+"Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective",2025.0
+Building a Knowledge Graph for the History of Vienna with Semantic MediaWiki,2023.0
+Scaling up knowledge graph creation to large and heterogeneous data sources,2023.0
+Functional harmony ontology: Musical harmony analysis with Description Logics,2023.0
+Declarative RDF graph generation from heterogeneous (semi-)structured data: A systematic literature review,2023.0
+A framework for differentially-private knowledge graph embeddings,2022.0
+NLIRE: A Natural Language Inference method for Relation Extraction,2022.0
+Knowledge graph embeddings for dealing with concept drift in machine learning,2021.0
+Schema aware iterative Knowledge Graph completion,2020.0
+Fine-Grained Entity Linking,2020.0
+Benchmarking neural embeddings for link prediction in knowledge graphs under semantic and structural changes,2020.0
+Knowledge graph fact prediction via knowledge-enriched tensor factorization,2019.0
+Tolstoy semanticized: Constructing a digital edition for knowledge discovery,2019.0
+Leopard — A baseline approach to attribute prediction and validation for knowledge graph population,2019.0
+User-centric pattern mining on knowledge graphs: An archaeological case study,2019.0
+Neural Wikipedian: Generating Textual Summaries from Knowledge Base Triples,2018.0
+Machine Translation using Semantic Web Technologies: A Survey,2018.0
+Semantic annotation of natural history collections,2019.0
+A framework for real-time semantic social media analysis,2017.0
+Large-scale structural and textual similarity-based mining of knowledge graph to predict drug–drug interactions,2017.0
+LHD 2.0: A text mining approach to typing entities in knowledge graphs,2016.0
+Building event-centric knowledge graphs from news,2016.0
+Learning the semantics of structured data sources,2016.0
+Contextualized ranking of entity types based on knowledge graphs,2016.0
+Semantic Web in data mining and knowledge discovery: A comprehensive survey,2016.0
+SACI: Sentiment analysis by collective inspection on social media content,2015.0
+Using a suite of ontologies for preserving workflow-centric research objects,2015.0
+The Data Mining OPtimization Ontology,2015.0
+WSMO-Lite and hRESTS: Lightweight semantic annotations for Web services and RESTful APIs,2015.0
+Mining various semantic relationships from unstructured user-generated web data,2015.0
+Web Semantics for Digital Humanities,2020.0
+BERT may help in lexicographic sense delineation,2024.0
+Computational approaches and the epistemology of scholarly editing,2024.0
+Automatic biographical information extraction from local gazetteers with Bi-LSTM-CRF model and BERT,2022.0
+Developing a sentence level fairness metric using word embeddings,2022.0
+From graveyard to graph,2019.0
+Understanding the impact of entity linking on the topology of entity co-occurrence networks for social media analysis,2024.0
+Empower CamemBERT Legal Entity Extraction With LLM Boostraping,2024.0
+Lexicalization Is All You Need: Examining the Impact of Lexical Knowledge in a Compositional QALD System,2024.0
+LLM-Driven Knowledge Extraction in Temporal and Description Logics,2024.0
+FAVEL: Fact Validation Ensemble Learning,2024.0
+A Framework for Evaluating Entity Alignment Impact on Downstream Knowledge Discovery,2024.0
+Scholarly Wikidata: Population and Exploration of Conference Data in Wikidata using LLMs,2024.0
+Contextualizing Entity Representations for Zero-Shot Relation Extraction with Masked Language Models,2024.0
+Human Evaluation of Procedural Knowledge Graph Extraction from Text with Large Language Models,2024.0
+Modelling and Mining Knowledge about Computational Complexity,2024.0
+Generating a Question Answering Dataset about Geographic Changes in a Knowledge Graph,2024.0
+PeGazUs: A knowledge graph based approach to build multiscale historical/perpetual gazetteers,2024.0
+Ontologies Supporting Research-related Information Foraging Using Knowledge Graphs: Literature Survey and Holistic Model Mapping,2020.0
+A Unified Nanopublication Model for Effective and User-Friendly Access to the Elements of Scientific Publishing,2020.0
+Capturing and Querying Uncertainty in RDF Stream Processing,2020.0
+"Systematic analysis of term reuse, term overlap and mapping extracted across agronomy and biodiversity semantic resources",2020.0
+Concept Extraction Using Pointer-Generator Networks,2020.0
+Task-oriented uncertainty evaluation for Linked Data based on Graph interlinks,2020.0
+What2Cite: Unveiling Topics and Citations Dependencies for Scientific Literature Exploration and Recommendation,2020.0
+Mining Latent Features of Knowledge Graphs for Predicting Missing Relations,2020.0
+A Knowledge Graph Enhanced Learner Model to Predict Outcomes of Questions in the Medical Field,2020.0
+ResearchFlow: Understanding the Knowledge Flow between Academia and Industry,2020.0
+Leveraging Large Language Models to Generate a Knowledge Graph for Italian Literary Texts,2024.0
+SwissBritNet: Exploring Swiss-British Relations in Early Modern Times through an RDF-star-based Knowledge Graph,2024.0
+ontoNLP: A Mechanism for Transforming Textual Data into Structured Data,2024.0
+Information Extraction from German Medieval Charters Abstracts,2024.0
+The Application of Large Language Models and Prompt Engineering in the Recognition of Geographic Entities in Ming Shi Lu,2024.0
+Semantic Data Lakes for Knowledge Extraction in the Humanities: A Case Study on Bernard Berenson's Network of Acquaintances,2022.0
+RDF-star-based Digital Edition of Travel Journals,2022.0
+Mining and Modeling Spaces and Places for Literary History as Linked Open Data,2022.0
+Semi-supervised Construction of Domain-specific Knowledge Graphs,2023.0
+Is GPT fit for KGQA? -- Preliminary results,2023.0
+Assessing the impact of Word Embeddings for Relation Prediction: An Empirical Study,2023.0
+Exploring In-Context Learning Capabilities of Foundation Models for Generating Knowledge Graphs from Text,2023.0
+A comprehensive methodology for re-evaluation of Knowledge Graph embedding models,2023.0
+Science and Technology Ontology: A Taxonomy of Emerging Topics,2023.0
+Ont-OCEL: An ontology-based representation for OCEL,2023.0
+Knowledge Graph Generation from Wikipedia in the Age of ChatGPT: Knowledge Extraction or Knowledge Hallucination?,2023.0
+Fine-Tuning vs. Prompting: Evaluating the Knowledge Graph Construction with LLMs,2024.0
+Employing RAG to Create a Conference Knowledge Graph from Text,2024.0
+KGValidator: A Framework for Automatic Validation of Knowledge Graph Construction,2024.0
+Open Knowledge Base Canonicalization: Techniques and Challenges,2024.0
+Leveraging Language Models for Generating Ontologies of Research Topics,2024.0
+Incorporating Type Information Into Zero-Shot Relation Extraction,2024.0
+Towards Harnessing Large Language Models as Autonomous Agents for Semantic Triple Extraction from Unstructured Text,2024.0
+Ontology Engineering with Large Language Models: Unveiling the potential of human-LLM collaboration in the ontology extension process,2025.0
+FrOG: Framework of Open GraphRAG,2025.0
+From Symbols to Semantics: The Convergence of Symbolic AI LLMs and Foundation Models by Knowledge Graphs?,2025.0
+Instruction-Tuned Language Models as Judges for SPARQL Query Correctness in Knowledge Graph Question Answering,2025.0
+SAMM Copilot: Bootstrapping Semantic Models with the Eclipse Semantic Modeling Framework from Domain Data in JSON Using Large Language Models,2025.0
+Natural Language Querying for Humanities Knowledge Graphs: A case study on the GOLEM Knowledge Graph,2025.0
+Curated datasets for literary tourism: a case study in knowledge graph creation,2025.0
+Exploring Prosopographical Information in the Virtual Record Treasury of Ireland's Knowledge Graph for Irish History,2024.0
+"eXtreme Design for Ontological Engineering in the Digital Humanities with Viewsari, a Knowledge Graph of Giorgio Vasari's The Lives",2024.0
+Event causality extraction through external event knowledge learning and polyhedral word embedding,2024.0
+Joint data augmentation and knowledge distillation for few-shot continual relation extraction,2024.0
+An enrichment multi-layer Arabic text classification model based on siblings patterns extraction,2024.0
+Deep mining the textual gold in relation extraction,2024.0
+On the evaluation of the symbolic knowledge extracted from black boxes,2024.0
+Information extraction from historical well records using a large language model,2024.0
+Detecting fake information with knowledge-enhanced AutoPrompt,2024.0
+Stance classification model with knowledge-aware multi-feature attention network,2025.0
+Use of deep learning-based NLP models for full-text data elements extraction for systematic literature review tasks,2025.0
+A term extraction algorithm based on machine learning and comprehensive feature strategy,2023.0
+Enhancing knowledge-aware recommendation with a cross-view contrastive learning,2024.0
+Knowledge Graphs: Opportunities and Challenges,2023.0
+A few-shot learning method based on knowledge graph in large language models,2024.0
+Semantic- and relation-based graph neural network for knowledge graph completion,2024.0
+Aspect based sentiment analysis with instruction tuning and external knowledge enhanced dependency graph,2024.0
+Sentiment knowledge-induced neural network for aspect-level sentiment analysis,2022.0
+A novel technique using graph neural networks and relevance scoring to improve the performance of knowledge graph-based question answering systems,2024.0
+"A semantic driven model for extraction of text using TF-IDF, SFLA and XGBoost",2025.0
+Deep Convolutional Neural Network for Knowledge-Infused Text Classification,2024.0
+Deep neural network-based relation extraction: an overview,2022.0
+Knowledge-aware attentional neural network for review-based movie recommendation with explanations,2022.0
+A knowledge-enhanced interactive graph convolutional network for aspect-based sentiment analysis,2022.0
+Long text feature extraction network with data augmentation,2022.0
+KEAHT: A Knowledge-Enriched Attention-Based Hybrid Transformer Model for Social Sentiment Analysis,2022.0
+Knowledge transfer via distillation from time and frequency domain for time series classification,2022.0
+AFE-MERT: imbalanced text classification with abstract feature extraction,2022.0
+"A curated, ontology-based, large-scale knowledge graph of artificial intelligence tasks and benchmarks",2022.0
+Semantic aware enhanced event causality identification,2024.0
+On improving knowledge graph facilitated simple question answering system,2021.0
+A review of some techniques for inclusion of domain-knowledge into deep neural networks,2022.0
+IFTA: Iterative filtering by using TF-AICL algorithm for Chinese encyclopedia knowledge refinement,2021.0
+Personalized recommendation with knowledge graph via dual-autoencoder,2021.0
+Knowledge-aware recommendation model with dynamic co-attention and attribute regularize,2021.0
+Sentence-level sentiment analysis based on supervised gradual machine learning,2023.0
+Embedding knowledge on ontology into the corpus by topic to improve the performance of deep learning methods in sentiment analysis,2021.0
+Improving text classification through pre-attention mechanism-derived lexicons,2024.0
+Feature extraction by grammatical evolution for one-class time series classification,2021.0
+Automatic Concept Extraction for Domain and Student Modeling in Adaptive Textbooks,2020.0
+A category theory approach to the semiotics of machine learning,2024.0
+Classification and pattern extraction of incidents: a deep learning-based approach,2022.0
+Poisoning attacks against knowledge graph-based recommendation systems using deep reinforcement learning,2021.0
+Few-shot pulse wave contour classification based on multi-scale feature extraction,2021.0
+Building a Vietnamese question answering system based on knowledge graph and distributed CNN,2021.0
+A knowledge-sharing semi-supervised approach for fashion clothes classification and attribute prediction,2021.0
+Mitigating selection bias in counterfactual prediction through self-supervised domain embedding learning with virtual samples,2024.0
+Tree-based learning on amperometric time series data demonstrates high accuracy for classification,2024.0
+User similarity-based graph convolutional neural network for shilling attack detection,2025.0
+A method of constructing a fine-grained sentiment lexicon for the humanities computing of classical chinese poetry,2022.0
+W-KG2Vec: a weighted text-enhanced meta-path-based knowledge graph embedding for similarity search,2021.0
+Combining expert knowledge and machine-learning to classify herd types in livestock systems,2021.0
+Maximizing solar power generation through conventional and digital MPPT techniques: a comparative analysis,2024.0
+A Thangka cultural element classification model based on self-supervised contrastive learning and MS Triplet Attention,2024.0
+Kernel Extreme Learning Machine with Discriminative Transfer Feature and Instance Selection for Unsupervised Domain Adaptation,2024.0
+Artificial Intelligence (AI) and Global Justice,2024.0
+DVNE-DRL: dynamic virtual network embedding algorithm based on deep reinforcement learning,2023.0
+LLM-enhanced representation learning for graph collaborative filtering recommendation models,2025.0
+Effective training of convolutional neural networks for age estimation based on knowledge distillation,2021.0
+Easy recognition of artistic Chinese calligraphic characters,2023.0
+Optimal trained long short-term memory for opinion mining: a hybrid semantic knowledgebase approach,2022.0
+Semantics-Conditioned Generative Zero-Shot Learning via Feature Refinement,2025.0
+AutoTGRL: an automatic text-graph representation learning framework,2023.0
+"Decoding silent speech: a machine learning perspective on data, methods, and frameworks",2025.0
+The application of AI techniques in requirements classification: a systematic mapping,2024.0
+A systemic approach to classification for knowledge discovery with applications to the identification of boundary equations in complex systems,2021.0
+Learning explanatory logical rules in non-linear domains: a neuro-symbolic approach,2024.0
+Ontology enrichment from opinions using machine learning algorithms,2024.0
+AI-enhanced cognitive behavioral therapy with novel ontological and pattern-based thought segmentation,2025.0
+Enhancing CNN model classification performance through RGB angle rotation method,2024.0
+"O<span class=""mathjax-tex"">\(^2\)</span>-Bert: Two-Stage Target-Based Sentiment Analysis",2023.0
+"Review text based rating prediction approaches: preference knowledge learning, representation and utilization",2020.0
+Metric transfer learning via geometric knowledge embedding,2020.0
+Depicting probabilistic context awareness knowledge in deliberative architectures,2020.0
+EKBSA: A Chinese Sentiment Analysis Model by Enhancing K-BERT,2025.0
+Enhancing Pre-trained Deep Learning Model with Self-Adaptive Reflection,2024.0
+Machine learning of automatic hierarchical multi-label classification method for identifying metal failure mechanisms,2025.0
+Multi-modal parameter-efficient fine-tuning via graph neural network,2025.0
+Int-HRL: towards intention-based hierarchical reinforcement learning,2024.0
+RecogNet-LSTM+CNN: a hybrid network with attention mechanism for aspect categorization and sentiment classification,2022.0
+A synthetic data generation system based on the variational-autoencoder technique and the linked data paradigm,2024.0
+CMAB: A Multi-Attribute Building Dataset of China,2025.0
+Meta-learning methodology based on meta-unsupervised algorithm for meta-model selection to solve few-shot base-tasks,2024.0
+Deep learning-based debris flow hazard detection and recognition system: a case study,2025.0
+Development of an artificial intelligence curriculum design for children in Taiwan and its impact on learning outcomes,2024.0
+A deep ensemble learning framework for glioma segmentation and grading prediction,2025.0
+Few-shot classification with intra-class co-salient learning and holistic metric,2024.0
+ISFNN: an enhanced neural network for parametric modeling of passive devices with input skip-connections,2024.0
+Generative AI lacks the human creativity to achieve scientific discovery from scratch,2025.0
+Progressive transfer learning for advancing machine learning-based reduced-order modeling,2024.0
+MR-AMFO-CNN:  An&#xa0;intelligent recommendation system using optimized deep learning classifications,2023.0
+Knowledge Acquisition and Design Using Semantics and Perception: A Case Study for Autonomous Robots,2020.0
+Improvement of metaphor understanding via a cognitive linguistic model based on hierarchical classification and artificial intelligence SVM,2025.0
+Next app prediction based on graph neural networks and self-attention enhancement,2025.0
+Improving relation classification effectiveness by alternate distillation,2023.0
+A large dataset of annotated incident reports on medication errors,2024.0
+Boosting any learning algorithm with Statistically Enhanced Learning,2025.0
+An integrated framework for accurate trajectory prediction based on deep learning,2024.0
+Untrained neural networks can demonstrate memorization-independent abstract reasoning,2024.0
+Lightweight hybrid transformers-based dyslexia detection using cross-modality data,2025.0
+Adaptive model training strategy for continuous classification of time series,2023.0
+Effective deep learning aided vehicle classification approach using Seismic Data,2025.0
+<i>VAMPIRE</i>: vectorized automated ML pre-processing and post-processing framework for edge applications,2022.0
+Residual Graph Convolution Collaborative Filtering with Asymmetric neighborhood aggregation,2024.0
+Rumor detection for emergency events via few-shot ensembled prompt learning,2025.0
+Aggregating neighborhood information for negative sampling for knowledge graph embedding,2020.0
+LSKNet: A Foundation Lightweight Backbone for Remote Sensing,2024.0
+Manifold-based sparse representation for opinion mining,2023.0
+Continual learning with selective nets,2025.0
+Neurosymbolic AI: the 3<i>rd</i> wave,2023.0
+Intelligent tool wear prediction based on deep learning PSD-CVT model,2024.0
+Extended topic classification utilizing LDA and BERTopic: A call center case study on robot agents and human agents,2025.0
+Zero-day exploits detection with adaptive WavePCA-Autoencoder (AWPA) adaptive hybrid exploit detection network (AHEDNet),2025.0
+Review of AI-assisted design of low-carbon cost-effective concrete toward carbon neutrality,2025.0
+Multi-representation domain attentive contrastive learning based unsupervised automatic modulation recognition,2025.0
+Transformer-based prototype network for Chinese nested named entity recognition,2025.0
+Point clouds feature frequency domain analysis based on multilayer perceptron,2024.0
+Learning lightweight tea detector with reconstructed feature and dual distillation,2024.0
+Feature Analysis Network: An Interpretable Idea in Deep Learning,2024.0
+Robust ensemble classifier for advanced synthetic aperture radar target classification in diverse operational conditions,2025.0
+Topic extraction from extremely short texts with variational manifold regularization,2021.0
+Multilingual text categorization and sentiment analysis: a comparative analysis of the utilization of multilingual approaches for classifying twitter data,2023.0
+Improving BERT Fine-Tuning via Self-Ensemble and Self-Distillation,2023.0
+The Nooscope manifested: AI as instrument of knowledge extractivism,2020.0
+Sentiment analysis using AdBERT model,2025.0
+Harnessing advanced hybrid deep learning model for real-time detection and prevention of man-in-the-middle cyber attacks,2025.0
+The data analysis of sports training by ID3 decision tree algorithm and deep learning,2025.0
+Deep learning implementations in mining applications: a compact critical review,2023.0
+An evaluation of transfer learning models in EEG-based authentication,2023.0
+Capturing dynamical correlations using implicit neural representations,2023.0
+Machine reading comprehension combined with semantic dependency for Chinese zero pronoun resolution,2022.0
+Add-Vit: CNN-Transformer Hybrid Architecture for Small Data Paradigm Processing,2024.0
+BILEAT: a highly generalized and robust approach for unified aspect-based sentiment analysis,2022.0
+Global Instance Relation Distillation for convolutional neural network compression,2024.0
+Analyzing the capability description of testing institution in Chinese phrase using a joint approach of semi-supervised K-Means clustering and BERT,2025.0
+Research on insider threat detection based on personalized federated learning and behavior log analysis,2025.0
+An intent recognition pipeline for conversational AI,2023.0
+Multi-mmlg: a novel framework of extracting multiple main melodies from MIDI files,2023.0
+Transfer learning with pre-trained conditional generative models,2025.0
+An AI-based automatic leukemia classification system utilizing dimensional Archimedes optimization,2025.0
+Supervised graph embedding for classification using discriminating frequent patterns,2025.0
+CLGLIAM: contrastive learning model based on global and local semantic interaction for address matching,2023.0
+Handling imbalanced textual data: an attention-based data augmentation approach,2024.0
+"Machine learning for cognitive behavioral analysis: datasets, methods, paradigms, and research directions",2023.0
+Ensemble based fully convolutional transformer network for time series classification,2024.0
+Mpbs:research on mini-batch partitioning algorithm based on self-organizing map network,2024.0
+Application of quantum machine learning using quantum kernel algorithms on multiclass neuron M-type classification,2023.0
+Using BERT and ZFNet/ELM optimized by improved Orca optimization algorithm for sentiment analysis,2025.0
+MiMuSA—mimicking human language understanding for fine-grained multi-class sentiment analysis,2023.0
+FFNSL: Feed-Forward Neural-Symbolic Learner,2023.0
+Recognition and evaluation of cutaneous condition through assorted artificial intelligence reliant algorithms,2025.0
+Graph neural network approaches for single-cell data: a recent overview,2024.0
+Precise atom-to-atom mapping for organic reactions via human-in-the-loop machine learning,2024.0
+A hybrid transformer and attention based recurrent neural network for robust and interpretable sentiment analysis of tweets,2024.0
+Formation permeability estimation using mud loss data by deep learning,2025.0
+ConceptGlassbox: Guided Concept-Based Explanation for Deep Neural Networks,2024.0
+Research on rock burst prediction based on an integrated model,2025.0
+DOR: a novel dual-observation-based approach for recommendation systems,2023.0
+Attributed network embedding based on self-attention mechanism for recommendation method,2023.0
+Active Selection Transfer Learning Algorithm,2023.0
+Personalized learning efficiency data analysis based on multi-scale convolution architecture and hybrid loss,2023.0
+The unwitting labourer: extracting humanness in AI training,2023.0
+Intention-aware denoising graph neural network for session-based recommendation,2023.0
+Pedestrian gender classification on imbalanced and small sample datasets using deep and traditional features,2023.0
+Neural network architecture with intermediate distribution-driven layer for classification of multidimensional data with low class separability,2023.0
+PM<sub>2.5</sub> concentration prediction based on EEMD-ALSTM,2024.0
+"Unlocking the black box: an in-depth review on interpretability, explainability, and reliability in deep learning",2024.0
+Sequential rough set: a conservative extension of Pawlak’s classical rough set,2024.0
+Novel strong supervised learning infusing expertisements: focused on warship classification model,2024.0
+CA-VAR-Markov model of user needs prediction based on user generated content,2025.0
+Hierarchical contrastive learning for multi-label text classification,2025.0
+Granular ball-based label enhancement for dimensionality reduction in multi-label data,2023.0
+Learning Top-<i>K</i> Subtask Planning Tree Based on Discriminative Representation Pretraining for Decision-making,2024.0
+Enhanced Dynamic Key-Value Memory Networks for Personalized Student Modeling and Learning Ability Classification,2024.0
+Lightweight obstacle detection for unmanned mining trucks in open-pit mines,2025.0
+"DECIMER.ai: an open platform for automated optical chemical structure identification, segmentation and recognition in scientific publications",2023.0
+Learning Transferable Feature Representation with Swin Transformer for Object Recognition,2022.0
+Modeling Character–Word Interaction via a Novel Mesh Transformer for Chinese Event Detection,2023.0
+Learning contextual representations for entity retrieval,2024.0
+A simple interpolation-based data augmentation method for implicit sentiment identification,2025.0
+Learning metric space with distillation for large-scale multi-label text classification,2023.0
+T-norms driven loss functions for machine learning,2023.0
+Empirical study on meta-feature characterization for multi-objective optimization problems,2022.0
+Mini-batch Dynamic Geometric Embedding for Unsupervised Domain Adaptation,2023.0
+Emergency events detection based on integration of federated learning and active learning,2023.0
+Multi-granularity decision information integration network for hierarchical classification via local and global constraints,2025.0
+<i>UTransBPNet</i> for cuffless and calibration-free blood pressure estimation under dynamic conditions,2025.0
+Detection of human activities using multi-layer convolutional neural network,2025.0
+"Twenty-four years of empirical research on trust in AI: a bibliometric review of trends, overlooked issues, and future directions",2024.0
+EAAE: A Generative Adversarial Mechanism Based Classfication Method for Small-scale Datasets,2022.0
+Learning from interpretation transition using differentiable logic programming semantics,2021.0
+Aspect Based Sentiment Analysis Using Long-Short Term Memory and Weighted N-Gram Graph-Cut,2023.0
+The application of neural network for software vulnerability detection: a review,2022.0
+A review on big data based on deep neural network approaches,2023.0
+Exploiting Inter-Sample Affinity for Knowability-Aware Universal Domain Adaptation,2023.0
+Multi-domain feature-enhanced attribute updater for generalized zero-shot learning,2025.0
+A improved pooling method for convolutional neural networks,2024.0
+State of the art: a review of sentiment analysis based on sequential transfer learning,2022.0
+Improving generalization in slope movement prediction using sequential models and hierarchical transformer predictor autoencoder,2025.0
+INRA: deep autoencoder-based node influence ranking method in complex networks,2025.0
+Machine Learning and the Five Big Ideas in AI,2022.0
+"The winter, the summer and the summer dream of artificial intelligence in law",2022.0
+Ni-DehazeNet: representation learning via bilevel optimized architecture search for nighttime dehazing,2023.0
+Feature extractor stacking for cross-domain few-shot learning,2023.0
+Data cleaning and machine learning: a systematic literature review,2024.0
+A study on zero-shot learning from semantic viewpoint,2022.0
+Functional classwise principal component analysis: a classification framework for functional data analysis,2022.0
+Named entity recognition for Chinese based on global pointer and adversarial training,2023.0
+A Fine-Grained Entity Typing Method Combined with Features,2022.0
+Leveraging deep learning and graph analysis for enhanced course recommendations in online education,2025.0
+Intention model based multi-round dialogue strategies for conversational AI bots,2022.0
+Empowering few-shot learning: a multimodal optimization framework,2024.0
+Boost two-view learning-based method for label proportions problem,2023.0
+SE-GCL: an event-based simple and effective graph contrastive learning for text representation,2025.0
+Deep multimodal representation learning for generalizable person re-identification,2023.0
+Hyperparameter optimization of pre-trained convolutional neural networks using adolescent identity search algorithm,2023.0
+A novel deep copy stacked ensemble optimization technique for optimal predictive maintenance of air compressors,2025.0
+Efficient black-box attack with surrogate models and multiple universal adversarial perturbations,2025.0
+Siamese neural networks in recommendation,2023.0
+Completion and augmentation-based spatiotemporal deep learning approach for short-term metro origin-destination matrix prediction under limited observable data,2022.0
+Data-driven prototyping via natural-language-based GUI retrieval,2023.0
+Improving the transferability of adversarial examples with path tuning,2024.0
+A note on factor normalization for deep neural network models,2022.0
+Application of deep learning for high-throughput phenotyping of seed: a review,2025.0
+Gravitation balanced multiple kernel learning for imbalanced classification,2022.0
+Product quality time series prediction with attention-based convolutional recurrent neural network,2024.0
+Deep learning-based methods for natural hazard named entity recognition,2022.0
+SentATN: learning sentence transferable embeddings for cross-domain sentiment classification,2022.0
+Meta Attention-Generation Network for Cross-Granularity Few-Shot Learning,2023.0
+Few-Shot Learning with Complex-Valued Neural Networks and Dependable Learning,2022.0
+HGCT: Enhancing temporal knowledge graph reasoning through extrapolated historical factextraction,2025.0
+MESN: A multimodal knowledge graph embedding framework with expert fusion and relational attention,2025.0
+TEQA: Temporal knowledge graph enhanced question answering,2025.0
+Normalizing flow-enhanced Gaussian embedding for few-shot knowledge graph completion,2025.0
+Temporal knowledge graph fusion with neural ordinary differential equations for the predictive maintenance of electromechanical equipment,2025.0
+KERMIT: Knowledge graph completion of enhanced relation modeling with inverse transformation,2025.0
+Development of a runtime-condition model for proactive intelligent products using knowledge graphs and embedding,2025.0
+Make your choice for multimodal knowledge graph completion,2025.0
+Multi-hop path reasoning of temporal knowledge graphs based on generative adversarial imitation learning,2025.0
+Knowledge Memory Graph convolution network for cross-domain recommendation,2025.0
+STSE: Spatio-temporal state embedding for knowledge graph completion,2025.0
+Diachronic semantic encoding based on pre-trained language model for temporal knowledge graph reasoning,2025.0
+Enhancing cross-encoders using knowledge graph hierarchy for medical entity linking in zero- and few-shot scenarios,2025.0
+ERD-Net: Modeling entity and relation dynamics for Temporal Knowledge Graph reasoning,2025.0
+Experiencer-Driven and Knowledge-Aware Graph Model for emotion–cause pairextraction,2023.0
+Large language models can better understand knowledge graphs than we thought,2025.0
+IF-NS: A New negative sampling framework for knowledge graph embedding using influence function,2025.0
+KG-prompt: Interpretable knowledge graph prompt for pre-trained language models,2025.0
+Multi-dimension rotations based on quaternion system for modeling various patterns in temporal knowledge graphs,2025.0
+An attention mechanism and residual network based knowledge graph-enhanced recommender system,2024.0
+A knowledge-driven graph convolutional network for abnormal electrocardiogram diagnosis,2024.0
+Knowledge graph completion with low-dimensional gated hierarchical hyperbolic embedding,2025.0
+Contrastive Predictive Embedding for learning and inference in knowledge graph,2025.0
+Knowledge-aware evolutionary graph neural architecture search,2025.0
+Dual De-confounded Causal Intervention method for knowledge graph error detection,2024.0
+Relationextractionfor manufacturing knowledge graphs based on feature fusion of attention mechanism and graph convolution network,2022.0
+Knowledge graph attention mechanism for distant supervision neural relationextraction,2022.0
+Multi-knowledge enhanced graph convolution for learning resource recommendation,2024.0
+A unified embedding-based relation completion framework for knowledge graph,2024.0
+A knowledge distillation-guided equivariant graph neural network for improving protein interaction site prediction performance,2024.0
+A survey on temporal knowledge graph embedding: Models and applications,2024.0
+TELS: Learning time-evolving information and latent semantics using dual quaternion for temporal knowledge graph completion,2024.0
+TracKGE: Transformer with Relation-pattern Adaptive Contrastive Learning for Knowledge Graph Embedding,2024.0
+GFedKG: GNN-based federated embedding model for knowledge graph completion,2024.0
+Deep hyperbolic convolutional model for knowledge graph embedding,2024.0
+Enhancing text-based knowledge graph completion with zero-shot large language models: A focus on semantic enhancement,2024.0
+HierarT: Multi-hop temporal knowledge graph forecasting with hierarchical reinforcement learning,2024.0
+SelectE: Multi-scale adaptive selection network for knowledge graph representation learning,2024.0
+Disentangled Relational Graph Neural Network with Contrastive Learning for knowledge graph completion,2024.0
+KGIE: Knowledge graph convolutional network for recommender system with interactive embedding,2024.0
+A collaborative learning framework for knowledge graph embedding and reasoning,2024.0
+Automatic Knowledge Graph matching via Self-adaptive Designed Genetic Programming,2024.0
+SDFormer: A shallow-to-deep feature interaction for knowledge graph embedding,2024.0
+TeReKG: A temporal collaborative knowledge graph framework for software team recommendation,2024.0
+Incorporating logic rules with textual representations for interpretable knowledge graph reasoning,2023.0
+Interpretable Disease Prediction via Path Reasoning over medical knowledge graphs and admission history,2023.0
+EventKGE: Event knowledge graph embedding with event causal transfer,2023.0
+Hierarchical pattern-based complex query of temporal knowledge graph,2024.0
+EASC: An exception-aware semantic compression framework for real-world knowledge graphs,2023.0
+Entity alignment based on relational semantics augmentation for multilingual knowledge graphs,2022.0
+A comprehensive overview of knowledge graph completion,2022.0
+GRL: Knowledge graph completion with GAN-based reinforcement learning,2020.0
+BDCore: Bidirectional Decoding with Co-graph Representation for Joint Entity and RelationExtraction,2024.0
+ERGM: A multi-stage joint entity and relationextractionwith global entity match,2023.0
+Distantly supervised relationextractionwith KB-enhanced reconstructed latent iterative graph networks,2023.0
+Exploiting global context and external knowledge for distantly supervised relationextraction,2023.0
+A Two-channel model for relation extraction using multiple trained word embeddings,2022.0
+Joint event causalityextractionusing dual-channel enhanced neural network,2022.0
+Local-to-global GCN with knowledge-aware representation for distantly supervised relationextraction,2021.0
+Heterogenous affinity graph inference network for document-level relationextraction,2022.0
+"Three birds, one stone: A novel translation based framework for joint entity and relationextraction",2022.0
+Distantly Supervised RelationExtractionusing Global Hierarchy Embeddings and Local Probability Constraints,2022.0
+Joint eventextractionalong shortest dependency paths using graph convolutional networks,2020.0
+Identifying motifs for evaluating open knowledgeextractionon the Web,2016.0
+Merging open knowledge extracted from text with MERGILO,2016.0
+A neural model for type classification of entities for text,2019.0
+Exploration of Event Extraction Techniques in Late Medieval and Early Modern Administrative Records,2024.0
+Recognising non-named spatial entities in literary texts: a novel spatial entities classifier,2024.0
+Domain Adaptation with Linked Encyclopedic Data: A Case Study for Historical German,2024.0
+Tracing the Development of the Virtual Particle Concept Using Semantic Change Detection,2024.0
+The Middle Dutch Manuscripts Surviving from the Carthusian Monastery of Herne (14th century): Constructing an Open Dataset of Digital Transcriptions,2023.0
+Algorithms for the manipulation and transformation of text variant graphs,2023.0
+Peeking Inside the DH Toolbox – Detection and Classification of Software Tools in DH Publications,2022.0
+More Data and New Tools. Advances in Parsing the Index Thomisticus Treebank,2021.0
+Entity Matching in Digital Humanities Knowledge Graphs,2021.0
+NeOn-GPT: A Large Language Model-Powered Pipeline for Ontology Learning,2024.0
+Can LLMs Generate Competency Questions?,2024.0
+The Role of Generative AI in Competency Question Retrofitting,2024.0
+Evaluating Class Membership Relations in Knowledge Graphs using Large Language Models,2024.0
+LLMs4OM: Matching Ontologies with Large Language Models,2024.0
+Column Property Annotation using Large Language Models,2024.0
+Validating Semantic Artifacts With Large Language Models,2024.0
+Leveraging Pre-trained Language Models for Time Interval Prediction in Text-Enhanced Temporal Knowledge Graphs,2024.0
+RETRA: Recurrent Transformers for Learning Temporally Contextualized Knowledge Graph Embeddings,2021.0
+Musical Meetups Knowledge Graph (MMKG): a network of evidence for historical social network analysis,2024.0
+Ensemble-based Fact Classification with Knowledge Graph Embeddings,2022.0
+Kastor: Fine-tuned Small Language Models for Shape-based Active Relation Extraction,2025.0
+RelCheck: Improving Relation Extraction with Ontology-Guided and LLM-Based Validation,2025.0
+"The WASABI dataset: cultural, lyrics and audio analysis metadata about 2 million popular commercially released songs",2021.0
+IICONGRAPH: improved Iconographic and Iconological Statements in Knowledge Graphs,2024.0
+HHT : an approach for representing temporally-evolving historical territories,2023.0
+Building Linked Spatio-Temporal Data from Vectorized Historical Maps,2020.0
+SMW Cloud: A Corpus of Domain-Specific Knowledge Graphs from Semantic MediaWikis,2024.0
+RELD: A Knowledge Graph of Relation Extraction Datasets,2023.0
+PyGraft: Configurable Generation of Synthetic Schemas and Knowledge Graphs at Your Fingertips,2024.0
+Explanation of Link Predictions on Knowledge Graphs via Levelwise Filtering and Graph Summarization,2024.0
+SC-Block: Supervised Contrastive Blocking within Entity Resolution Pipelines,2024.0
+Ontology Generation using Large Language Models,2025.0
+A Language Model based Framework for New Concept Placement in Ontologies,2024.0
+Taxonomy Inference for Tabular Data Using Large Language Models,2025.0
+Augmenting Ontology Alignment by Semantic Embedding and Distant Supervision,2021.0
+12 shades of RDF: Impact of Syntaxes on Data Extraction with Language Models,2024.0
+Knowledge Graph Completion With Pattern-Based Methods,2025
+Boosting Document Retrieval With Knowledge Extraction And Linked Data,2019-05-23
+A Novel Asymmetric Embedding Model For Knowledge Graph Completion,2018-08
+Structured Query Construction Via Knowledge Graph Embedding,2019-09-12
+Experiments With Document Retrieval From Small Text Collections Using Latent Semantic Analysis Or Term Similarity With Query Coordination And Automatic Relevance Feedback,2017
+"Back To The Sketch-Board: Integrating Keyword Search, Semantics, And Information Retrieval",2017
+A Tri-Partite Neural Document Language Model For Semantic Information Retrieval,2018
+Computing Inter-Document Similarity With Context Semantic Analysis,2019-02
+Information-Based Image Extraction With Data Mining Techniques For Quality Retrieval,2023
+Fuzzy Ontologies For Search Results Diversification,2018-04-09
+Ontology-based Soft Computing And Machine Learning Model For Efficient Retrieval,2023-10-09
+Frame-Based Ontology Population With PIKES,2016-12-01
+Revisiting Unsupervised Relation Extraction,2020
+A Semantic Federated Search Engine For Domain-Specific Document Retrieval,2017-04-03
+geNov: A New Metric For Measuring Novelty And Relevancy In Biomedical Information Retrieval,2017-10-06
+Comparing Graph Similarity Measures For Semantic Representations Of Documents,2018
+Intelligent Air Traffic Management System Based On Knowledge Graph,2022
+Semantic Vs. LLM-based Approach: A Case Study Of KOnPoTe Vs. Claude For Ontology Population From French Advertisements,2025-03
+"Legal Information Extraction And Classification Using BERT, Bi-LSTM, And CRF Models",2025-02-25
+Effective And Reliable Domain-Specific Knowledge Question Answering,2024-10-11
+Performance Assessment Of Classical Machine Learning Models Used For Entity Relationship Extraction On Online Philippine News Articles,2024-11-23
+Research On Automation Of Standard Document Classification And Information Extraction Supported By Knowledge Graphs,2024-12-27
+Neural Entity Linking: A Survey Of Models Based On Deep Learning,2022-04-06
+Beyond Facts – A Survey And Conceptualisation Of Claims In Online Discourse Analysis,2022-08-18
+The Semantic Web: Two Decades On,2020-01-31
+Remixing Entity Linking Evaluation Datasets For Focused Benchmarking,2019-01-21
+Semantic Annotation Of Russian-Language Tables Based On A Pre-Trained Language Model,2024-05-17
+Extraction Of RDF Statements From Text,2019
+A Fuzzy Semantic Representation And Reasoning Model For Multiple Associative Predicates In Knowledge Graph,2022-06
+Merging Web Tables For Relation Extraction With Knowledge Graphs,2021
+A Framework For Extracting Scientific Measurements And Geo-Spatial Information From Scientific Literature,2022-10
+Deriving Semantic Validation Rules From Industrial Standards: An OPC UA Study,2023-06-19
+Legislative Document Content Extraction Based On Semantic Web Technologies,2019
+UTtoKB: A Model For Semantic Relation Extraction From Unstructured Text,2021-10-21
+Initial Evaluation Of System For Visualizing Novices’ Unaware Search Intentions By Analyzing Behaviors Of Article Selection,2020-12-08
+Towards A Search And Navigation Platform For Making Library Websites Accessible To Blind And Visually Impaired People,2023
+Causal Domain Adaptation For Information Extraction From Complex Conversations,2022
+A Two-Step Approach For Explainable Relation Extraction,2022
+Multilevel Entity-Informed Business Relation Extraction,2021
+DeepEx: A Robust Weak Supervision System For Knowledge Base Augmentation,2021-07-06
+Assisted Process Knowledge Graph Building Using Pre-trained Language Models,2023
+Enhancing Knowledge Bases With Quantity Facts,2022-04-25
+Construction Of Knowledge Graphs: Current State And Challenges,2024-08-22
+K-Hub: A Modular Ontology To Support Document Retrieval And Knowledge Extraction In Industry 5.0,2023
+RELD: A Knowledge Graph Of Relation Extraction Datasets,2023
+Web Page Content Block Identification With Extended Block Properties,2023-05-05
+FEEL: Framework For The Integration Of Entity Extraction And Linking Systems,2020-03
+Graph Representation Learning In Document Wikification,2021
+A Knowledge-Based Filtering Method For Open Relations Among Geo-Entities,2019-01-28
+Balancing Coverage And Specificity For Semantic Labelling Of Subject Columns,2022-03
+Knowledge-Enhanced Language Models Are Not Bias-Proof: Situated Knowledge And Epistemic Injustice In AI,2024-06-03
+Exploiting Lexical Patterns For Knowledge Graph Construction From Unstructured Text In Spanish,2022-08-25
+Identifying Research Fronts In NLP Applications In Library And Information Science Using Meta-Analysis Approaches,2023-06-21
+Closer Reading Of RDF Generated By NLP On Wikipedia Biography: Comparative Analysis,2024
+Ontology Engineering At The Assertion Level Based On Semantic Annotation Of Tabular Data,2021-09
+From Multiple Independent Metrics To Single Performance Measure Based On Objective Function,2023
+Knowledge Graphs,2021-11-08
+NLP And The Representation Of Data On The Semantic Web,2021
+Matching Ontologies With Word2Vec Model Based On Cosine Similarity,2021
+WINFRA: A Web-Based Platform For Semantic Data Retrieval And Data Analytics,2020-11-23
+NatUKE: A Benchmark For Natural Product Knowledge Extraction From Academic Literature,2023-02
+Semi-Supervised Bootstrapped Syntax-Semantics-Based Approach For Agriculture Relation Extraction For Knowledge Graph Creation And Reasoning,2023
+Addressing Label Sparsity With Class-Level Common Sense For Google Maps,2022-03-16
+Semantic Information Extraction From Multi-modal Technical Document,2023-06-20
+IndQNER: Named Entity Recognition Benchmark Dataset From The Indonesian Translation Of The Quran,2023
+Named Entity Recognition In User-Generated Text: A Systematic Literature Review,2024
+Data Retrieval In Cancer Documents Using Various Weighting Schemes,2023
+"A Survey Of Semantic Web (Web 3.0), Its Applications, Challenges, Future And Its Relation With Internet Of Things (IoT)",2022-10-05
+Data-Driven Methodology For Knowledge Graph Generation Within The Tourism Domain,2023
+Text Summarization Towards Scientific Information Extraction,2022-10
+Testing Prompt Engineering Methods For Knowledge Extraction From Text,2024-09-19
+Detecting Relevant Information In High- Volume Chat Logs: Keyphrase Extraction For Grooming And Drug Dealing Forensic Analysis,2023-12-15
+A Unified Approach To Publish Semantic Annotations Of Agricultural Documents As Knowledge Graphs,2024-08
+Multi Language Application Of Previously Developed Transcripts Classifier,2021
+"Artificial Intelligence For Ocean Science Data Integration: Current State, Gaps, And Way Forward",2020
+An ML-Based Approach For Near Real-Time Content Caching,2021-12-07
+How To Create And Use A National Cross-Domain Ontology And Data Infrastructure On The Semantic Web,2024-02-23
+A Family Of Centrality Measures For Graph Data Based On Subgraphs,2024-02-23
+Knowledge-Based Artificial Intelligence,2022-10-14
+A Survey On Knowledge Graph Related Research In Smart City Domain,2024-07-19
+Synergize Multidisciplinary Research Via Research Data Management,2023-12-14
+A Framework For Integrating Biomedical Knowledge In Wikidata With Open Biological And Biomedical Ontologies And MeSH Keywords,2024-10
+A Framework To Transform Metadata And Document-Level Tabular Spatial Information And Measurements To Marine Geology Gazetteer,2024
+Process Knowledge Extraction And Knowledge Graph Construction Through Prompting: A Quantitative Analysis,2024-04-08
+General-Use Unsupervised Keyword Extraction Model For Text Analysis,2022
+Entity Linking And API Resource-Based Matchmaking For Web APIs Composition,2022-11-11
+A Clustering Approach To Extract Data From HTML Tables,2021-11
+A Short-Text Similarity Model Combining Semantic And Syntactic Information,2023-07-18
+Mitigating Data Sparsity In Integrated Data Through Text Conceptualization,2024-05-13
+Annotation Protocol For Textbook Enrichment With Prerequisite Knowledge Graph,2023-09-21
+"Doc‐KG: Unstructured Documents To Knowledge Graph Construction, Identification And Validation With Wikidata",2024-05-08
+An Analysis Of Entity Normalization Evaluation Biases In Specialized Domains,2023-06-02
+Restricting The Spurious Growth Of Knowledge Graphs By Using Ontology Graphs,2024
+Linking Entities From Text To Hundreds Of RDF Datasets For Enabling Large Scale Entity Enrichment,2021-12-24
+Knowledge Graph Engineering Based On Semantic Annotation Of Tables,2023-09-05
+Building Semantic Knowledge Graphs From (Semi-)Structured Data: A Review,2022-04-24
+Ontology-Based Feature Selection: A Survey,2021-06-18
+A Semantically Enhanced Knowledge Discovery Method For Knowledge Graph Based On Adjacency Fuzzy Predicates Reasoning,2023-06-01
+Semantic Context And Attention-driven Framework For Predicting Visual Description Utilizing A Deep Neural Network And Natural Language Processing,2023-07-28
+A Survey Of Human-In-The-Loop For Machine Learning,2022-10
+Efficient High-Level Semantic Enrichment Of Undocumented Enterprise Data,2019
+Towards A Novel Approach For Knowledge Base Population Using Distant Supervision,2024
+Trustworthy Knowledge Graph Population From Texts For Domain Query Answering,2021-12-15
+Large Language Model-Driven Structured Output: A Comprehensive Benchmark And Spatial Data Generation Framework,2024-11-10
+"Our Heritage, Our Stories: Developing AI Tools To Link And Support Community-Generated Digital Cultural Heritage",2024-06-04
+The Promise And Challenge Of Large Language Models For Knowledge Engineering: Insights From A Hackathon,2024-05-02
+Automatic Ontology Population From Textual Advertisements: LLM Vs. Semantic Approach,2024
+KG-CF: Knowledge Graph Completion With Context Filtering Under The Guidance Of Large Language Models,2024-12-15
+Large Language Models As Oracles For Instantiating Ontologies With Domain-Specific Knowledge,2025-02
+Knowledge-Assisted Privacy Preserving In Semantic Communication,2025-04
+KGLM-QA: A Novel Approach For Knowledge Graph-Enhanced Large Language Models For Question Answering,2024-12-24
+Intelligent ETL For Enterprise Software Applications Using Unstructured Data,2025
+Modelling Big Data Platforms As Knowledge Graphs: The Data Platform Shaper,2025-03-11
+"Knowledge-Empowered, Collaborative, And Co-Evolving AI Models: The Post-LLM Roadmap",2025-01
+Knowledge Graph-Based In-Context Learning For Advanced Fault Diagnosis In Sensor Networks,2024-12-18
+Information Extraction From Historical Well Records Using A Large Language Model,2024-12-30
+Automatically Resolving Conflicts Between Expert Systems: An Experimental Approach Using Large Language Models And Fuzzy Cognitive Maps From Participatory Modeling Studies,2025-03
+KLR-KGC: Knowledge-Guided LLM Reasoning For Knowledge Graph Completion,2024-12-21
+Automated Framework For Constructing Knowledge Graphs Oriented For Standard Analysis Using Large Language Models,2024-10-25
+PRAGyan - Connecting The Dots In Tweets,2025
+A GPT-assisted Multi-Granularity Contrastive Learning Approach For Knowledge Graph Entity Typing,2025-01-23
+Pathfinder: A Semantic Framework For Literature Review And Knowledge Discovery In Astronomy,2024-11-29
+AIREG: Enhanced Educational Recommender System With Large Language Models And Knowledge Graphs,2025
+Advantages And Limitations Of Large Language Models For Antibiotic Prescribing And Antimicrobial Stewardship,2025-02-27
+Large Language Models Can Better Understand Knowledge Graphs Than We Thought,2025-03
+Knowledge Graph–Based Thought: A Knowledge Graph–Enhanced LLM Framework For Pan-Cancer Question Answering,2025
+Empowering LLMs With Toolkits: An Open-Source Intelligence Acquisition Method,2024-12-07
+"Knowledge Graphs, Large Language Models, And Hallucinations: An NLP Perspective",2025-05
+Research Of Knowledge-Enhanced Large Language Model Based On Knowledge Graph,2024-11-08
+A Shape Composition Method For Named Entity Recognition,2025-07
+Through The Thicket: A Study Of Number-Oriented LLMS Derived From Random Forest Models,2025-03-18
+Digitalizing Material Knowledge: A Practical Framework For Ontology-Driven Knowledge Graphs In Process Chains,2024-12-14
+A Few-Shot Learning Method Based On Knowledge Graph In Large Language Models,2024-12-16
+Graphs As Unifying Logical Structures In The Construction Of Information System For Complex Domains,2025
+Assessing The Evolution Of LLM Capabilities For Knowledge Graph Engineering In 2023,2025
+Validating Semantic Artifacts With Large Language Models,2025
+BNKG: BERT-based Non-sampling Knowledge Graph Enhanced Recommendation,2024-12-02
+Neurosymbolic Graph Enrichment For Grounded World Models,2025-07
+Large Language Models And Artificial Intelligence Generated Content Technologies Meet Communication Networks,2025-01-15
+A Large Language Model-Based Building Operation And Maintenance Information Query,2025-05
+Construction And Application Of Traffic Accident Knowledge Graph Based On LLM,2025-02-21
+Zero-Shot Link Prediction In Knowledge Graphs With Large Language Models,2024-12-09
+LLMs For Knowledge Graph Construction And Reasoning: Recent Capabilities And Future Opportunities,2024-08-21
+A Bidirectional Question-Answering System Using Large Language Models And Knowledge Graphs,2024
+Enhancing Text-Based Knowledge Graph Completion With Zero-Shot Large Language Models: A Focus On Semantic Enhancement,2024-09
+Intelligent Checking Method For Construction Schemes Via Fusion Of Knowledge Graph And Large Language Models,2024-08-13
+Construction Of Legal Knowledge Graph Based On Knowledge-Enhanced Large Language Models,2024-10-23
+Construction Of Knowledge Graphs: Current State And Challenges,2024-08-22
+Knowledge Graphs For Enhancing Large Language Models In Entity Disambiguation,2024-11-27
+Fusing AI: Multimodal Language Models Inference Across Diverse Inputs,2024-11
+A System For Automatic Construction Of Knowledge Graphs Of Mathematical Documents,2024-01-12
+Causal Reasoning In Large Language Models Using Causal Graph Retrieval Augmented Generation,2024-07-08
+AutoKG: Efficient Automated Knowledge Graph Generation For Language Models,2023-12-15
+"SemPool: Simple, Robust, And Interpretable KG Pooling For Enhancing Language Models",2024
+How To Implement A Knowledge Graph Completeness Assessment With The Guidance Of User Requirements,2024-06
+Relational Semantic-Enhanced Logic Rule Learning For Knowledge Graph Completion,2024-10-30
+Fuzzy Event Knowledge Graph Embedding Through Event Temporal And Causal Transfer,2024-11
+Knowledge Graph Construction Method Of Bridge Design Codes Based On Ontology And Specification Parsing,2024
+A Survey Of Large Language Models For Graphs,2024-08-24
+Killing Two Birds With One Stone: Cross-modal Reinforced Prompting For Graph And Language Tasks,2024-08-24
+Uses Of Artificial Intelligence And Machine Learning In Systematic Reviews Of Education Research,2024-12-04
+Multivariate Graph Neural Networks On Enhancing Syntactic And Semantic For Aspect-Based Sentiment Analysis,2024-08-30
+Document Knowledge Graph To Enhance Question Answering With Retrieval Augmented Generation,2024-09-10
+Timeline Summarization In The Era Of LLMs,2024-07-10
+Towards Semantically Enriched Embeddings For Knowledge Graph Completion,2024-08-21
+Evaluating Complex Entity Knowledge Propagation For Knowledge Editing In LLMs,2024-02-13
+AutoRAG: Grounding Text And Symbols,2024-07-07
+f-KGQA: A Fuzzy Question Answering System For Knowledge Graphs,2025-01
+Unveiling Factuality And Injecting Knowledge For LLMs Via Reinforcement Learning And Data Proportion,2024-09-20
+Position-Aware Active Learning For Multi-Modal Entity Alignment,2024-04-14
+PreAdapter: Pre-training Language Models On Knowledge Graphs,2024-11-27
+Knowledge Completion Method Based On Relational Embedding With GNN,2024
+A Novel Model For Relation Prediction In Knowledge Graphs Exploiting Semantic And Structural Feature Integration,2024-06-05
+Shaping The Future Of Endangered And Low-Resource Languages---Our Role In The Age Of LLMs: A Keynote At ECIR 2024,2024-06
+Educational Knowledge Graph Creation And Augmentation Via LLMs,2024
+Enhancing User-Centric Information Retrieval: A Unified Dual-DBMS Strategy For Integrating Full-Text And Knowledge Graph Searches,2024-05-17
+Knowledge Graphs For Empirical Concept Retrieval,2024
+Up To Date: Automatic Updating Knowledge Graphs Using LLMs,2024
+Knowledge Graph Construction For Intelligent Cockpits Based On Large Language Models,2025-03-04
+"Enhancing Knowledge Graph Construction: Evaluating With Emphasis On Hallucination, Omission, And Graph Similarity Metrics",2025
+Towards User-Centric Text-to-Text Generation: A Survey,2021
+Enriched Entity Representation Of Knowledge Graph For Text Generation,2022-11-04
+NeuralREG: An End-To-End Approach To Referring Expression Generation,2018
+ENT-DESC: Entity Description Generation By Exploring Knowledge Graph,2020
+ProVe: A Pipeline For Automated Provenance Verification Of Knowledge Graphs Against Textual Sources,2023-09-12
+Ranking Algorithms For Word Ordering In Surface Realization,2021-08-23
+Neural Data-to-Text Generation Guided By Predicted Plan,2022-03-18
+Building Knowledge-Grounded Dialogue Systems With Graph-Based Semantic Modelling,2024-08
+"Scientometric Review Of Artificial Intelligence For Operations & Maintenance Of Wind Turbines: The Past, Present And Future",2021-07
+Selected Challenges In Grammar-Based Text Generation From The Semantic Web,2019
+Matrix-Transformation Based Low-Rank Adaptation (MTLoRA): A Brain-Inspired Method For Parameter-Efficient Fine-Tuning,2024
+Element Graph-Augmented Abstractive Summarization For Legal Public Opinion News With Graph Transformer,2021-10
+A Survey Of Graph Neural Network Methods For Relation Extraction,2022-06-17
+A Quantum‐Like Approach For Text Generation From Knowledge Graphs,2023-02-02
+EmoRED: A Dataset For Relation Extraction In Texts With Emoticons,2024-04-14
+"Doc‐KG: Unstructured Documents To Knowledge Graph Construction, Identification And Validation With Wikidata",2024-05-08
+Joint Entity Relation Extraction Based On Graph Neural Network,2023-02-24
+SHACL Shapes Generation From Textual Documents,2019
+"HISTORIAE, History Of Socio-Cultural Transformation As Linguistic Data Science. A Humanities Use Case",2021
+Reducing The Effort For Systematic Reviews In Software Engineering,2019-11-25
+LL(O)D And NLP Perspectives On Semantic Change For Humanities Research,2022-05-06
+Information Extraction Meets The Semantic Web: A Survey,2020-02-05
+Distantly Supervised Web Relation Extraction For Knowledge Base Population,2016-05-27
+Semantic Technologies For Historical Research: A Survey,2014-10-16
+Extraction Of RDF Statements From Text,2019
+Improving The Visibility Of Geospatial Data On The Web,2014-09
+Constructing A Focused Taxonomy From A Document Collection,2013
+Management Of Big Textual Data In Qualitative Research,2019-11-12
+UTtoKB: A Model For Semantic Relation Extraction From Unstructured Text,2021-10-21
+Improving The Quality Of Linked Data Using Statistical Distributions,2014-04-01
+Accelerating The Update Of Knowledge Base Instances By Detecting Vital Information From A Document Stream,2015-12
+Competent Triple Identification For Knowledge Graph Completion Under The Open-World Assumption,2022-03-01
+Automatic Identification Of Relations In Quebec Heritage Data,2018
+Scalable Knowledge Graph Construction Over Text Using Deep Learning Based Predicate Mapping,2019-05-13
+AETAS: A System For Semanticizing Temporal Expressions From Unstructured Contents,2015
+State-of-the-Art Approaches For Meta-Knowledge Assertion In The Web Of Data,2020-09-23
+UIMA2LOD: Integrating UIMA Text Annotations Into The Linked Open Data Cloud,2015
+RDF Data Clustering,2013
+An Automatic Knowledge Graph Creation Framework From Natural Language Text,2018
+Triple Prediction From Texts By Using Distributed Representations Of Words,2017
+Joint Information Extraction From The Web Using Linked Data,2014
+Building Knowledge Graph End To End: Data Integration With Semantic Web,2021-10-20
+ART Lab Infrastructure For Semantic Big Data Processing,2014-07
+Linked Urban Open Data Including Social Problems’ Causality And Their Costs,2017
+Towards An Ontology-Driven Adaptive Dialogue Framework,2016-06-06
+Cost-Effective Knowledge Extraction Framework For Low-Resource Environments,2024
+Semantic Representation Extraction From Unstructured Arabic Text,2019-04-09
+Semantic Oriented Text Clustering Based On RDF,2020-06
+NLP And The Representation Of Data On The Semantic Web,2021
+Extracting RDF Triples From Raw Text,2019-05
+Information Extraction From Wikipedia Articles Using DeepDive,2018-02
+Towards Monitoring Of Novel Statements In The News,2016
+Creating Learning Material From Web Resources,2015
+An Associative Text Analyzer To Facilitate Effectiveness Of Exploring Historical Texts For Digital Humanities,2024-08-08
+Real-Time RDF Extraction From Unstructured Data Streams,2013
+"Automatic Construction Of Lexicons, Taxonomies, Ontologies, And Other Knowledge Structures",2013-07
+Creating Semantic Fingerprints For Web Documents,2015-07-13
+On The Automated Generation Of Scholarly Publishing Linked Datasets: The Case Of CEUR-WS Proceedings,2015
+Knowledge Extraction Based On Discourse Representation Theory And Linguistic Frames,2012
+From Open Information Extraction To Semantic Web: A Context Rule-Based Strategy,2018
+Synthesizing N-ary Relations From Web Tables,2019
+Question Answering Over Pattern-Based User Models,2016-09-12
+Towards Automated Financial Market Knowledge Graph Construction,2024
+A 2-Phase Frame-Based Knowledge Extraction Framework,2016-04-04
+A New Approach Of Texts And Writing Normalization For Arabic Knowledge Organization,2022-09-16
+Frame-Based Ontology Population With PIKES,2016-12-01
+TechMiner: Extracting Technologies From Academic Publications,2016
+Relation Extraction From The Web Using Distant Supervision,2014
+Information Extraction In Illicit Web Domains,2017-04-03
+Towards An Automatic Analyze And Standardization Of Unstructured Data In The Context Of Big And Linked Data,2016-11
+A Classification Of Challenges In The Semantic Web Based On The General Architecture,2015-09
+Semantic Mining Approach Based On Learning Of An Enhanced Semantic Model For Textual Business Intelligence,2020-02
+Improving The Quality Of Linked Data Using Statistical Distributions,2018
+Summaries On The Fly: Query-Based Extraction Of Structured Knowledge From Web Documents,2013
+Toward An Ecosystem Of LOD In The Field: LOD Content Generation And Its Consuming Service,2012
+Semantic Structuring Of E-commerce Texts: The QART Framework,2024-10-14
+Graph-based Question Answering System,2018-09
+Linked Open Data For Healthcare Professionals,2013
+DeFacto - Temporal And Multilingual Deep Fact Validation,2015
+GenomicKB: A Knowledge Graph For The Human Genome,2022-11-01
+Knowledge Graphs: A Guided Tour (Invited Paper),2022
+Integrating Knowledge Graphs And Digital Twins For Heritage Building Conservation,2024-12-24
+An Unsupervised Approach To Speed Up The Training Of Multiple Models On Biomedical KGs,2024
+An LLM Supported Approach To Ontology And Knowledge Graph Construction,2024-12-03
+Knowledge Graphs For Drug Resistance Data Representation,2024-12-03
+Procedural Knowledge Management In Industry 5.0: Challenges And Opportunities For Knowledge Graphs,2025-01
+EMPOWER: Embodied Multi-role Open-vocabulary Planning With Online Grounding And Execution,2024-10-14
+Evaluating The Impact Of Model Size On Multilingual JSON Structuring For Knowledge Graphs With Recent LLMs,2024-11-15
+Knowledge Graph Embedding Based On Joint Entity Types And Relational Compositions For Knowledge Graph Entity Completion,2024-11-08
+A Topic Joint Model For Knowledge Extraction From Unstructured Maintenance Records,2025-02
+A Holistic Integral Safety Assurance Approach To Aircraft Digital System Development Process,2025-03-14
+KG.GOV: Knowledge Graphs As The Backbone Of Data Governance In AI,2025-05
+Exploring The Landscape Of Tourism Knowledge Graphs: A Systematic Literature Review,2024-11-07
+On The Role Of Knowledge Graphs In AI-based Scientific Discovery,2025-01
+A Framework For Vision-Based 3D Inspections For Maintenance Activities And Digital Twin Integration,2024-09-18
+OWL2Vec4OA: Tailoring Knowledge Graph Embeddings For Ontology Alignment,2025
+YOKO ONtO: You Only KNIT One Ontology,2025
+Privacy-preserving Recommendation With Coarse-Grained Spatiotemporal Contexts,2025-03-19
+Triplet Trustworthiness Validation With Knowledge Graph Reasoning,2025-02
+From Surveys To Simulations: Integrating Notre-Dame De Paris' Buttressing System Diagnosis With Knowledge Graphs,2025-02
+Knowledge Engineering In The Age Of Neurosymbolic Systems,2025-03
+Knowledge Graphs In The Digital Twin: A Systematic Literature Review About The Combination Of Semantic Technologies And Simulation In Industrial Automation,2024
+Enhancing SCADA Alarm Management For Power Grids Using Large Language Models,2024-11-03
+From Automated To Autonomous Process Operations,2025-05
+Ontology-driven Knowledge Base For Digital Humanities: Restructuring Knowledge Organization At The Library Of The Folkwang University Of The Arts,2024-12-15
+Federated Learning On Knowledge Graph Embeddings Via Contrastive Alignment,2024-12-15
+INTEGRATE-KG: A Workflow For Unifying Heterogeneous Data Driven By Shared Languages,2024-12-15
+Urban Scene Representation And Summarization Using Knowledge Graph,2025-05
+Siren Federate: Bridging The Gap Between Document And Relational Data Systems For Efficient Exploratory Graph Analysis,2025
+Comparison Of Relation Extraction Models For Generating Knowledge Graphs In The Oil Drilling Domain,2024-11-17
+Towards Leveraging Explicit Negative Statements In Knowledge Graph Embeddings,2025-01
+Building An Intelligent Diabetes Q&A System With Knowledge Graphs And Large Language Models,2025-02-20
+"LEMON: A Knowledge-Enhanced, Type-Constrained, And Grammar-Guided Model For Question Generation Over Knowledge Graphs",2025
+Fusion And Construction Strategy Of Knowledge Graphs From Multi-Source Data,2024-12-04
+Process Knowledge Graphs (PKG): Towards Unpacking And Repacking AI Applications,2025-01
+On The Legal Implications Of Large Language Model Answers: A Prompt Engineering Approach And A View Beyond By Exploiting Knowledge Graphs,2025-01
+M2KGRL: A Semantic-Matching Based Framework For Multimodal Knowledge Graph Representation Learning,2025-04
+FooDS: Ontology-based Knowledge Graphs For Forest Observatories,2025-01-15
+GraphDGM: A Generative Data-Driven Design Approach For Frame And Lattice Structures,2025-03-18
+A Probabilistic Digital Twin Model For Inland Waterway Transportation Systems Using Bayesian Networks,2025
+Cross-Document Distillation Via Graph-Based Summarization Of Extracted Essential Knowledge,2025
+An LLM-assisted ETL Pipeline To Build A High-Quality Knowledge Graph Of The Italian Legislation,2025-07
+Wikidata Para Estruturação De Perfis Institucionais Acadêmicos: Um Estudo De Caso De Publicações Acadêmicas Do NeuroMat,2024-12-18
+Sustainable Product Development And Production With AI And Knowledge Graphs,2025-03-20
+Education In The Era Of Neurosymbolic AI,2025-05
+Preliminaries,2025
+SQGE: Support-query Prototype Guidance And Enhancement For Few-Shot Relational Triple Extraction,2025-05
+A Systematic Literature Review On Incomplete Multimodal Learning: Techniques And Challenges,2025-02-26
+A Multimodal ECG Diagnostic Framework Based On ECG-QRS Knowledge Graphs And Attention Mechanisms: Enhancing Clinical Interpretability Of ECG Diagnostic Classification,2025-07
+Are My Answers Medically Accurate? Answers Reliability Regarding Questions Over Healthcare Knowledge Graphs,2024-10-22
+A Text Feature Extraction Model For Hazardous Chemical Recovery Identification And Attribute Classification Embedded In Domain Knowledge Graph,2025-03-17
+SemMatch: Semantics-Aware Matching For Causal Inference Over Knowledge Graphs,2024-12-03
+"A Review Of Knowledge Graph In Traditional Chinese Medicine: Analysis, Construction, Application And Prospects",2024
+Toward Interpretable Hybrid AI: Integrating Knowledge Graphs And Symbolic Reasoning In Medicine,2025
+GATiT: An Intelligent Diagnosis Model Based On Graph Attention Network Incorporating Text Representation In Knowledge Reasoning,2024
+Driving The Future With Autonomous Transportation And Smart Vehicles,2024-10-25
+Type-based Computation Of Knowledge Graph Statistics,2025-01-17
+eCommerce Search And Discovery,2024-12-06
+Introduction,2024-12-06
+Searching Personal Collections,2024-12-06
+Authors’ Biography/Index,2024-12-06
+Preface,2024-12-06
+Recommender Systems,2024-12-06
+IR In Biomedicine,2024-12-06
+Query-driven Search Functionality,2024-12-06
+Information Retrieval,2024-12-06
+Evaluation Of IR Systems,2024-12-06
+BeComE: A Framework For Node Classification In Social Graphs,2024
+Knowledge Graphs And Search,2024-12-06
+Audio-based Music Retrieval,2024-12-06
+Temporal Extraction And Retrieval,2024-12-06
+Bias In Retrieval Systems,2024-12-06
+Professional Search,2024-12-06
+Bibliography,2024-12-06
+Explainable Exercise Recommendation With Knowledge Graph,2025-03
+A Review On The Reliability Of Knowledge Graph: From A Knowledge Representation Learning Perspective,2024-12-06
+Neural Information Retrieval,2024-12-06
+Privacy In Information Retrieval,2024-12-06
+Conversational Search,2024-12-06
+Cross-language Retrieval,2024-12-06
+Internet Of Twins Approach: Digital-Twin-as-a-Platform Architecture,2025-01
+Drivers And Concerns Of Adopting Artificial Intelligence In Managerial Accounting,2025-01-25
+Digital Transformation And Location Data Interoperability Skills For Small And Medium Enterprises,2025-01-28
+Identification Of Key Nodes In Public Opinion Communication By Integrating Knowledge Graph,2024-09-15
+Graph Techniques For Enhancing Knowledge Graph Integration: A Comprehensive Study And Applications,2025
+Mutation-Based Integration Testing Of Knowledge Graph Applications,2024-10-28
+"Knowledge Graphs In AI-Driven Biomedical And Chemical Engineering: A Survey Of Construction, Applications, And Future Directions",2024-09-30
+Spectral Adversarial Attack On Graph Via Node Injection,2025-04
+Knowledge Graphs,2025-01-03
+NamE: Capturing Biological Context In KGEs Via Contextual Named Graph Embeddings,2024-07-15
+Development Of A Knowledge Graph-Based Model For Recommending MOOCs To Supplement University Educational Programs In Line With Employer Requirements,2024
+LinkQ: An LLM-Assisted Visual Interface For Knowledge Graph Question-Answering,2024-10-13
+Composable Digital Twins On Digital Twin As A Service Platform,2024-12-01
+A Knowledge Graph Summarization Model Integrating Attention Alignment And Momentum Distillation,2025-01-20
+cigFacies: A Massive-Scale Benchmark Dataset Of Seismic Facies And Its Application,2025-02-10
+Web Open Data To SDG Indicators: Towards An LLM-Augmented Knowledge Graph Solution,2025
+Construction Of An LNG Carrier Port State Control Inspection Knowledge Graph By A Dynamic Knowledge Distillation Method,2025-02-25
+The Use-Case Of Enhanced AEON In Education,2025
+Exploring Historical Data Utilization In Skill-Based Production Systems,2025
+K-Bloom: Unleashing The Power Of Pre-Trained Language Models In Extracting Knowledge Graph With Predefined Relations,2025-02-08
+Matching Knowledge Graphs For Cybersecurity Countermeasures Selection,2025
+Graph-Based Profiling Of Dependency Vulnerability Remediation,2025
+A Real-Time Mapping Method For Knowledge Graph-Driven Large Language Models: A Focus On Indoor Fire Evacuations,2025-03-02
+Knowledge Neurons In The Knowledge Graph-based Link Prediction Models,2025
+A Digital And Intelligent Design Paradigm For Exhibition Space Based On Knowledge Graph & Generative AI,2024-12-06
+Knowledge Graphs And Neural Networks In Recommendation Systems: A Comprehensive Survey And Future Directions,2025-02-05
+Towards Reliable Latent Knowledge Estimation In LLMs: Zero-Prompt Many-Shot Based Factual Knowledge Extraction,2025-03-10
+Knowledge Graph Completion For Industrial Robots Based On Graph Attention Network,2024-11-01
+Multi-Relational Hierarchical Embedding With Multi-Graph Neural Networks For Drug-Drug Interaction Prediction,2025
+Precision Drug Repurposing (PDR): Patient-level Modeling And Prediction Combining Foundational Knowledge Graph With Biobank Data,2025-03
+Investigating And Optimizing MINDWALC Node Classification To Extract Interpretable Decision Trees From Knowledge Graphs,2025-02-13
+Automatic Knowledge Acquisition System With Large Language Model In Academic Domain,2025
+Knowledge Graphs: A Key Technology For Explainable Knowledge-Aware Process Automation?,2025
+A Spatiotemporal Knowledge Graph-Based Method For Identifying Individual Activity Locations From Mobile Phone Data,2025-04
+Automated Mapping Between SDG Indicators And Open Data: An LLM-augmented Knowledge Graph Approach,2025-03
+Autonomous Transportation And Smart Vehicles Enhancing Mobility Solutions,2024-11-15
+"Machine Learning For Traffic Management, Object Detection, And Collision Avoidance In Autonomous Driving For Smart City Governance",2024-12-05
+Utilizing Large Language Models For Hyper Knowledge Graph Construction In Mine Hoist Fault Analysis,2024-11-30
+OntoGenix: Leveraging Large Language Models For Enhanced Ontology Engineering From Datasets,2025-05
+An Ontological Approach To Address Socio-Technical Gaps In Co-Engineering Of Safety And Security,2024-11-20
+Unifying Large Language Models And Knowledge Graphs For Poultry Diseases Diagnosis,2025
+An Evolutionary Prediction Model For Enterprise Basic Research Based On Knowledge Graph,2025-02-17
+"Enhancing Knowledge Graph Construction: Evaluating With Emphasis On Hallucination, Omission, And Graph Similarity Metrics",2025
+Research Hypothesis Generation Over Scientific Knowledge Graphs,2025-04
+Gene Expression Knowledge Graph For Patient Representation And Diabetes Prediction,2025-03-08
+A Preliminary Study On Dynamic Urban Knowledge Graph Construction Using Heterogeneous Spatio-temporal Data,2024-12-15
+Performance-Management-Systeme: Immer Noch Die „Rituals Of Verification“ Oder Schon Multidimensionale Integrierte Informationssysteme?,2025-01-16
+Structured Extraction Of Real World Medical Knowledge Using LLMs For Summarization And Search,2024-12-15
+FPP-Hunter: Expert-Guided Discovery Of Functional Path Patterns,2024-12-15
+Challenges And Opportunities Of LLM-Augmented Semantic Model Creation For Dataspaces,2025
+Product Information Management Systems Powered By Knowledge Graphs,2025
+Evaluating Class Membership Relations In Knowledge Graphs Using Large Language Models,2025
+Enriched Knowledge Representation In Biological Fields: A Case Study Of Literature-Based Discovery In Alzheimer’s Disease,2025-03-20
+Learning Explainable Malware Characterization Using Knowledge Base Embedding,2024-11-26
+Knowledge Graph-Based Intelligent Control Systems For Real-Time Machine Tool Optimization,2025
+Knowledge Graph Based Hard Drive Failure Prediction,2025
+KnowGraph: Knowledge-Enabled Anomaly Detection Via Logical Reasoning On Graph Data,2024-12-02
+A Systematic Review Of Deep Learning Applications In Database Query Execution,2024-12-18
+A Novel Group Cognitive Graph Approach For Improving Collaborative Problem Solving,2025-03-28
+Can AI Reveal The Next Generation Of High-Impact Bone Genomics Targets?,2025-06
+Intermediate Triple Table: A General Architecture For Virtual Knowledge Graphs,2025-04
+Design Of Knowledge Graphs For Interactive Digital Narratives Authoring,2024-12-19
+Semantic Orchestration And Exploitation Of Material Data: A Dataspace Solution Demonstrated On Steel And Copper Applications,2024-12-18
+Concepts For A Semantically Accessible Materials Data Space: Overview Over Specific Implementations In Materials Science,2024-12-18
+Unstructured Text Enhanced Open-Domain Dialogue System: A Systematic Survey,2022-01-31
+Supporting Newsrooms With Journalistic Knowledge Graph Platforms: Current State And Future Directions,2022-05-31
+Neural Entity Linking: A Survey Of Models Based On Deep Learning,2022-04-06
+An Assertion And Alignment Correction Framework For Large Scale Knowledge Bases,2021-10-12
+Closed-Domain Multiple-Choice Question Answering System For Science Questions,2022-08-03
+Learning Knowledge Graph Embeddings By Deep Relational Roto-Reflection,2022-09
+"Knowledge-aware Document Summarization: A Survey Of Knowledge, Embedding Methods And Architectures",2022-12
+Designing Evolving Cyber-Physical-Social Systems: Computational Research Opportunities,2023-08-03
+Knowledge Graph Based Hard Drive Failure Prediction,2022-01-27
+Semantic Maps For Knowledge Graphs: A Semantic-Based Summarization Approach,2024
+Predicting Multi-Subsequent Events And Actors In Public Health Emergencies: An Event-Based Knowledge Graph Approach,2024-01
+A Virtual Driving Instructor That Assesses Driving Performance On Par With Human Experts,2024-08
+Knowledge Graphs For Seismic Data And Metadata,2024-03
+The Emerging Landscape Of Halal Tourism In The Digital Era: An IT Perspective,2024-06-25
+Framework For Learning And Control In The Classical And Quantum Domains,2023-11
+An Automated Analysis Framework For Epidemiological Survey On COVID-19,2024-05
+Knowledge Graph Construction For Patent Information In Offshore Wind Power Field,2024
+On Value-Aligned Cooperative Multi-agent Task Allocation,2024
+Generalizable Inductive Relation Prediction With Causal Subgraph,2024-04-12
+A Fuzzy Semantic Representation And Reasoning Model For Multiple Associative Predicates In Knowledge Graph,2022-06
+Characterizing Data Patterns With Core–Periphery Network Modeling,2023-01
+Toward A Knowledge Graph For Medical Diagnosis: Issues And Usage Scenarios,2022
+Ontology Modeling For Probabilistic Knowledge Graphs,2023-02
+Handling Qualitative Conditional Preferencequeries In SPARQL: Possibilistic Logic Approach,2023-05-09
+Knowledge Enhanced Digital Objects: A Data Lake Approach,2023-05
+Machine Learning–Assisted Recurrence Prediction For Patients With Early-Stage Non–Small-Cell Lung Cancer,2023-07
+An Ontological Approach For Representing Declarative Mapping Languages,2022-12-29
+A Neuro-Symbolic System Over Knowledge Graphs For Link Prediction,2023-06-07
+Understanding The Structure Of Knowledge Graphs With ABSTAT Profiles,2023-03-09
+Searching For Explanations Of Black-Box Classifiers In The Space Of Semantic Queries,2023-08-02
+ProVe: A Pipeline For Automated Provenance Verification Of Knowledge Graphs Against Textual Sources,2023-09-12
+Expertise Identification Using Transformers,2024-01-04
+Comprehensive Applications Of The Artificial Intelligence Technology In New Drug Research And Development,2024-08-08
+KSDKG: Construction And Application Of Knowledge Graph For Kidney Stone Disease Based On Biomedical Literature And Public Databases,2024-11-14
+GreenhouseDT: An Exemplar For Digital Twins,2024-04-15
+A Fast Hop-Biased Approximation Algorithm For The Quadratic Group Steiner Tree Problem,2024-05-13
+MDPG: Markov Decision Process With Graph Representation In Reinforcement Learning,2023-06-23
+Implementing Object-Centric Event Data Models In Event Knowledge Graphs,2024
+Exploring Knowledge Graphs (KG): A Comprehensive Overview,2024
+Using Knowledge Graph Structures For Semantic Interoperability In Electronic Health Records Data Exchanges,2022-01-21
+A Knowledge Graph Embeddings Based Approach For Author Name Disambiguation Using Literals,2022-07-04
+Knowledge Graph Compression For Big Semantic Data,2022
+Assessing Design Repository Search Effectiveness,2022-10-03
+Toxicology Knowledge Graph For Structural Birth Defects,2023-07-17
+Granular Concept-Enhanced Relational Graph Convolution Networks For Link Prediction In Knowledge Graph,2024-11
+An End-To-End Knowledge Graph Solution To The Frequent Itemset Hiding Problem,2024-06
+Context-Aware Machine Learning: A Survey,2024
+Top-Down Hierarchical Construction And Application Of A Domain Knowledge Graph Based On Multimodal Design Information,2024-10-18
+Evaluating Negation With Multi-way Joins Accelerates Class Expression Learning,2024
+Integrating 3D City Data Through Knowledge Graphs,2024-04-24
+Local Large Language Models For Privacy-Preserving Accelerated Review Of Historic Echocardiogram Reports,2024-04-30
+Knowledge Graph Based Mass Customization Recommendation,2023-09-08
+Defining A Knowledge Graph Development Process Through A Systematic Review,2022-04-30
+A SPARQL To Cypher Transpiler: Proposal And Initial Results,2022-01-08
+Tacit Knowledge Elicitation Process For Industry 4.0,2022-03-10
+Multilayer Graphs,2022-06-12
+A Framework For Probabilistic Reasoning On Knowledge Graphs,2022-08-25
+Knowledge Graph Embedding By Projection And Rotation On Hyperplanes For Link Prediction,2022-08-17
+Intelligent Monitoring And Diagnosis Of Telescope Image Quality,2023-08-31
+Capturing Semantic Relationships In Electronic Health Records Using Knowledge Graphs: An Implementation Using MIMIC III Dataset And GraphDB,2023-06-15
+Employing Crowdsourcing For Enriching A Music Knowledge Base In Higher Education,2023
+La Confiance : Nouvel Horizon Social ?,2023-09-30
+Semantic Reflection And Digital Twins: A Comprehensive Overview,2024-10-23
+Dual Box Embeddings For The Description Logic EL ++,2024-05-13
+Knowledge Distillation Based On Knowledge Graph Data Augmentation,2024-05-24
+Astronomical Knowledge Entity Extraction In Astrophysics Journal Articles Via Large Language Models,2024-05-24
+Towards Integrating Knowledge Graphs Into Process-Oriented Human-AI Collaboration In Industry,2024
+A Novel Approach For The Analysis Of Ship Pollution Accidents Using Knowledge Graph,2024-06-21
+Knowledge Graph Multilevel Abstraction: A Property Graph Reification Based Approach,2024
+Process Mining Over Multiple Behavioral Dimensions With Event Knowledge Graphs,2022
+Towards Ontology Reshaping For KG Generation With User-in-the-Loop: Applied To Bosch Welding,2021-12-06
+Knowledge Graph Embedding By Relational Rotation And Complex Convolution For Link Prediction,2023-03
+Developing Knowledge Graph Based System For Urban Computing,2022-11
+Urban Expressway Renewal Strategy Based On Knowledge Graphs,2023-04-07
+Building A Design-Rationale-Centric Knowledge Network To Realize The Internalization Of Explicit Knowledge,2023-01-25
+Mobile Feature-Oriented Knowledge Base Generation Using Knowledge Graphs,2023
+A Knowledge Graph For Query-Induced Analyses Of Hierarchically Structured Time Series Information,2023
+Sentiment-topic Dynamic Collaborative Analysis-Based Public Opinion Mapping In Aviation Disaster Management: A Case Study Of The MU5735 Air Crash,2024-02
+"""Connected To The People"": Social Inclusion & Cohesion In Action Through A Cultural Heritage Digital Tool",2023-09-28
+Knowledge Graph Reasoning For Cyber Attack Detection,2024-02-26
+Development Of A Knowledge Base For Construction Risk Assessments Using BERT And Graph Models,2024-10-23
+Knowledge Graph Driven Inference Testing For Question Answering Software,2024-04-12
+Efficient Evaluation Of Conjunctive Regular Path Queries Using Multi-way Joins,2024
+Large Language Models For Scientific Question Answering: An Extensive Analysis Of The SciQA Benchmark,2024
+"Object-Centric Event Logs: Characteristics, Comparative Analysis And Road Map",2024
+MApp-KG: Mobile App Knowledge Graph For Document-Based Feature Knowledge Generation,2024
+Integrating Deep Learning And Multi-Attention For Joint Extraction Of Entities And Relationships In Engineering Consulting Texts,2024-12
+Knowledge-based Semantic Web Technologies In The AEC Sector,2024-11
+Ready Player One! Eliciting Diverse Knowledge Using A Configurable Game,2022-04-25
+Semantic Technologies For Clinically Relevant Personal Health Applications,2022
+SimVec: Predicting Polypharmacy Side Effects For New Drugs,2022-07-26
+Knowledge-infused Contrastive Learning For Urban Imagery-based Socioeconomic Prediction,2023-04-30
+CircularE: A Complex Space Circular Correlation Relational Model For Link Prediction In Knowledge Graph Embedding,2023
+Combining Machine Learning And Semantic Web: A Systematic Mapping Study,2023-07-17
+Synthesis Of Multilevel Knowledge Graphs: Methods And Technologies For Dynamic Networks,2023-08
+An Enhanced Recommender System Based On Heterogeneous Graph Link Prediction,2023-09
+Knowledge Tensor-Aided Breast Ultrasound Image Assistant Inference Framework,2023-07-13
+Saving Temporary Exhibitions In Virtual Environments: The Digital Renaissance Of Ulisse Aldrovandi – Acquisition And Digitisation Of Cultural Heritage Objects,2024-03
+A Representation Learning Approach Incorporating Entity Descriptions And Types,2023-10-23
+Designing A Knowledge Graph System For Digital Twin To Assess Urban Flood Risk,2024
+Large Scale Heap Dump Embedding For Machine Learning: Predicting OpenSSH Key Locations,2024
+Knowledge Graph Generation And Enabling Multidimensional Analytics On Bangladesh Agricultural Data,2024
+From Knowledge Representation To Knowledge Organization And Back,2024
+Integrating Knowledge Graphs Into Autonomous Vehicle Technologies: A Survey Of Current State And Future Directions,2024-10-16
+Inference-Based Information Relevance Reasoning Method In Situation Assessment,2024-10-17
+A Review Of Machine Learning In Additive Manufacturing: Design And Process,2024-10-05
+Towards Knowledge Graphs Validation Through Weighted Knowledge Sources,2021
+An Ontology-Based Source Selection For Federated Query Processing: A Case Study,2021
+Integration Strategy And Tool Between Formal Ontology And Graph Database Technology,2021-10-26
+Understanding Customer Requirements,2023
+Boosting Knowledge Graph Generation From Tabular Data With RML Views,2023
+"Explainable AI For Bioinformatics: Methods, Tools And Applications",2023-07-20
+A ROR Persistent Identifier For The WATOC Organisation – Helping To Make Scientific Connections.,2023-03-09
+Defining The Distance Between Diseases Using SNOMED CT Embeddings,2023-03
+"Towards Electronic Health Record-Based Medical Knowledge Graph Construction, Completion, And Applications: A Literature Study",2023-07
+"Knowledge Graphs In Practice: Characterizing Their Users, Challenges, And Visualization Opportunities",2024-01
+Building A Simple COVID-19 Knowledge Graph In Bahasa Indonesia: A Preliminary Study,2023-11-09
+A Deep Learning Approach To Recognizing Fine-Grained Expressway Location Reference From Unstructured Texts In Chinese,2024-01-09
+Enhancing Large Language Models Through External Domain Knowledge,2024
+Understanding The Implications Of Changes To Build Systems,2024-10-27
+Incorporating Topic And Property For Knowledge Base Synchronization,2023-10-17
+Reasoning On Relational Database And Its Respective Knowledge Graph: A Comparison Of The Results,2024
+Leveraging Knowledge Graphs And Deep Learning For Automatic Art Analysis,2022-07
+Knowledge Graph Reasoning With Relational Digraph,2022-04-25
+Short Analysis Of The Impact Of COVID-19 Ontologies,2023
+Construction Of Fault Diagnosis System For Control Rod Drive Mechanism Based On Knowledge Graph And Bayesian Inference,2023-02
+Semantics In Dataspaces: Origin And Future Directions,2023-04-30
+SEKA: Seeking Knowledge Graph Anomalies,2023-04-30
+Towards InnoGraph: A Knowledge Graph For AI Innovation,2023-04-30
+The Faceted And Exploratory Search For Test Knowledge,2023-01-11
+"LPG-Based Knowledge Graphs: A Survey, A Proposal And Current Trends",2023-03-01
+Automatic Construction Of Educational Knowledge Graphs: A Word Embedding-Based Approach,2023-09-27
+A Quick Prototype For Assessing OpenIE Knowledge Graph-Based Question-Answering Systems,2023-03-16
+Counterfactual Reasoning Over Community Detection: A Case Study Of The Public Science Day Community,2023-06
+Introduction To Ontologies For Defense Business Analytics,2023
+Drug Repurposing Using Knowledge Graph Embeddings With A Focus On Vector-Borne Diseases: A Model Comparison,2023
+Trans-Trip: Translation-based Embedding With Triplets For Heterogeneous Graphs.,2023
+Enhancing Downstream Tasks In Knowledge Graphs Embeddings: A Complement Graph-based Approach Applied To Bilateral Trade,2023
+Knowledge Graph Based On Reinforcement Learning: A Survey And New Perspectives,2024
+Employing Hybrid AI Systems To Trace And Document Bias In ML Pipelines,2024
+Work-in-Progress: Protecting Knowledge Graph-based Descriptions Of Digital Twins,2024-07-08
+Empowering Natural Product Science With AI: Leveraging Multimodal Data And Knowledge Graphs,2024
+BERT Based Clinical Knowledge Extraction For Biomedical Knowledge Graph Construction And Analysis,2021
+ABSTAT-HD: A Scalable Tool For Profiling Very Large Knowledge Graphs,2021-09-29
+A Knowledge Graph And Service For Regional Geologic Time Standards,2022-08
+Interpretability Of Knowledge Graph-based Explainable Process Analysis,2022-09
+ScheRe: Schema Reshaping For Enhancing Knowledge Graph Construction,2022-10-17
+A KG-Based Integrated UAV Approach For Engineering Semantic Trajectories In The Cultural Heritage Documentation Domain,2023-01-31
+Semantic Approach For The Classification Of Knowledge Representation And Reasoning Analysis,2022-12-16
+A Human-machine Interactive Simulation Environment For Intelligent Analysis Of Human Factors Reliability,2023-08-19
+Symbolic Knowledge Injection Meets Intelligent Agents: QoS Metrics And Experiments,2023-06-23
+Context-aware Big Data Quality Assessment: A Scoping Review,2023-08-22
+SnapE – Training Snapshot Ensembles Of Link Prediction Models,2024-11-27
+Repairing Networks Of $${\\mathcal{E}\\mathcal{L}}_{\\perp }$$ Ontologies Using Weakening And Completing,2024-11-27
+KAD: A Knowledge Formalization-Based Anomaly Detection Approach For Distributed Systems,2024-05-10
+Graph And Structured Data Algorithms In Electronic Health Records: A Scoping Review,2024
+Construction And Enhancement Of An RNA-Based Knowledge Graph For Discovering New RNA Drugs,2024-05-13
+Algorithm Design And Optimization For Knowledge Fusion: A Graph Matching-based Approach,2024-07-23
+Transforming Legal Documents Into Knowledge Goldmines: Application On The Algerian Official Journal,2024-09-25
+Dynamic Knowledge Graph Applications For Augmented Built Environments Through “The World Avatar”,2024-08
+A Systematic Review Of Kansei Engineering In Vehicle Design,2024-12
+Importance Of Semantic Information Based On Semantic Value,2024-09
+Graph Pattern Matching In GQL And SQL/PGQ,2022-06-10
+Editorial Of Knowledge Graphs Validation And Quality,2022-09-26
+Morph-KGC: Scalable Knowledge Graph Materialization With Mapping Partitions,2022-08-25
+Identifying Hot Topic Trends In Streaming Text Data Using News Sequential Evolution Model Based On Distributed Representations,2023
+Conversation-Driven Refinement Of Knowledge Graphs: True Active Learning With Humans In The Chatbot Application Loop,2023
+Early Spam Detection Using Time-Based Cache In Graph Database,2023-06-13
+Knowledge Graph-Based Explainable Artificial Intelligence For Business Process Analysis,2023-03-31
+Hypermatrix Algebra And Irreducible Arity In Higher-Order Systems: Concepts And Perspectives,2023-09
+A Semantic Knowledge Graph Of European Mountain Value Chains,2024-09-07
+An Ontology-Based Knowledge Graph For Representing Interactions Involving RNA Molecules,2024-08-22
+On The Use Of Virtual Knowledge Graphs To Improve Environmental Sensor Data Accessibility,2024
+The Property Graph Data Format (PGDF),2024
+Semi-Automatic Ontology Development Framework For Building Energy Data Management,2023
+Knowledge Graphs,2021-11-08
+Web Data APIs For Knowledge Graphs: Easing Access To Semantic Data For Application Developers,2021-09-22
+Mining The Semantic Web With Machine Learning: Main Issues That Need To Be Known,2022
+Evaluating The Usability Of A Semantic Environmental Health Data Framework: Approach And Study,2022-11-03
+Warning: It’s A Scam!! Towards Understanding The Employment Scams Using Knowledge Graphs,2023-01-04
+Supporting Adaptive Multi-Agent Systems With Digital Twins Environments,2023
+Evolving To Multi-Modal Knowledge Graphs For Engineering Design: State-Of-The-Art And Future Challenges,2024-01-06
+Explaining Protein–Protein Interactions With Knowledge Graph-Based Semantic Similarity,2024-03
+KARMEN: Redefining Collaboration And Expertise Sharing Through An Innovative Knowledge Graph Framework: A Case Study In Additive Manufacturing,2024-08-10
+RTaC: A Generalized Framework For Tooling,2024
+Assessing The Overlap Of Science Knowledge Graphs: A Quantitative Analysis,2024
+GoKnowGraph: A Multilingual Semantic Search System For Government Of Kerala System Documents,2024-03
+NxTEL: Next Generation Technology-Enhanced Learning Platform For Computer Science Education,2024-03-09
+An Ontology-Based Framework For Worker’S Health Reasoning Enabled By Machine Learning,2024-07
+Geospatial Knowledge Graphs,2024-09-18
+Concept Graph Construction And Applied Research Of Agricultural Remote Sensing,2024-06-24
+LILLIE: Information Extraction And Database Integration Using Linguistics And Learning-Based Algorithms,2022-03
+A Review Of Biomedical Datasets Relating To Drug Discovery: A Knowledge Graph Perspective,2022-09-23
+"An Automatic Knowledge Graph Construction Approach To Promoting Collaborative Knowledge Building, Group Performance, Social Interaction And Socially Shared Regulation In CSCL",2022-10-11
+Knowledge Graphs’ Ontologies And Applications For Energy Efficiency In Buildings: A Review,2022-10-12
+3D Building Similarity For A Random Single-View-Image Pair Based On A Local 3D Shape,2023-09
+Completing Scientific Facts In Knowledge Graphs Of Research Concepts,2022
+Optimal Recommendation Models Based On Knowledge Representation Learning And Graph Attention Networks,2023
+Integrating Conversational Agents And Knowledge Graphs Within The Scholarly Domain,2023
+Learning Permutation-Invariant Embeddings For Description Logic Concepts,2023
+Flight Test Domain Knowledge Graph Construction And Application,2023-08-15
+KGIQ: Scalable Translation Of User-Specified Examples Into Knowledge-Graph Queries,2022-12-17
+ASRC:A Knowledge Graph Relation Construction Model Based On Active Learning And Semantic Recognition,2022-12-17
+TCM Intelligent Recommendation Based On Multimodal Knowledge Graph Attention Network,2023-12-14
+Classification Of Knowledge Graph Completeness Measurement Techniques,2024-02
+How To Implement A Knowledge Graph Completeness Assessment With The Guidance Of User Requirements,2024-06
+Semantic Units: Organizing Knowledge Graphs Into Semantically Meaningful Units Of Representation,2024-05-27
+Elucidating The Semantics-Topology Trade-Off For Knowledge Inference-Based Pharmacological Discovery,2024-05-01
+Language-Model Based Informed Partition Of Databases To Speed Up Pattern Mining,2024-05-29
+Cardinality Estimation Over Knowledge Graphs With Embeddings And Graph Neural Networks,2024-03-12
+Natural Language Hypotheses In Scientific Papers And How To Tame Them,2024
+Supporting The End-User Curation Of Cultural Heritage Knowledge Graphs,2024-09-10
+DNA-Based Storage Of RDF Graph Data: A Futuristic Approach To Data Analytics,2023
+Meta-learning For Natural Language Processing,2023
+Chapter 5. The German Modal Particle Ja And Selected English Lexical Correlates In The Europarl Corpus,2022-08-15
+Learning Robust Food Ontology Alignment,2022-12-17
+Combining The Knowledge Graph And T5 In Question Answering In NLP,2023
+A Digital Twin-Based Adaptive Optimization Approach Applied To Waste Heat Recovery In Green Steel Production: Development And Experimental Investigation,2024-01
+MatKG: An Autonomously Generated Knowledge Graph In Material Science,2024-02-17
+Karmen: Redefining Collaboration And Expertise Sharing Through An Innovative Knowledge Graph Framework: A Case Study In Additive Manufacturing,2024
+Applications,2024
+Knowledge Graphs,2024
+DTAG: A Methodology For Aggregating Digital Twins Using The WoTDT Ontology,2024-07-08
+Analyzing User Behavior In Scenario-Based Virtual Reality Environments Using Knowledge Graphs,2024-07-06
+Towards General Natural Language Understanding With Probabilistic Worldbuilding,2022
+Predicting Document Coverage For Relation Extraction,2022
+KG-ZESHEL: Knowledge Graph-Enhanced Zero-Shot Entity Linking,2021-12-02
+Knowledge4COVID-19: A Semantic-Based Approach For Constructing A COVID-19 Related Knowledge Graph From Various Sources And Analyzing Treatments’ Toxicities,2023-01
+Research On Higher Education Collaborative Management Platform Based On Relationship Graph,2022
+Knowledge Graph-Based Recommendation System Enhanced By Neural Collaborative Filtering And Knowledge Graph Embedding,2023-04
+A Market Convergence Prediction Framework Based On A Supply Chain Knowledge Graph,2024-02-19
+A Task‐Centric Knowledge Graph Construction Method Based On Multi‐Modal Representation Learning For Industrial Maintenance Automation,2024-07-07
+Ontology-Driven Automated Reasoning About Property Crimes,2024-08-12
+"Data Products, Data Mesh, And Data Fabric",2024-06-05
+A Knowledge Graph-Based Consistency Detection Method For Network Security Policies,2024-09-19
+"Spotting Leaders In Organizations With Graph Convolutional Networks, Explainable Artificial Intelligence, And Automated Machine Learning",2024-10-16
+Improving Maintainability Of Calendar-Based IoT-driven Office With Knowledge Graph And Rule-Based Reasoning,2023-11-07
+"Veni, Vidi, Vici: Solving The Myriad Of Challenges Before Knowledge Graph Learning",2024-02-05
+Exploring And Visualizing Multilingual Cultural Heritage Data Using Multi-Layer Semantic Graphs And Transformers,2024-09-20
+Fostering Idealogical And Polical Education Via Knowledge Graph And KNN Model: An Emphasis On Positive Psychology,2024-03-25
+A Text Mining-Based Approach For Comprehensive Understanding Of Chinese Railway Operational Equipment Failure Reports,2024-08-12
+CauseKG: A Framework Enhancing Causal Inference With Implicit Knowledge Deduced From Knowledge Graphs,2024
+Subgraph Mining In A Large Graph: A Review,2022-03-08
+Interactive And Intelligent Root Cause Analysis In Manufacturing With Causal Bayesian Networks And Knowledge Graphs,2023-06
+Memory-Based DCNs,2023
+Ontological Modeling And Clustering Techniques For Service Allocation On The Edge: A Comprehensive Framework,2024-01-23
+ASKAT: Aspect Sentiment Knowledge Graph Attention Network For Recommendation,2024-01-03
+Real-Time Semantic Data Integration And Reasoning In Life- And Time-Critical Decision Support Systems,2024-01-28
+Leveraging Biotic Interaction Knowledge Graph And Network Analysis To Uncover Insect Vectors Of Plant Virus,2024-02-28
+Research On The Construction Method Of Island Chain Knowledge Graph,2024-11-09
+A Domain Knowledge-Based Railway Equipment Fault Diagnosis Framework,2024-11-09
+Resurrecting Label Propagation For Graphs With Heterophily And Label Noise,2024-08-24
+Semantically Enriched Interfaces For Product Configuration,2024
+"TExKG In Health Domain: The Application Of Knowledge Graph Based Framework For Explainable Recommendations In The Contexts Of Elderly Care, Mental Health, And Emergency Responses",2024
+Can You Trust Wikidata?,2024-03-07
+Formalizing And Validating Wikidata’s Property Constraints Using SHACL And SPARQL,2024-08-23
+InteractOA: Showcasing The Representation Of Knowledge From Scientific Literature In Wikidata,2024-08-19
+Testing Prompt Engineering Methods For Knowledge Extraction From Text,2024-09-19
+Empowering The SDM-RDFizer Tool For Scaling Up To Complex Knowledge Graph Creation Pipelines1,2024-03-28
+A Review Of Explainable Recommender Systems Utilizing Knowledge Graphs And Reinforcement Learning,2024
+The Virtual Driving Instructor: Multi‐agent System Collaborating Via Knowledge Graph For Scalable Driver Education,2024-10-18
+Ontology Metrics And Evolution In The GF Framework For Ontology-Based Data Access,2022
+Emotion Recognition With Knowledge Graph Based On Electrodermal Activity,2022-06-09
+AIDA: A Knowledge Graph About Research Dynamics In Academia And Industry,2021
+The Linked Legal Data Landscape: Linking Legal Data Across Different Countries,2021-02-25
+Web Of Digital Twins,2022-02-03
+The Construction Of Knowledge Graphs In The Aviation Assembly Domain Based On A Joint Knowledge Extraction Model,2023
+Continuous Knowledge Graph Refinement With Confidence Propagation,2023
+A Brief Survey Of Methods For Analytics Over RDF Knowledge Graphs,2023-01-17
+TTProfiler: Types And Terms Profile Building For Online Cultural Heritage Knowledge Graphs,2023-08-09
+Knowledge Base Construction For The Semantic Management Of Environment-Enriched Built Heritage: The Case Of Algerian Traditional Houses Architecture,2023-09
+An Ontology-Based Framework For Geospatial Integration And Querying Of Raster Data Cube Using Virtual Knowledge Graphs,2023-09-08
+InterpretME: A Tool For Interpretations Of Machine Learning Models Over Knowledge Graphs,2024-01-05
+On Computing Paradigms - Where Will Large Language Models Be Going,2023-12-01
+Continuous-Time Temporal Graph Learning On Provenance Graphs,2023-12-04
+Comparing Knowledge Source Integration Methods For Optimizing Healthcare Knowledge Fusion In Rescue Operation,2024-05-12
+Towards Graph-Anonymization Of Software Analytics Data: Empirical Study On JIT Defect Prediction,2024-06-01
+SAQI: An Ontology Based Knowledge Graph Platform For Social Air Quality Index,2024-10-21
+A Knowledge Graph-Based Inspection Items Recommendation Method For Port State Control Inspection Of LNG Carriers,2024-12
+Adaptive Graph Neural Network With Incremental Learning Mechanism For Knowledge Graph Reasoning,2024-07-15
+Enriching Language Models With Graph-Based Context Information To Better Understand Textual Data,2024-05-14
+Scalable Semi-Supervised Graph Learning Techniques For Anti Money Laundering,2024
+Learning Prioritized Node-Wise Message Propagation In Graph Neural Networks,2024-12
+Empowering Reality: The Development Of An ICT4Injury Prevention System To Educate Parents While Staying At Home,2022
+Learning Ontologies With Relational Concept Analysis,2022-03-02
+Classification Of Vertices On Social Networks By Multiple Approaches,2022
+The Potential Of A Data Centred Approach & Knowledge Graph Data Representation In Chemical Safety And Drug Design,2022
+Knowledge-Based Artificial Intelligence,2022-10-14
+Knowledge Graphs: Opportunities And Challenges,2023-04-03
+Construction And Application Of Chinese Breast Cancer Knowledge Graph Based On Multi-Source Heterogeneous Data,2023
+Hacking Decarbonization With A Community-Operated CreatorSpace,2024-01
+Leveraging Existing Online Platforms To Support Knowledge Exchange Between Visual Arts Educators,2024
+Automated Processing Method For Chinese NOTAMs Based On Knowledge Graph,2024-11-01
+Neural-Symbolic Methods For Knowledge Graph Reasoning: A Survey,2024-11-12
+Interpretable MOOC Course Recommendations Based On Reinforcement Knowledge Graph,2024-01-10
+On Measuring Inconsistency In Graph Databases With Regular Path Constraints,2024-10
+Combining Language Models For Knowledge Extraction From Italian TEI Editions,2024-10-31
+FAIR And Interactive Data Graphics From A Scientific Knowledge Graph,2022-05-27
+New Directions For Applied Knowledge-Based AI And Machine Learning,2022-12-30
+A Key Review On Graph Data Science: The Power Of Graphs In Scientific Studies,2023-09
+A Derived Information Framework For A Dynamic Knowledge Graph And Its Application To Smart Cities,2023
+Knowledge Representation-Based Hemispheric Specialization Of The Brain,2023-03-10
+Representation Learning For Person Or Entity-Centric Knowledge Graphs: An Application In Healthcare,2023-12-05
+A Neuro-Symbolic Approach For Anomaly Detection And Complex Fault Diagnosis Exemplified In The Automotive Domain,2023-12-05
+Re-Construction Impact On Metadata Representation Models,2023-12-05
+Are Large Language Models The New Interface For Data Pipelines?,2024-06-09
+Towards Understanding The Impact Of Graph Structure On Knowledge Graph Embeddings,2024
+Preliminary Guidelines For Combining Data Integration And Visual Data Analysis,2024-10
+What Do We Mean When We Say “Insight”? A Formal Synthesis Of Existing Theory,2024-09
+CPBA-CLIM: An Entity-Relation Extraction Model For Ontology-Based Knowledge Graph Construction In Hazardous Chemical Incident Management,2024-01
+"Enhancing Complex Linguistic Tasks Resolution Through Fine-Tuning LLMs, RAG And Knowledge Graphs (Short Paper)",2024
+Tracing The Impact Of Bias In Link Prediction,2024-04-08
+Establishment Of Technical Standard Database For Surface Engineering Construction Of Oil And Gas Field,2023-09-26
+Knowledge-aware Sequence Modelling With Deep Learning For Online Course Recommendation,2023-07
+Towards Travel Recommendation Interpretability: Disentangling Tourist Decision-Making Process Via Knowledge Graph,2023-07
+A Novel Real-time Intelligent Question Answering Algorithm For English Text Semantic Understanding,2023-04-26
+A Knowledge Graph Of Interlinking Digital Records: The Case Of The 1997 Korean Financial Crisis,2023-10-03
+Hybrid Construction Of Knowledge Graph And Deep Learning Experiments For Notre-Dame De Paris’ Data,2024
+Querying Graph Databases At Scale,2024-06-09
+MR2-KG: A Multi-Relation Multi-Rationale Knowledge Graph For Modeling Software Engineering Knowledge On Stack Overflow,2024-07
+Knowledge Graph-Based Framework To Support Human-Centered Collaborative Manufacturing In Industry 5.0,2024-04-17
+An Open And Interoperable Knowledge Management Framework For Climate Change Vulnerability Assessment,2024-11-28
+Incorporating Topic And Property For Knowledge Base Synchronization,2024-06-13
+FlexRML: A Flexible And Memory Efficient Knowledge Graph Materializer,2024
+A Similar Structural And Semantic Integrated Method For RDF Entity Embedding,2023-03-02
+Knowledge Discovery Assistants For Crash Simulations With Graph Algorithms And Energy Absorption Features,2023-02-27
+Decentralized Data And Artificial Intelligence Orchestration For Transparent And Efficient Small And Medium-Sized Enterprises Trade Financing,2024-01-18
+Multi-task Learning For Predicting Synergistic Drug Combinations Based On Auto-Encoding Multi-Relational Graphs,2023-10
+"The Construction Of A Mountain Vegetation Knowledge Graph Incorporating With Geographical Principles, Maps, And Remote Sensing Images",2024
+A Taxonomical Framework For Autonomic Computing Within Cyber-Physical Systems Of Systems,2024-11-22
+NetMe 2.0: A Web-Based Platform For Extracting And Modeling Knowledge From Biomedical Literature As A Labeled Graph,2024-04-10
+The Blessing Of Dimensionality,2024-07-18
+Boosting Predictive Models And Augmenting Patient Data With Relevant Genomic And Pathway Information,2024-05
+Knowledge Graph Based Reasoning In Medical Image Analysis: A Scoping Review,2024-11
+Knowledge Graphs To Accumulate And Convey Knowledge From Past Experiences In Search And Rescue Planning And Resource Allocation,2024-11-27
+Ontology-Driven Behavioral Model For Ransomware Traceability,2024
+A Macroscopic Exploration Of The Ideoscape On Exosomes For Bone Regeneration,2024-10-08
+Building A Natural Language Query And Control Interface For IoT Platforms,2022
+The Use Of Knowledge Graphs In The Educational Environment For Personalized Learning,2021-12-21
+Research Review Of The Knowledge Graph And Its Application In Power System Dispatching And Operation,2022-06-03
+Intelligent Financial Fraud Detection Practices In Post-Pandemic Era,2021-11
+Entity Linking And API Resource-Based Matchmaking For Web APIs Composition,2022-11-11
+Machine Learning Estimated Probability Of Relapse In Early-Stage Non-Small-Cell Lung Cancer Patients With Aneuploidy Imputation Scores And Knowledge Graph Embeddings,2024-01
+I Am All EARS: Using Open Data And Knowledge Graph Embeddings For Music Recommendations,2023-11
+HKGCL: Hierarchical Graph Contrastive Learning For Multi-Domain Recommendation Over Knowledge Graph,2023-12
+A Method For Constructing A Machining Knowledge Graph Using An Improved Transformer,2024-03
+Knowledge Management For Information Querying System In Education Via The Combination Of Rela-Ops Model And Knowledge Graph,2023-06-09
+"A Review Of Knowledge Graph Embedding Methods Of TransE, TransH And TransR For Missing Links",2023-08-25
+Attributed Abnormality Graph Embedding For Clinically Accurate X-Ray Report Generation,2023-08
+Knowledge-Based Multiple Relations Modeling For Traffic Forecasting,2024-09
+Connecting Asset Stores With Graph Databases,2024-04
+Data Models For Connecting Structural Simulations In Digital Twins Of Built Assets,2024
+"A Survey On Augmenting Knowledge Graphs (KGs) With Large Language Models (LLMs): Models, Evaluation Metrics, Benchmarks, And Challenges",2024-11-04
+An Overview Of Continuous Querying In (Modern) Data Systems,2024-06-09
+"Artificial Intelligence In Manufacturing: State Of The Art, Perspectives, And Future Directions",2024
+A Graph-Based Approach For Searching And Visualizing Of Resources And Concepts In Data Science,2024
+Phát Triển Trợ Lý Ảo Thông Minh Bằng Mô Hình Ngôn Ngữ Lớn Hỗ Trợ Giảng Dạy,2024-05-24
+Knowledge Engineering For Wind Energy,2024-04-12
+ODP-DASHBOARD: Enhancing Marine Species Conservation In The South Atlantic Through Linked Open Data Integration,2024-10-18
+Context-Aware Explainable Recommendation Based On Domain Knowledge Graph,2022-01-20
+Semantic Trajectory Analytics And Recommender Systems In Cultural Spaces,2021-12-16
+Intelligent Modeling Framework For System Of Systems Architecture Based On Knowledge Graph,2022
+Smart UX-design For Rescue Operations Wearable - A Knowledge Graph Informed Visualization Approach For Information Retrieval In Emergency Situations,2023-05-18
+Stream2Graph: Dynamic Knowledge Graph For Online Learning Applied In Large-scale Network,2022-12-17
+An Efficient Approach For Anonymising The Structure Of Heterogeneous Graphs,2022-12-17
+Construction Of Knowledge Constraints: A Case Study Of 3D Structural Modeling,2024-02-27
+"Improving Deep Learning With Prior Knowledge And Cognitive Models: A Survey On Enhancing Explainability, Adversarial Robustness And Zero-Shot Learning",2024-03
+SF-GPT: A Training-Free Method To Enhance Capabilities For Knowledge Graph Construction In LLMs,2025-01
+WoT2Pod: An Architecture Enabling An Edge-to-Cloud Continuum,2023-11-07
+TWIG: Towards Pre-Hoc Hyperparameter Optimisation And Cross-Graph Generalisation Via Simulated KGE Models,2024-02-05
+Complex Semantic Tabular Interpretation Using SDD-Gen,2024-02-05
+A Visual Scoping Review Of How Knowledge Graphs And Search Engine Results Page Designs Represent Uncertainty And Disagreement,2024-08-14
+Normative Requirements Operationalization With Large Language Models,2024-06-24
+PKG API: A Tool For Personal Knowledge Graph Management,2024-05-13
+Semantic Interlinking Of Immigration Data Using LLMs For Knowledge Graph Construction,2024-05-13
+Intelligent Legal Document Generation System And Method Based On Knowledge Graph,2024-05-30
+A Deep Learning System To Help Students Build Concept Maps,2023
+Integrating Programming Errors Into Knowledge Graphs For Automated Assignment Of Programming Tasks,2023-07-22
+Leveraging Semantic Representations Via Knowledge Graph Embeddings,2023-09-28
+Inductive Logic Programming For Explainable Graph Clustering,2023-12-01
+EK-Chess: Chess Learning System Based On Top-Level Chess Expert Knowledge Graph,2024-05-29
+RevOnt: Reverse Engineering Of Competency Questions From Knowledge Graphs Via Language Models,2024-10
+"A Survey On Semantic Data Management As Intersection Of Ontology-Based Data Access, Semantic Modeling And Data Lakes",2024-07
+Improving Static And Temporal Knowledge Graph Embedding Using Affine Transformations Of Entities,2024-10
+Few-shot Relational Triple Extraction With Hierarchical Prototype Optimization,2024-12
+Die Frage Der Abhängigkeit(en),2022
+Event-centric Hierarchical Hyperbolic Graph For Multi-Hop Question Answering Over Knowledge Graphs,2024-07
+Refined Commonsense Knowledge From Large-Scale Web Contents,2022
+Tree Edit Distance Based Ontology Merging Evaluation Framework,2022
+Geospatial Data Science,2023-06-09
+Incorporate Temporal Topology In A Deep‐Time Knowledge Base To Facilitate Data‐Driven Discovery In Geoscience,2022-07-17
+"Promoting Knowledge Elaboration, Socially Shared Regulation, And Group Performance In Collaborative Learning: An Automated Assessment And Feedback Approach Based On Knowledge Graphs",2023-08-07
+A Novel Technique Using Graph Neural Networks And Relevance Scoring To Improve The Performance Of Knowledge Graph-Based Question Answering Systems,2024-01-22
+Ontologies In Digital Twins: A Systematic Literature Review,2024-04
+Labeled Graph Partitioning Scheme For Distributed Edge Caching,2024-04
+Graph Based Hiding Of Sensitive Knowledge,2023-11-06
+Construction Of Knowledge Graph For Emergency Resources,2024-02-12
+An Integrated Space–Time Framework For Linkage Discovery Of Big Survey Data,2023-10-28
+Semantic Knowledge Graphs For Scalable Knowledge Discovery And Acquisition In Public Health,2023-12-04
+A Unified Knowledge Model For Managing Smart City/IoT Platform Entities For Multitenant Scenarios,2024-08-27
+Knowledge Graph For Maritime Pollution Regulations Based On Deep Learning Methods,2023-08
+A Knowledge Graph Approach To Predict And Interpret Disease-Causing Gene Interactions,2023-08-29
+Querying Geospatial Data Expressed In RDF,2023-06-09
+Interlinking Geospatial Data Sources,2023-06-09
+Linked Geospatial Data,2023-06-09
+Preface,2023-06-09
+Ontologies And Linked Data,2023-06-09
+Question Answering Engines For Geospatial Knowledge Graphs,2023-06-09
+Geospatial RDF Stores,2023-06-09
+Prefixes,2023-06-09
+Visualizing Linked Geospatial Data,2023-06-09
+Geospatial Ontology-based Data Access,2023-06-09
+Introduction,2023-06-09
+Geospatial Ontologies,2023-06-09
+Incomplete Geospatial Information,2023-06-09
+Transforming Geospatial Data Into RDF,2023-06-09
+Geospatial Data Modeling,2023-06-09
+Legacy Geospatial Data Technologies,2023-06-09
+Putting It All Together: A Data Science Pipeline For Linked Earth Observation Data,2023-06-09
+Conclusions,2023-06-09
+Authors’ Biography/Index,2023-06-09
+Geospatial Knowledge Graphs,2023-06-09
+Bibliography,2023-06-09
+A Study On The Visual Communication And Development Of Green Design: A Cross-Database Prediction Analysis From 1972 To 2022,2023-04-07
+An Ontology And Rule-Based Clinical Decision Support System For Personalized Nutrition Recommendations In The Neonatal Intensive Care Unit,2023
+Biomedical Knowledge Graph Construction Of Sus Scrofa And Its Application In anti-PRRSV Traditional Chinese Medicine Discovery,2024-01-12
+Knowledge Graph Completing With Dual Confrontation Learning Model Based On Variational Information Bottleneck Method,2023-10-22
+"Once Upon A Time, “About 1.170 Results”: Exploring The Narrative Power Of Search Engines",2024-09-20
+Learn To Walk With Continuous-action For Knowledge-enhanced Recommendation System,2024-06-30
+Graph Neural Networks In Vision-Language Image Understanding: A Survey,2024-03-29
+Declarative Lifecycle Management In Digital Twins,2024-09-22
+Personalized Music Recommendation Based On Knowledge Graphs And Social Circles,2024-07-28
+Knowledge-Aware Semantic Communication System Design And Data Allocation,2024-04
+Framework For Knowledge Model Design And Knowledge Graph Construction For Semantic Linking Of Organizational Information,2024-10-31
+A Knowledge Graph Based Remanufacturing Equipment Resource Modeling Method.,2024-10-21
+Integration Of Chromosome Locations And Functional Aspects Of Enhancers And Topologically Associating Domains In Knowledge Graphs Enables Versatile Queries About Gene Regulation,2024-07-05
+CIRO: COVID-19 Infection Risk Ontology,2023-03-30
+Analysing The Safety And Security Of A UV-C Disinfection Robot,2023-05-29
+AdaProp: Learning Adaptive Propagation For Graph Neural Network Based Knowledge Graph Reasoning,2023-08-04
+A Dynamic Knowledge Graph Approach To Distributed Self-Driving Laboratories,2024-01-23
+Towards Neuro-Symbolic AI For Assured And Trustworthy Human-Autonomy Teaming,2023-11-01
+Community Knowledge Graph Abstraction For Enhanced Link Prediction: A Study On PubMed Knowledge Graph,2024-10
+Combining Large Language Models With Enterprise Knowledge Graphs: A Perspective On Enhanced Natural Language Understanding,2024-08-27
+An RML-FNML Module For Python User-Defined Functions In Morph-KGC,2024-05
+GDPR Consent Management And Automated Compliance Verification Tool,2024-09
+Data Interpretation And Management Tools For Application In Pharmaceutical Research,2024-03-19
+Cross-Data Knowledge Graph Construction For LLM-enabled Educational Question-Answering System: A Case Study At HCMUT,2024-06-10
+Footprint Of Semantics In ICT,2024-05-29
+Link Prediction With Attention Applied On Multiple Knowledge Graph Embedding Models,2023-04-30
+‘Small Data’ For Big Insights In Ecology,2023-07
+Knowledge Graph-Based Manufacturing Process Planning: A State-Of-The-Art Review,2023-10
+A Knowledge-Graph Based Integrated Digital EA Maturity And Performance Framework,2023
+Efficient Approximation Algorithms For The Diameter-Bounded Max-Coverage Group Steiner Tree Problem,2023-04-30
+Hierarchical Knowledge Graph Learning Enabled Socioeconomic Indicator Prediction In Location-Based Social Network,2023-04-30
+Leveraging Existing Literature On The Web And Deep Neural Models To Build A Knowledge Graph Focused On Water Quality And Health Risks,2023-04-30
+Extracting Cultural Commonsense Knowledge At Scale,2023-04-30
+Governance And Sustainability Of Distributed Continuum Systems: A Big Data Approach,2023-04-28
+INSELpro: Ein Elektronischer Marktplatz Für Personennahe Dienstleistungen,2023
+Life Science Workflow Services (LifeSWS): Motivations And Architecture,2023
+From Historical Documents To Social Network Visualization: Potential Pitfalls And Network Modeling,2022-10
+Exploring Research On The Construction And Application Of Knowledge Graphs For Aircraft Fault Diagnosis,2023-06-02
+Knowledge Graph Engineering Based On Semantic Annotation Of Tables,2023-09-05
+Sustainability In Higher Education: Digital Transformation Of The Fourth Industrial Revolution And Its Impact On Open Knowledge,2023-01-30
+Building Semantic Knowledge Graphs From (Semi-)Structured Data: A Review,2022-04-24
+A Lattice LSTM-based Framework For Knowledge Graph Construction From Power Plants Maintenance Reports,2022-06-07
+Identity Of AI,2022-11-14
+Data-driven And Knowledge-based Predictive Maintenance Method For Industrial Robots For The Production Stability Of Intelligent Manufacturing,2023-12
+KNIT: Ontology Reusability Through Knowledge Graph Exploration,2023-10
+AYNEXT - Tools For Streamlining The Evaluation Of Link Prediction Techniques,2023-07
+BactInt: A Domain Driven Transfer Learning Approach For Extracting Inter-Bacterial Associations From Biomedical Text,2024-04
+Application Of Artificial Intelligence And Machine Learning In Drug Repurposing,2024
+Complex Information Objects Repository As A Component Of The Semantic Analitic-Information Web-Oriented Systems Development,2023-12-20
+A Review And Classification Of Manufacturing Ontologies,2024-06-18
+An Assembly Process Planning Pipeline For Industrial Electronic Equipment Based On Knowledge Graph With Bidirectional Extracted Knowledge From Historical Process Documents,2024-06-05
+PathFinder: Returning Paths In Graph Queries,2024-11-27
+Advancing Robotic Perception With Perceived-Entity Linking,2024-11-27
+Intelligent Mobility Assimilating IoT In Autonomous Vehicles,2024-11-22
+The Effect Of Self-Efficacy And Knowledge On A Teacher’s Task Performance: A Case Study On Public Junior High School Teachers In South Bengkulu,2024-06-13
+Enhancing Cross-Lingual Entity Alignment In Knowledge Graphs Through Structure Similarity Rearrangement,2023-08-10
+A Study On The Construction Of Knowledge Graph Of Yunjin Video Resources Under Productive Conservation,2023-04-25
+How AI Helps To Increase Organizations’ Capacity To Manage Complexity – A Research Perspective And Solution Approach Bridging Different Disciplines,2024
+Interactive Machine Learning Of Knowledge Graph-Based Explainable Process Analysis,2023
+RCGraph - A Tool To Integrate Readme And Commits Through Temporal Knowledge Graphs,2023-05
+TRAVERS: A Diversity-Based Dynamic Approach To Iterative Relevance Search Over Knowledge Graphs,2023-04-30
+Demonstrating Multiple Prolog Programming Techniques Through A Single Operation,2023
+Utilization Of Synthetic System Intelligence As A New Industrial Asset,2023-02-28
+FAIR For Digital Twins,2023-05-29
+Improving Recommendation System By Using A Knowledge Graph Database For Maintenance Of Rolling Stock,2023-03-08
+SANTOS: Relationship-based Semantic Table Union Search,2023-05-26
+Using Knowledge Graphs To Ensure Privacy Policies In Decentralized Data Collection Systems,2023-08-06
+Clifford Embeddings – A Generalized Approach For Embedding In Normed Algebras,2023
+Metapaths: Similarity Search In Heterogeneous Knowledge Graphs Via Meta-Paths,2023-05-01
+Constructing A Knowledge Graph For Open Government Data: The Case Of Nova Scotia Disease Datasets,2023-04-18
+Automatic Transparency Evaluation For Open Knowledge Extraction Systems,2023-08-31
+Atrapos: Real-time Evaluation Of Metapath Query Workloads,2023-04-30
+SeqCare: Sequential Training With External Medical Knowledge Graph For Diagnosis Prediction In Healthcare Data,2023-04-30
+A Performance Evaluation Method Based On Combination Of Knowledge Graph And Surrogate Model,2023-09-30
+TCFLTformer: TextCNN-Flat-Lattice Transformer For Entity Recognition Of Air Traffic Management Cyber Threat Knowledge Graphs,2023-08-07
+Knowledge-based Approaches To Drug Discovery For Rare Diseases,2022-02
+WDBench: A Wikidata Graph Query Benchmark,2022
+Ontology Reshaping For Knowledge Graph Construction: Applied On Bosch Welding Case,2022
+KGMM - A Maturity Model For Scholarly Knowledge Graphs Based On Intertwined Human-Machine Collaboration,2022
+Towards Efficient Data Access Through Multiple Relationship In Graph-Structured Digital Archives,2022
+Application Of Automatic Completion Algorithm Of Power Professional Knowledge Graphs In View Of Convolutional Neural Network,2023-05-23
+Construction And Application Of Power Data Operation Monitoring Platform Based On Knowledge Map Reasoning,2023-05-23
+Node Importance Estimation With Multiview Contrastive Representation Learning,2023-09-06
+Using AI-empowered Assessments And Personalized Recommendations To Promote Online Collaborative Learning Performance,2024-01-22
+Extracting Course Text Entity Relationships Based On Improved Bert BiGRU Ratt Model,2023-12-22
+Multilingual Knowledge Graph Completion With Negative Sample Balance Based Adaptive Self-supervised Graph Alignment,2024
+A Bayesian Approach To Constructing Probabilistic Models From Knowledge Graphs,2024-01-30
+"The Relationship Between Green Infrastructure And Air Pollution, History, Development, And Evolution: A Bibliometric Review",2024-08-07
+A Survey On Extracting Knowledge Graphs By Employing Natural Language Processing,2024-04-24
+Data Mapping And Management Method For Knowledge Mining In The Full Lifecycle Of Equipment,2023-08-28
+Banking System Incidents Analysis Using Knowledge Graph,2023-07-10
+"A Novel, Cognitively Inspired, Unified Graph-based Multi-Task Framework For Information Extraction",2023-07-06
+Revisiting Biodiversity And Ecosystem Functioning Through The Lens Of Complex Adaptive Systems,2023-07-28
+Achievable Minimally-Contrastive Counterfactual Explanations,2023-08-03
+"A Novel Framework For Unification Of Association Rule Mining, Online Analytical Processing And Statistical Reasoning",2022
+Using The Semantic Annotation Of Web Table Data For Knowledge Base Construction,2021-12-17
+Confidence Indexing Of Automated Detected Synsets: A Case Study On Contemporary Turkish Dictionary,2022-01-31
+Table Understanding: Problem Overview,2022-11-21
+Do You Follow?,2023-03-13
+Analysis Of The Evolution Of COVID-19 Disease Understanding Through Temporal Knowledge Graphs,2023-08-03
+Evolvable Transformation Of Knowledge Graphs Into Human-Oriented Formats,2023-09-22
+Modeling And Querying Temporal RDF Knowledge Graphs With Relational Databases,2023-03-30
+"Applying Precision Medicine Principles To The Management Of Multimorbidity: The Utility Of Comorbidity Networks, Graph Machine Learning, And Knowledge Graphs",2024-01-24
+Automatic Functional Classification Of Buildings Supported By A POI Semantic Characterization Knowledge Graph,2024-08-15
+TravelRAG: A Tourist Attraction Retrieval Framework Based On Multi-Layer Knowledge Graph,2024-11-16
+A Structured Knowledge Graph For A Geometric And Behavioral Digital Twin In The Context Of Modal Testing,2024-08-23
+Geometric Deep Learning Strategies For The Characterization Of Academic Collaboration Networks,2024-07
+"Exploring The Frontiers Of Knowledge Graph Embeddings: Methods, Challenges, And Applications",2024-07-13
+Construction Of Knowledge Graph For Air Compressor Fault Diagnosis Based On A Feature-Fusion RoBERTa-BiLSTM-CRF Model,2024-09-05
+PREAnoTe: Uma Abordagem De Anotação De Corpus Para O Ajuste Fino De Large Language Model Pré-Treinado,2024-10-14
+Machine Learning In Chemical Engineering: A Perspective,2021-10-22
+"A Survey On Parameter Identification, State Estimation And Data Analytics For Lateral Flow Immunoassay: From Systems Science Perspective",2022-06-11
+Hierarchical Knowledge Graph Relationship Prediction Leverage Of Axiomatic Fuzzy Set Graph Structure,2024-10
+Augmented Non-Hallucinating Large Language Models As Medical Information Curators,2024-04-23
+The Promise And Challenge Of Large Language Models For Knowledge Engineering: Insights From A Hackathon,2024-05-02
+Real-Time Text-to-Cypher Query Generation With Large Language Models For Graph Databases,2024-11-22
+Ontology In Hybrid Intelligence: A Concise Literature Review,2024-07-28
+From Document-Centric To Data-Centric Public Service Provision,2024-09-13
+The Digital Lab Facility Manager: Automating Operations Of Research Laboratories Through “The World Avatar”,2024-09
+Complex Graph Convolutional Network For Link Prediction In Knowledge Graphs,2022-08
+Structure-based Knowledge Acquisition From Electronic Lab Notebooks For Research Data Provenance Documentation,2022-01-31
+Statistics Of RDF Store For Querying Knowledge Graphs,2022
+Unsupervised Anomaly Detection In Knowledge Graphs,2021-12-06
+Lex2KG: Automatic Conversion Of Legal Documents To Knowledge Graph,2021-10-23
+Building Knowledge Graphs From Unstructured Texts: Applications And Impact Analyses In Cybersecurity Education,2022-11-04
+Building Knowledge Graphs And Recommender Systems For Suggesting Reskilling And Upskilling Options From The Web,2022-10-25
+Automated GDPR Contract Compliance Verification Using Knowledge Graphs,2022-09-24
+Knowledge Graph Semantic Annotation And Population With Real-Time Events Data From GDELT,2022-06
+Urban Knowledge Graph Aided Mobile User Profiling,2023-07-03
+ComBiNet: Visual Query And Comparison Of Bipartite Multivariate Dynamic Social Networks,2023-01-26
+A Temporal Graph Model To Predict Chemical Transformations In Complex Dissolved Organic Matter,2023-05-09
+Evaluating Knowledge Graphs With Hybrid Intelligence,2023
+A Distributed And Parallel Processing Framework For Knowledge Graph OLAP,2023
+SHACL-ACL: Access Control With SHACL,2023
+Query Answering Over The Polymorphic Web Of Data,2023
+Supplier Optimization At Bosch With Knowledge Graphs And Answer Set Programming,2023
+"Completeness, Recall, And Negation In Open-world Knowledge Bases: A Survey",2024-02-23
+Knowledge Graph Embedding: A Survey From The Perspective Of Representation Spaces,2024-02-02
+KnowTD─An Actionable Knowledge Representation System For Thermodynamics,2024-07-23
+Cryptocurrency Recommendation System Based On Investor Preferences Using Knowledge Graph Convolutional Network,2024-08-07
+Unveiling Causality In Stateful Enterprise Knowledge Graphs: An Exploration Of Process-Driven Object Relationships,2024
+XLORE 3: A Large-Scale Multilingual Knowledge Graph From Heterogeneous Wiki Knowledge Resources,2024-08-19
+Toward More Robust And Integrative Research On Learning And Individual Differences: Systematic Literature Reviews With And Without Meta-Analysis,2024-07
+Constructing The Simple Timeseries Event Model,2023-12-01
+A Hybrid Knowledge Graph For Efficient Exploration Of Lithostratigraphic Information In Open Text Data,2024-06
+Knowledge Graph For Solubility Big Data: Construction And Applications,2024-11
+Glitter Or Gold? Deriving Structured Insights From Sustainability Reports Via Large Language Models,2024-06-07
+"Knowledge Graph Embeddings In The Biomedical Domain: Are They Useful? A Look At Link Prediction, Rule Learning, And Downstream Polypharmacy Tasks",2024
+Visually Connecting Historical Figures Through Event Knowledge Graphs,2021-10
+Automated Process Knowledge Graph Construction From BPMN Models,2022
+Auxiliary Social Governance System Based On Knowledge Graph: Application In Carbon Reduction,2022
+Efficient Checking Of Timed Ordered Anti-patterns Over Graph-Encoded Event Logs,2022-11-19
+Introduction,2023
+HKG: A Novel Approach For Low Resource Indic Languages To Automatic Knowledge Graph Construction,2023-08-02
+MixER: MLP-Mixer Knowledge Graph Embedding For Capturing Rich Entity-Relation Interactions In Link Prediction,2023
+XMKR: Explainable Manufacturing Knowledge Recommendation For Collaborative Design With Graph Embedding Learning,2024-01
+Using Knowledge Graphs To Generate SQL Queries From Textual Specifications,2023
+Semantic Modeling Of Architecture Decision Records To Enable AI-based Analysis,2024-03-12
+MoTTo: Scalable Motif Counting With Time-aware Topology Constraint For Large-scale Temporal Graphs,2024-10-21
+Embedding Knowledge Graphs In Function Spaces,2024-10-21
+Using Distributed Ledgers To Build Knowledge Graphs For Decentralized Computing Ecosystems,2024-10-21
+KnowSite: Leveraging Urban Knowledge Graph For Site Selection,2023-11-13
+Empowering Spatial Knowledge Graph For Mobile Traffic Prediction,2023-11-13
+Knowledge Graphs In Smart Digital Libraries,2024
+AI-Powered Smart Digital Libraries,2024
+A Louvain-Based Approach To Discover Communities And Spatial Relations In A Homicide Knowledge Graph,2024
+Up To Date: Automatic Updating Knowledge Graphs Using LLMs,2024

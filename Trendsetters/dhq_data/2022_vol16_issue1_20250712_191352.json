@@ -1,0 +1,179 @@
+[
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "Perceptual Effects of\n                     Hierarchy in Art Historical Social Networks",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000604/000604.html",
+    "authors": "Houda Lamqaddam, University of Leuven; Inez De Prekel, University of Leuven; Koenraad\n                     Brosens, University of Leuven; Katrien Verbert, University of Leuven",
+    "author_list": [
+      "Houda Lamqaddam, University of Leuven",
+      "Inez De Prekel, University of Leuven",
+      "Koenraad\n                     Brosens, University of Leuven",
+      "Katrien Verbert, University of Leuven"
+    ],
+    "abstract": "Network representation is a crucial topic in historical social network analysis. The\n                        debate around their value and connotations, led by humanist scholars, is today more\n                        relevant then ever, seeing how common these representations are as support for\n                        historical analysis. Force-directed networks, in particular, are popular as they can\n                        be developed relatively quickly, and reveal patterns and structures in data. The\n                        underlying algorithms, although powerful in revealing hidden patterns, do not retain\n                        meaningful structure and existing hierarchies within historical social networks. In\n                        this article, we question the foreign aspect of this structure that force-directed\n                        layout create in historical datasets. We explore the importance of hierarchy in\n                        social networks, and investigate whether hierarchiesÂ  - strongly present within our\n                        models of social structure - affect our perception of social network data. Results\n                        from our user evaluation indicate that hierarchical network representations reduce\n                        cognitive load and leads to more frequent and deeper insights into historical social\n                        networks. We also find that users report a preference for the hierarchical graph\n                        representation. We analyse these findings in light of the broader discussion on the\n                        value of force-directed network representations within humanistic research, and\n                        introduce open questions for future work in this line of research.Â",
+    "publication_date": "2022-02-04",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "A Text Network\n                     Analysis of Discursive Changes in German, Austrian and Swiss New Yearâs Speeches\n                     2000-2021",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000598/000598.html",
+    "authors": "Kimmo Elo, University of Turku",
+    "author_list": [
+      "Kimmo Elo, University of Turku"
+    ],
+    "abstract": "New Yearâs speeches held by leading politiciansâmostly prime ministers or\n                        presidentsâhave a long and firm tradition in Europe and have become an institution\n                        instead of being a crowing event for conciliatory efforts. From the perspective of\n                        political communication, New Yearâs speeches fulfil a triple function in the\n                        intersection of the past, the present and the future. First, they summarise the past\n                        year from the perspective of the political leadership and, hence, recall, reconstruct\n                        and remind the most important events of the year. Second, New Yearâs speeches\n                        describe the present and, thus, can be understood and analysed as reality\n                        constructions, as windows to the current state of affairs. And third, New Yearâs\n                        speeches serve as road maps to the future, into the new year. In this sense, a New\n                        Yearâs speeches summarises the most important future challenges, expectations and\n                        opportunities.Â \n                        This article stems from the assumption that a nonlinear analysis of textual data\n                        based on network analysis could provide us with new ontological understanding about\n                        structural coherence and holes within a document corpora. It adopts a different\n                        viewpoint to discourse analysis based on social network analysis. The paper\n                        introduces a nonlinear way to analyse texts as networks in order to visualise and\n                        analyse how concepts are connected and to explore structural closeness and holes\n                        within a corpus of unstructured textual documents.\n                        The results indicate a discursive turn in Germany, Austria and Switzerland after the\n                        breakout of the global financial crisis in 2008. But at the same time, the results\n                        evidence similarities across the three countries how the crisis and its impact was\n                        framed to discourses. In all countries, the use of concepts related to crisis and\n                        insecurity has increased dramatically since 2008. However, this vocabulary is not\n                        solely limited to the financial crisis. The âinsecurity and\n                        crisisâ frame referred both to the financial crisis, the armed conflict\n                        in Ukraine and to the refugee crisis.",
+    "publication_date": "2022-02-04",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "Tesserae Intertext\n                     Service",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000602/000602.html",
+    "authors": "Nozomu Okuda, SUNY University at Buffalo, Department of Classics; Jeffery Kinnison,\n                     University of Notre Dame, Department of Computer Science and Engineering; Patrick\n                     Burns, University of Texas at Austin, Department of Classics; Neil Coffee, SUNY University\n                     at Buffalo, Department of Classics; Walter Scheirer, University of Notre Dame, Department\n                     of Computer Science and Engineering",
+    "author_list": [
+      "Nozomu Okuda, SUNY University at Buffalo, Department of Classics",
+      "Jeffery Kinnison,\n                     University of Notre Dame, Department of Computer Science and Engineering",
+      "Patrick\n                     Burns, University of Texas at Austin, Department of Classics",
+      "Neil Coffee, SUNY University\n                     at Buffalo, Department of Classics",
+      "Walter Scheirer, University of Notre Dame, Department\n                     of Computer Science and Engineering"
+    ],
+    "abstract": "The Tesserae Intertext Service Application Programming Interface (TIS-API) enhances\n                        the machine-accessibility of the intertext discovery capabilities of the Tesserae\n                        software. Instead of requiring inputs through a human-accessible webpage, the TIS-API\n                        accepts inputs according to a web development standard. Two case studies demonstrate\n                        the contributions of the TIS-API to computer-assisted literary criticism,\n                        particularly in increased software development and maintenance flexibility as well\n                        as\n                        in easier integration of Tesserae software into research workflows. Those interested\n                        in integrating the TIS-API into their digital projects can find documentation at https://tesserae.caset.buffalo.edu/docs/api/.\n                        For exact implementation\n                        details, the source code is available at https://github.com/tesserae/apitess.",
+    "publication_date": "2022-02-04",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "The Ebook\n                     Imagination",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000601/000601.html",
+    "authors": "Simon Peter Rowberry, Department of Information Studies, University College London",
+    "author_list": [
+      "Simon Peter Rowberry, Department of Information Studies, University College London"
+    ],
+    "abstract": "While popular histories of the ebook start in the 1990s, inventors were working on\n                        the form since at least the 1940s. In this article, I offer a media archaeological\n                        analysis of digital publishing patents to develop the ebook imagination, or the\n                        desires of readers and inventors for the future of reading on screen. Through an\n                        analysis of a corpus of 98 patents relating to ebooks, I demonstrate how the ebook\n                        imagination focused on the aesthetics of the book over focusing on replicating paper\n                        via a screen, which would later lead to the success of Amazon's Kindle in 2007.",
+    "publication_date": "2022-02-18",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "Archives, Information\n                     Infrastructure, and Maintenance Work",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000603/000603.html",
+    "authors": "Ciaran B. Trace, The University of Texas at Austin",
+    "author_list": [
+      "Ciaran B. Trace, The University of Texas at Austin"
+    ],
+    "abstract": "In the scholarly communications lifecycle, it is the archive (as place and as\n                        collection) that has traditionally functioned as the research\n                        laboratory, the source of knowledge for the humanities and\n                        its sub-disciplines. This article examines the notion of the archive as revealed\n                        through a process of infrastructural inversion, with an emphasis on understanding\n                        the\n                        working information practices of archivists as a prerequisite to any discussion of\n                        humanities infrastructure initiatives. Situating the archive as a form of\n                        infrastructure and archival labor as a form of maintenance work generates\n                        descriptions of archival systems and practices that shine a spotlight on key\n                        negotiations and tensions that adhere in a profession that exists in service of\n                        others. In particular, the article and the argument therein set out to describe\n                        what will be lost if this archival assemblage of people, practices, activities,\n                        artifacts, and structures is set aside rather than ported into any imagining or\n                        re-imagining of the humanities of the future.",
+    "publication_date": "2022-02-18",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "The Brain Is Deeper Than the Sea: Sea and Spar Between, Computational Stuplimity,\n                     and Fragmentation",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000599/000599.html",
+    "authors": "Nathanael Moore, University of Otago",
+    "author_list": [
+      "Nathanael Moore, University of Otago"
+    ],
+    "abstract": "The author demonstrates how we can use fragments of classical text as a heuristic\n                        to help us interpret a poem (Nick Montfort and Stephanie Stricklandâs Sea and Spar\n                        Between) that is, on the face of it, quintessentially nonfragmentary because it contains\n                        over 225,000,000,000,000 stanzas.",
+    "publication_date": "2022-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "Investing in Project\n                     Maintenance: Auditing the Digital Transgender Archive",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000611/000611.html",
+    "authors": "Eamon Schlotterback, Northeastern University; Cailin Flannery Roles, Northeastern\n                     University; K.J. Rawson, Northeastern University",
+    "author_list": [
+      "Eamon Schlotterback, Northeastern University",
+      "Cailin Flannery Roles, Northeastern\n                     University",
+      "K.J. Rawson, Northeastern University"
+    ],
+    "abstract": "In this case study of the Digital Transgender Archive, www.digitaltransgenderarchive.net,\n                        the authors discuss the results of a\n                        yearlong audit of the project. While scholarship in the field has focused on both\n                        the\n                        startup and sustainability stages of DH project lifecycles, far less attention has\n                        been paid to fostering healthy project growth and self-evaluation during the\n                        maintenance stage. After discussing the motivations for our audit and the methods\n                        we\n                        employ, this article offers five key observations and summarizes our responses to\n                        them. Our hope is that other DH project teams will find that some of these\n                        observations are applicable to their work and will then benefit from the responses\n                        we\n                        developed.",
+    "publication_date": "2022-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "Layers of Variation: a Computational Approach to\n                     Collating Texts with Revisions",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000583/000583.html",
+    "authors": "Elli Bleeker, Huygens Institute for Dutch History and Culture; Bram Buitendijk, Royal\n                     Netherlands Academy of Arts and Sciences - Humanities Cluster, Digital Infrastructure\n                     department.; Ronald Haentjens Dekker, Huygens Institute for Dutch History and Culture;\n                     Vincent Neyt, University of Antwerp; Dirk Van Hulle, University of Oxford",
+    "author_list": [
+      "Elli Bleeker, Huygens Institute for Dutch History and Culture",
+      "Bram Buitendijk, Royal\n                     Netherlands Academy of Arts and Sciences - Humanities Cluster, Digital Infrastructure\n                     department.",
+      "Ronald Haentjens Dekker, Huygens Institute for Dutch History and Culture",
+      "Vincent Neyt, University of Antwerp",
+      "Dirk Van Hulle, University of Oxford"
+    ],
+    "abstract": "The article describes research into the automatic comparison of texts with revisions.\n                        The authors argue that in-text variation can best be modelled as nonlinear text, and\n                        that a collation tool needs to treat in-text variation differently from the way\n                        linear text is treated. They describe in detail how the modelling choices they made\n                        influence the development of HyperCollate, a collation software that is able to\n                        process TEI-XML transcriptions of texts with variation. Consequently, HyperCollate\n                        produces a more refined collation output that corresponds with a human interpretation\n                        of textual variance.",
+    "publication_date": "2022-02-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/1/index.html",
+    "language": "en]Â",
+    "title": "The Lives of Mistresses and Maids: Editing Victorian Correspondence with Genealogy,\n                     Prosopography, and the TEI",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/1/000595/000595.html",
+    "authors": "Kailey Fukushima, University of British Columbia; Karen Bourrier, University of Calgary;\n                     Janice Parker, Calgary Public Library",
+    "author_list": [
+      "Kailey Fukushima, University of British Columbia",
+      "Karen Bourrier, University of Calgary",
+      "Janice Parker, Calgary Public Library"
+    ],
+    "abstract": "In this paper, we explore the material conditions of scholarship and digital editorial\n                        work that make uncovering nineteenth-century womenâs lives possible in the twenty-first\n                        century. Taking our project, Digital Dinah Craik, a TEI-edition of the letters of the bestselling Victorian author, as a case study,\n                        we discuss research methods that combine digital scholarly editing with genealogy\n                        and prosopography. We argue that by combining research tools aimed at scholars, such\n                        as the Text Encoding Initiative (TEI), and the Oxford Dictionary of National Biography, with research tools aimed at a more general audience, such as Ancestry.com and the British Newspaper Archive, we can develop more creative and inclusive research methods and in turn, gain a\n                        fuller picture of womenâs and working-class lives.",
+    "publication_date": "2022-03-11",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "1"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Introduction to the Special Issue: Using Visual AI Applied to Digital Archives",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000752/000752.html",
+    "authors": "Lise Jaillant, Loughborough University, UK",
+    "author_list": [
+      "Lise Jaillant, Loughborough University, UK"
+    ],
+    "abstract": "This Special Issue focuses on the theme ofâ¯ Using Visual AI Applied to Digital Archives.\n                           It seeks to improve the discoverability, accessibility, \n                           and use of digitised cultural archives by working at the crossroads between the humanities\n                           (including visual studies, history, and ethics), \n                           computer science, and other fields (including information and archival studies). This\n                           special issue is an invitation to work collaboratively, \n                           across disciplines and sectors, to address challenges associated with AI and fully\n                           embrace the potentialities of technology to make visual \n                           archives more accessible in an ethical way.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Front Matter"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Augmenting Access to Embodied Knowledge Archives: A Computational Framework",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000722/000722.html",
+    "authors": "Giacomo Alliata, Laboratory for Experimental Museology, EPFL, Switzerland; Yumeng\n                        Hou, Laboratory for Experimental Museology, EPFL, Switzerland; Sarah Kenderdine, Laboratory\n                        for Experimental Museology, EPFL, Switzerland",
+    "author_list": [
+      "Giacomo Alliata, Laboratory for Experimental Museology, EPFL, Switzerland",
+      "Yumeng\n                        Hou, Laboratory for Experimental Museology, EPFL, Switzerland",
+      "Sarah Kenderdine, Laboratory\n                        for Experimental Museology, EPFL, Switzerland"
+    ],
+    "abstract": "With the burgeoning use of digital technologies in safeguarding intangible and living\n                           heritage, memory institutions have produced a significant body \n                           of material yet to be made accessible for public transmission. The quest for new ways\n                           to unlock these massive collections has intensified, \n                           especially in the case of embodied knowledge embedded in complex formats, such as\n                           audiovisual and motion capture data.\n                           \n                           This study examines a computational workflow that combines posture recognition and\n                           movement computing to bridge the gap in accessing digital \n                           archives that capture living knowledge and embodied experiences. By reflecting on\n                           how embodied knowledge is sustained and potentially \n                           valorised through human interaction, we devise a series of methods utilising vision-based\n                           feature extraction, pose estimation, movement analysis, \n                           and machine learning. The goal is to augment the archival experience with new modes\n                           of exploration, representation, and embodiment.\n                           \n                           This article reports the computational procedures and algorithmic tools inspected\n                           through two use cases. In the first example, we visualise the \n                           archives of the Prix de Lausanne, a collection of 50 years of video recordings of\n                           dance performances, for archival exploration through \n                           the dancers' poses. In another experiment, movement encoding is employed to allow\n                           multimodal data search via embodied cues in the \n                           Hong Kong Martial Arts Living Archive, a comprehensive documentation of the living\n                           heritage of martial arts that is chiefly comprised \n                           of motion-captured performances by masters.\n                           \n                           Though holding different application purposes, both projects operate on the proposed\n                           framework and extract archive-specific features to create a \n                           meaningful representation of human bodies, which reveals the versatile applications\n                           that computational capacities can achieve for embodied knowledge \n                           archives. The practices also represent a model of interdisciplinary involvement where\n                           the archivists, computists, artists, and knowledge holders \n                           join hands to renew strategies for archival exploration and heritage interpretation\n                           in a new light.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Sensitivity and Access: Unlocking the Colonial Visual Archive with Machine Learning",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000742/000742.html",
+    "authors": "Jonathan Dentler, Catholic University of Paris; German Historical Institute, Washington\n                        D.C.; Lise Jaillant, Loughborough University, UK; Daniel Foliard, UniversitÃ© Paris\n                        CitÃ©, LARCA (UMR 8225); Julien Schuh, UniversitÃ© Paris Nanterre; Maison des Sciences\n                        de l'Homme Mondes",
+    "author_list": [
+      "Jonathan Dentler, Catholic University of Paris",
+      "German Historical Institute, Washington\n                        D.C.",
+      "Lise Jaillant, Loughborough University, UK",
+      "Daniel Foliard, UniversitÃ© Paris\n                        CitÃ©, LARCA (UMR 8225)",
+      "Julien Schuh, UniversitÃ© Paris Nanterre",
+      "Maison des Sciences\n                        de l'Homme Mondes"
+    ],
+    "abstract": "In recent decades, archival institutions have digitized an enormous quantity of material\n                           under the rubric of open access, including from \n                           colonial archives. However, much of the most sensitive material from these collections\n                           remains undigitized or difficult to discover and \n                           use. More recently, a critical reconsideration of open digital access has also taken\n                           place, particularly when it comes to sensitive \n                           material from the colonial archive. Collectively, this has created a situation in\n                           which the colonial photography archive risks becoming \n                           overly sanitized as well as difficult to navigate and analyze.               \n                           \n                           In this article, we propose that critical and transparent multimodal artificial intelligence\n                           (AI) offers a way to improve access to \n                           colonial archives for researchers and the public, without losing sight of the need\n                           for ethical approaches to sensitive visual \n                           materials. The EyCon (Early Conflict Photography and Visual AI) project assembled\n                           a large database of sensitive visual materials from \n                           colonial conflicts and developed experimental multi-modal computer vision tools with\n                           which to analyze it. Though this tool has not yet \n                           been applied at scale or quantitatively compared with other approaches, we are able\n                           to propose modes of inquiry for other researchers to \n                           explore as they create new research tools. On a more hypothetical or theoretical level,\n                           we consider how the use of computational tools \n                           to facilitate access to and analysis of sensitive historical materials is compatible\n                           with or even beneficial for more ethical approaches \n                           to such materials. We conclude with several promising areas for critically integrating\n                           AI into the digital colonial archive, while also \n                           expanding on some limitations of such techniques.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "AI and Medical Images: Addressing Ethical Challenges to Provide \n                        Responsible Access to Historical Medical Illustrations",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000755/000755.html",
+    "authors": "Lise Jaillant, Loughborough University, UK; Katherine Aske, Edinburgh Napier University,\n                        UK",
+    "author_list": [
+      "Lise Jaillant, Loughborough University, UK",
+      "Katherine Aske, Edinburgh Napier University,\n                        UK"
+    ],
+    "abstract": "This article examines the ethical considerations and broader issues around access\n                           to digitised historical medical \n                           images. These illustrations and, later, photographs are often extremely sensitive,\n                           representing disability, disease, \n                           gender, and race in potentially harmful and problematic ways. In particular, the original\n                           metadata for such images can \n                           include demeaning and sometimes racist terms. Some of these images show sexually explicit\n                           and violent content, as well \n                           as content that was obtained without informed consent. Hiding these sensitive images\n                           can be tempting, and yet, archives \n                           are meant to be used, not locked away. Through a series of interviews with 10 archivists,\n                           librarians, and researchers \n                           based in the UK and US, the authors show that improved access to medical illustrations\n                           is \n                           essential to produce new knowledge in the humanities and medical research, as well\n                           as to bridge the gap between \n                           historical and modern understandings of the human body. Improving access to medical\n                           illustration can also help to \n                           address the âgender data gapâ, which has acquired mainstream visibility thanks to\n                           the work of activists such as \n                           Caroline Criado-Perez, the author of Invisible Women: Data Bias in a World Designed \n                              for Men. Users of historical medical archives are therefore a diverse group, which includes\n                           researchers in \n                           medicine, history, and medical and digital humanities, as well as artists, journalists,\n                           and activists.\n                           \n                           In order to improve discoverability and facilitate access to these archives in an\n                           ethical way, this article highlights \n                           the importance of appropriate metadata, which can be enhanced through the use of artificial\n                           intelligence (AI) tools. \n                           Indeed, AI can be used to create new metadata when original information is incomplete\n                           or is missing altogether, or \n                           when it includes problematic language. AI can also help with the disaggregation of\n                           data by gender and/or \n                           racial ethnicity. Moreover, it can recommend similar images to allow users to explore\n                           other parts of the collections. \n                           However, AI can also pose issues, for example when it suggests inappropriate metadata\n                           or similarity search results. \n                           Keeping humans in the loop is therefore essential when applying AI to sensitive medical\n                           images. Ultimately, this article \n                           argues that access to sensitive images cannot be separated from responsibility. Recommendations\n                           are made to help \n                           cultural heritage institutions find the right balance, to provide access for research\n                           and education, and to also protect \n                           children and other vulnerable audiences from encountering images that can be described\n                           as shocking and even \n                           traumatising.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Capturing Captions: Using AI to Identify and Analyse Image Captions in a Large Dataset\n                        of Historical Book \n                        Illustrations",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000740/000740.html",
+    "authors": "Julia Thomas, School of English Communication and Philosophy, Cardiff University;\n                        Irene Testini, Special Collections and Archives, Cardiff University",
+    "author_list": [
+      "Julia Thomas, School of English Communication and Philosophy, Cardiff University",
+      "Irene Testini, Special Collections and Archives, Cardiff University"
+    ],
+    "abstract": "This article outlines how AI methods can be used to identify image captions in a large\n                           dataset of digitised historical book illustrations. This \n                           dataset includes over a million images from 68,000 books published between the eighteenth\n                           and early twentieth centuries, covering works of \n                           literature, history, geography, and philosophy. The article has two primary objectives.\n                           First, it suggests the added value of captions in making \n                           digitized illustrations more searchable by picture content in online archives. To\n                           further this objective, we describe the methods we have used to \n                           identify captions, which can effectively be re-purposed and applied in different contexts.\n                           Second, we suggest how this research leads to new \n                           understandings of the semantics and significance of the captions of historical book\n                           illustrations. The findings discussed here mark a critical \n                           intervention in the fields of digital humanities, book history, and illustration studies.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Deep Learning for Historical Cadastral Maps and Satellite Imagery Analysis: \n                        Insights from Styria's Franciscean Cadastre",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000744/000744.html",
+    "authors": "Wolfgang Thomas GÃ¶derle, University of Innsbruck; Max Planck Institute of Geoanthropology;\n                        Fabian Rampetsreiter, University of Graz; Christian Macher, Know Center; Katrin Mauthner,\n                        Know Center; Oliver Pimas, Know Center",
+    "author_list": [
+      "Wolfgang Thomas GÃ¶derle, University of Innsbruck",
+      "Max Planck Institute of Geoanthropology",
+      "Fabian Rampetsreiter, University of Graz",
+      "Christian Macher, Know Center",
+      "Katrin Mauthner,\n                        Know Center",
+      "Oliver Pimas, Know Center"
+    ],
+    "abstract": "Cadastres from the 19th century are a complex as well as rich source for historians\n                           and archaeologists, the study of which \n                           presents great challenges. For archaeological and historical remote sensing, we have\n                           trained several Deep Learning models, CNNs, \n                           and Vision Transformers to extract large-scale data from this knowledge representation.\n                           We present the principle results of our \n                           work here and demonstrate our browser-based tool that allows researchers and public\n                           stakeholders to quickly identify spots that \n                           featured buildings in the 19th century Franciscean cadastre. The tool not only supports\n                           scholars and fellow researchers in \n                           building a better understanding of the settlement history of the region of Styria;\n                           it also helps public \n                           administration and fellow citizens to swiftly identify areas of heightened sensibility\n                           with regard to the cultural heritage of the \n                           region.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "âOpenâ or âCloseâ Research Instruments? Conflicting Rationales in the\n                     \t\t\t\t\tOrganization of Early Digital Medieval History in Europe (1960â1990).",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000741/000741.html",
+    "authors": "Edgar Lejeune, Vossius Center for the History of Humanities and Sciences (University\n                     of Amsterdam)",
+    "author_list": [
+      "Edgar Lejeune, Vossius Center for the History of Humanities and Sciences (University\n                     of Amsterdam)"
+    ],
+    "abstract": "From the late 1940s onwards, humanities scholars used computers in order to create\n                        new types of research\n                        \t\t\t\t\tinstruments, e.g., databases, digital scholarly editions of texts and/or archives,\n                        computer programs, etc. Their\n                        \t\t\t\t\tambitions in doing so consisted in saving time in tedious, repetitive and error-prone\n                        scholarly tasks, enhancing\n                        \t\t\t\t\tthe circulation of data and/or scholarly information, or even contributing to\n                        the âprogressâ of an entire\n                        \t\t\t\t\tdiscipline. Sharing these research instruments with interested colleagues was\n                        then crucial for these scholars.\n                        \t\t\t\t\tHowever, each of these humanities computing collectives developed at the time\n                        its own idiosyncratic procedures for\n                        \t\t\t\t\tediting, analyzing, and publishing computer-recorded material. This profoundly\n                        affected the possibility for these\n                        \t\t\t\t\tresearch instruments to circulate among scholars.\n                        \t\t\t\tIn this article, I present how medievalists debated about a possible circulation\n                        of these digital research\n                        \t\t\t\t\tinstruments in that context, and how it contributes to the development of an\n                        early âhumanities computingâ\n                        \t\t\t\t\torganization in Europe. I show how medievalistsâ ambitions raised a whole series\n                        of material and intellectual\n                        \t\t\t\t\tdifficulties which are still essential in our current DH practices and organizations.\n                        What data should we edit (and\n                        \t\t\t\t\tthus, what data are worth sharing)? In what form should we publish these datasets?\n                        And do we need common rules for\n                        \t\t\t\t\tthis purpose? I argue that a precise history of early DH communities highlights\n                        a strong continuity with\n                        \t\t\t\t\tcontemporary DH issues as well as the importance of historical studies of our\n                        field.",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Lilypond Music-Notation Software in the Digital-Humanities Toolbox",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000573/000573.html",
+    "authors": "Andrew A. Cashner, University of Rochester",
+    "author_list": [
+      "Andrew A. Cashner, University of Rochester"
+    ],
+    "abstract": "The music-notation software Lilypond generates high-quality music typography from\n                        a plain-text input format;\n                        \t\t\t\t\talmost every aspect of the program can be customized and programmed, and the\n                        system lends itself well to automation\n                        \t\t\t\t\tand batch processing. Lilypond offers a âminimal computingâ alternative to bloated,\n                        costly, and hegemonic\n                        \t\t\t\t\tgraphical programs. Like many free software tools, however, Lilypond still exacts\n                        a cost in time and training\n                        \t\t\t\t\tneeded to overcome an unwieldly interface and adapt the tool for scholarly purposes.\n                        The author developed a system\n                        \t\t\t\t\tcalled lirio that enabled the production of two critical editions and a monograph\n                        in\n                        \t\t\t\t\tLilypond (integrated with LaTeX). The system provides a new semantic-markup interface\n                        to Lilypond that enables\n                        \t\t\t\t\tscholars to think about typography separately from musical content; a range of\n                        expanded Lilypond functionality\n                        \t\t\t\t\tincluding incipit staves, mensural coloration brackets, and editorial annotations;\n                        and a stricter input format that\n                        \t\t\t\t\tmakes Lilypond files easier to maintain. The author also developed the prototype\n                        ly2mei\n                        \t\t\t\t\tcompiler to demonstrate how Lilypond files can be converted to MEI-XML, overcoming\n                        a major limitation in Lilypondâs\n                        \t\t\t\t\texport abilities. The article argues that scholars will be best served by a simple,\n                        consistent, meaningful\n                        \t\t\t\t\tinterface in a format that can be shared and converted. An extension of Lilypond\n                        like lirio demonstrates the considerable potential of this tool for enterprising and\n                        patient scholars whose\n                        \t\t\t\t\tneeds are not met by other tools. Lilypond provides a case study for how to make\n                        open-source, free-license tools\n                        \t\t\t\t\twork for our own needs as digital humanists.",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "LemonizeTBX: Design and Implementation of a New Converter from TBX to\n                     OntoLex-Lemon",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000745/000745.html",
+    "authors": "Andrea Bellandi, Institute for Computational Linguistics \"A. Zampolli\" CNR, Via Moruzzi\n                     1, 56124, Pisa - Italy; Giorgio Maria Di Nunzio, Department of Information Engineering,\n                     University of Padova, Via Gradenigo 6/b, 35131 Padova, Italy; Silvia Piccini, Institute\n                     for Computational Linguistics \"A. Zampolli\" CNR, Via Moruzzi 1, 56124, Pisa - Italy;\n                     Federica Vezzani, Department of Linguistic and Literary Studies, University of Padova,\n                     Via Elisabetta Vendramini, 13 35137 Padova, Italy",
+    "author_list": [
+      "Andrea Bellandi, Institute for Computational Linguistics \"A. Zampolli\" CNR, Via Moruzzi\n                     1, 56124, Pisa - Italy",
+      "Giorgio Maria Di Nunzio, Department of Information Engineering,\n                     University of Padova, Via Gradenigo 6/b, 35131 Padova, Italy",
+      "Silvia Piccini, Institute\n                     for Computational Linguistics \"A. Zampolli\" CNR, Via Moruzzi 1, 56124, Pisa - Italy",
+      "Federica Vezzani, Department of Linguistic and Literary Studies, University of Padova,\n                     Via Elisabetta Vendramini, 13 35137 Padova, Italy"
+    ],
+    "abstract": "In this paper, we introduce LemonizeTBX, a converter that enhances interoperability\n                        between terminological and\n                        lexicographical frameworks, acknowledging their divergent data modelling approaches.\n                        First, we present the\n                        theoretical implications of a conversion from the TermBase eXchange (TBX) concept-oriented\n                        framework to the\n                        OntoLex-Lemon sense-centred standpoint within Semantic Web technologies. Then, we\n                        illustrate the prototype version\n                        of the converter, designed as an interactive tool engaging terminologists in the conversion\n                        process.",
+    "publication_date": "2024-06-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Towards a National Data Architecture for Cultural Collections: Designing the Australian\n                     Cultural Data \n                     Engine",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000678/000678.html",
+    "authors": "Rachel Fensham, University of Melbourne; Australian Cultural Data Engine; Tyne Daile\n                     Sumner, Australian National University; Australian Cultural Data Engine; Nat Cutter,\n                     University of Melbourne; Australian Cultural Data Engine; George Buchanan, RMIT University;\n                     Rui Liu, University of Melbourne; Justin Munoz, Independent Scholar; James Smithies,\n                     Australian National University; Ivy Zheng, University of Newcastle; David Carlin,\n                     RMIT University; Erik Champion, University of South Australia; Hugh Craig, University\n                     of Newcastle; Scott East, University of New South Wales; Chris Hay, Flinders University;\n                     Lisa M. Given, RMIT University; John Macarthur, University of Queensland; David McMeekin,\n                     Curtin University; Joanna Mendelssohn, University of Melbourne; Deborah van der Plaat,\n                     University of Queensland",
+    "author_list": [
+      "Rachel Fensham, University of Melbourne",
+      "Australian Cultural Data Engine",
+      "Tyne Daile\n                     Sumner, Australian National University",
+      "Australian Cultural Data Engine",
+      "Nat Cutter,\n                     University of Melbourne",
+      "Australian Cultural Data Engine",
+      "George Buchanan, RMIT University",
+      "Rui Liu, University of Melbourne",
+      "Justin Munoz, Independent Scholar",
+      "James Smithies,\n                     Australian National University",
+      "Ivy Zheng, University of Newcastle",
+      "David Carlin,\n                     RMIT University",
+      "Erik Champion, University of South Australia",
+      "Hugh Craig, University\n                     of Newcastle",
+      "Scott East, University of New South Wales",
+      "Chris Hay, Flinders University",
+      "Lisa M. Given, RMIT University",
+      "John Macarthur, University of Queensland",
+      "David McMeekin,\n                     Curtin University",
+      "Joanna Mendelssohn, University of Melbourne",
+      "Deborah van der Plaat,\n                     University of Queensland"
+    ],
+    "abstract": "This article summarises the aims, methods, information architecture, outputs, and\n                        innovations of the Australian Cultural Data Engine \n                        (ACD-Engine), a project that harnesses leading cultural databases to build bridges\n                        to research, industry, and government. The project \n                        investigates digital heritage collections, data ontologies, and interoperability,\n                        building an information architecture to enhance the \n                        open sharing of Australian cultural data. Working with a cross-disciplinary team,\n                        the ACD-Engine establishes conceptual and technical \n                        frameworks for better understanding the platforms and uses of cultural data across\n                        a range of national and international contexts. This \n                        new cyber-infrastructure advances cultural data aggregation and interoperability whilst\n                        prioritising data quality and domain \n                        distinctiveness to answer new research questions across disciplines. As such, the\n                        ACD-Engine provides a novel approach to data \n                        management and data modelling in the arts and humanities that has significant implications\n                        for digital collections, digital humanities, \n                        and data analytics.",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Graph based modelling\n                     of prosopographical datasets. Case study: Romans 1by1",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000710/000710.html",
+    "authors": "Rada Varga, BabeÈ-Bolyai University; Stefan Bornhofen, CY Cergy Paris University",
+    "author_list": [
+      "Rada Varga, BabeÈ-Bolyai University",
+      "Stefan Bornhofen, CY Cergy Paris University"
+    ],
+    "abstract": "In this paper, we present and discuss a promising research avenue, that is the use\n                        of\n                        graph-based models and software for prosopographical data sets. Our case study will\n                        be constituted by Romans 1by1 (http://romans1by1.com/), a digital-born prosopography\n                        focusing on people attested in classical era inscriptions; it presently hosts\n                        approximately 18,000 open access persons files. The project aimed at employing new\n                        techniques and methodologies that come from other fields (i.e. computer science),\n                        in\n                        order to approach the study of ancient population in an innovative way, to ease the\n                        research, and to create an open-access tool, available for the academic community.\n                        In\n                        the scope of this paper, we use Romans1by1 as an example to explore the perspectives\n                        of ingesting the information from a prosopographical relational database into a graph\n                        database.",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "From Archive to Database: Using Crowdsourcing, TEI, and Collaborative Labor to Construct\n                     the \n                     Maria Edgeworth Letters Project",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000424/000424.html",
+    "authors": "Hilary Havens, University of Tennessee, Knoxville; Eliza Alexander Wilcox, University\n                     of Tennessee, Knoxville; Meredith L. Hale, University of Tennessee, Knoxville; Jamie\n                     Kramer, University of Tennessee, Knoxville",
+    "author_list": [
+      "Hilary Havens, University of Tennessee, Knoxville",
+      "Eliza Alexander Wilcox, University\n                     of Tennessee, Knoxville",
+      "Meredith L. Hale, University of Tennessee, Knoxville",
+      "Jamie\n                     Kramer, University of Tennessee, Knoxville"
+    ],
+    "abstract": "This article unpacks the archival, textual, and encoded layers that comprise the Maria Edgeworth Letters Project \n                        (MELP), an open-access digital archive containing the correspondence of the Anglo-Irish\n                        Regency author \n                        Maria Edgeworth and her circle. These layers reveal the impossibility of flattening\n                        or standardizing our work and instead \n                        advocate for a more inclusive and collaborative digital humanities model that accommodates\n                        both institutional and volunteer labor. Just as \n                        different methods were used to approach each archive and manage our project across\n                        multiple institutions, each transcription requires a \n                        different level of care, especially as various notes and collaborators are cited in\n                        the final project. Through the use of TEI, we can \n                        flexibly represent diverse aspects of each letter while still maintaining a database-readable\n                        structure. We endeavor to connect each person, \n                        place, or work identified in Edgeworth's letters and our database to a larger network\n                        of linked data in order to place our \n                        project in conversation with other archival resources. For entities that are unidentified\n                        or unknown, we create new name authority files \n                        or produce internal data files that can be viewed by our collaborators and users.\n                        MELP's flexible structure \n                        thus allows it to strive for interoperability while refusing to efface the individual\n                        traces of its collaborators, entities, and material \n                        artifacts.",
+    "publication_date": "2024-05-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "A Review of James Littleâs The Making of Samuel Beckettâs\n                        \t\t\t\t\t\t\tNot I / Pas moi, That Time /\n                        \t\t\t\t\t\t\tCette fois and Footfalls / Pas (2021)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000492/000492.html",
+    "authors": "CÃ©line Thobois-Gupta, Trinity College Dublin",
+    "author_list": [
+      "CÃ©line Thobois-Gupta, Trinity College Dublin"
+    ],
+    "abstract": "This review highlights the main achievements of James Littleâs The Making of Samuel Beckettâs\n                           \t\t\t\t\t\t\tNot I / Pas moi, That Time /\n                           \t\t\t\t\t\t\tCette fois and Footfalls / Pas (2021).",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "A Review of Feminist in a Software Lab: Difference +\n                        \t\t\t\t\t\tDesign (2018)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000743/000743.html",
+    "authors": "Diane K. Jakacki, Bucknell University",
+    "author_list": [
+      "Diane K. Jakacki, Bucknell University"
+    ],
+    "abstract": "This review ofÂ Feminist in a Software Lab: Difference + Design (2018)Â considers Tara\n                        \t\t\t\t\tMcPherson's ambitious and compelling reflections on the Vectors Lab and attendant\n                        \t\t\t\t\tjournal housed at the University of Southern California, as well as the development\n                        of the Scalar web publication environment.",
+    "publication_date": "2024-04-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "The Humans and Algorithms of Music Recommendation: A Review of Computing Taste (2022)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000576/000576.html",
+    "authors": "Jacob Pleasants, University of Oklahoma",
+    "author_list": [
+      "Jacob Pleasants, University of Oklahoma"
+    ],
+    "abstract": "In Computing Taste, Nick Seaver conducts an anthropological\n                        study of the technologists who design algorithmic music recommendation systems. He\n                        explores their ways of thinking and talking about music, taste, and computation to\n                        better understand their technological design approaches. By highlighting the humans\n                        behind the machines, Computing Taste shows how to think about\n                        computer algorithms as sociotechnical systems.",
+    "journal": "Digital Humanities Quarterly"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/2/index.html",
+    "language": "en]Â",
+    "title": "Digital Methods in Literary Criticism: A Review of Digital Humanities\n                     and Literary Studies (2022)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/2/000580/000580.html",
+    "authors": "Lili Wang, Harbin Engineering University; Tianxiang Chen, Harbin Engineering University",
+    "author_list": [
+      "Lili Wang, Harbin Engineering University",
+      "Tianxiang Chen, Harbin Engineering University"
+    ],
+    "abstract": "In Digital Humanities and Literary Studies, Martin Paul\n                        Eve discusses various cases of digital technology in the analysis of literary studies\n                        and examines how digital tools influence literary interpretation. Martin skillfully\n                        navigates the complex landscape of digital methodologies, offering readers a holistic\n                        view of the transformative influence of literary analysis.",
+    "journal": "Digital Humanities Quarterly"
+  }
+]

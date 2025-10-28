@@ -1,0 +1,497 @@
+[
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Working on and with\n                        Categories for Text Analysis: Challenges and Findings from and for Digital Humanities\n                        Practices",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000704/000704.html",
+    "authors": "Dominik Gerstorfer, Technical University of Darmstadt; Evelyn Gius, Technical University\n                        of Darmstadt; Janina Jacke, Kiel University",
+    "author_list": [
+      "Dominik Gerstorfer, Technical University of Darmstadt",
+      "Evelyn Gius, Technical University\n                        of Darmstadt",
+      "Janina Jacke, Kiel University"
+    ],
+    "abstract": "This is the editorial of the special issue âWorking on and with\n                           Categories for Text Analysis.â",
+    "publication_date": "2023-07-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Front Matter"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Interlinking Text and Data with Semantic Annotation and Ontology Design Patterns to\n                        Analyse Historical Travelogues",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000726/000726.html",
+    "authors": "Sandra Balck, Leibniz Institute for East and Southeast European Studies (IOS) Regensburg;\n                        Ingo Frank, Leibniz Institute for East and Southeast European Studies (IOS) Regensburg;\n                        Hermann Beyer-Thoma, Leibniz Institute for East and Southeast European Studies (IOS)\n                        Regensburg; Anna Ananieva, Leibniz Institute for East and Southeast European Studies\n                        (IOS) Regensburg",
+    "author_list": [
+      "Sandra Balck, Leibniz Institute for East and Southeast European Studies (IOS) Regensburg",
+      "Ingo Frank, Leibniz Institute for East and Southeast European Studies (IOS) Regensburg",
+      "Hermann Beyer-Thoma, Leibniz Institute for East and Southeast European Studies (IOS)\n                        Regensburg",
+      "Anna Ananieva, Leibniz Institute for East and Southeast European Studies\n                        (IOS) Regensburg"
+    ],
+    "abstract": "This paper presents a first draft of the ongoing work on the edition of Franz Xaver\n                           Bronnerâs travelogues, in which we apply a semantic model that combines widely accepted\n                           standards (such as CIDOC CRM, Dublin Core, SKOS etc.) with project-specific elements\n                           and TEI. We address the question of category development for time, space and events\n                           through text encoding and semantic annotation, and their assets for research while\n                           focusing on the current DFG-funded project âDigital Edition of Historical Traveloguesâ\n                           (DEHisRe).",
+    "publication_date": "2023-12-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Category Development at the Interface of Interpretive Pragmalinguistic Annotation\n                        and Machine Learning: Annotation, detection and classification of linguistic routines\n                        of discourse referencing in political debates",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000720/000720.html",
+    "authors": "Michael Bender, Technical University of Darmstadt; Maria Becker, University of Heidelberg;\n                        Carina Kiemes, Technical University of Darmstadt; Marcus MÃ¼ller, Technical University\n                        of Darmstadt",
+    "author_list": [
+      "Michael Bender, Technical University of Darmstadt",
+      "Maria Becker, University of Heidelberg",
+      "Carina Kiemes, Technical University of Darmstadt",
+      "Marcus MÃ¼ller, Technical University\n                        of Darmstadt"
+    ],
+    "abstract": "In this paper, we present a case study on quality criteria for the robustness of categories\n                           in pragmalinguistic tagset development. We model a number of classification tasks\n                           for linguistic routines of discourse referencing in the plenary minutes of the German\n                           Bundestag. In the process, we focus and reflect on three fundamental quality criteria:\n                           1. segmentation, i.e. size of the annotated segments (e.g. words, phrases or sentences),\n                           2. granularity, i.e. degrees of content differentiation and 3. interpretation depth,\n                           i.e. the degree of inclusion of linguistic knowledge, co-textual knowledge and extra-linguistic,\n                           context-sensitive knowledge. With the machine learnability of categories in mind,\n                           our focus is on principles and conditions of category development in collaborative\n                           annotation. Our experiments and tests on pilot corpora aim to investigate to which\n                           extent statistical measures indicate whether interpretative classifications are machine-reproducible\n                           and reliable. To this end, we compare gold-standard datasets annotated with different\n                           segment sizes (phrases, sentences) and categories with different granularity, respectively.\n                           We conduct experiments with different machine learning frameworks to automatically\n                           predict labels from our tagset. We apply BERT (), a pre-trained neural transformer\n                           language model which we finetune and constrain for our labelling and classification\n                           tasks, and compare it against Naive Bayes as a probabilistic knowledge-agnostic baseline\n                           model. The results from these experiments contribute to the development and reflection\n                           of our category systems.",
+    "publication_date": "2023-12-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Making the Whole\n                        Greater than the Sum of its Parts: Taxonomy development as a site of negotiation and\n                        compromise in an interdisciplinary software development project",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000701/000701.html",
+    "authors": "Jennifer C. Edmond, Trinity College Dublin; Alejandro Benito Santos, University of\n                        Salamanca; Michelle Doran, Digital Repository of Ireland; Roberto TherÃ³n, University\n                        of Salamanca; MichaÅ Kozak, Backbase; Cezary Mazurek, Institute of Bioorganic Chemistry\n                        of the Polish Academy of Sciences; Eveline Wandl-Vogt, Austrian Academy of Sciences;\n                        Aleyda Rocha Sepulveda, Austrian Academy of Sciences",
+    "author_list": [
+      "Jennifer C. Edmond, Trinity College Dublin",
+      "Alejandro Benito Santos, University of\n                        Salamanca",
+      "Michelle Doran, Digital Repository of Ireland",
+      "Roberto TherÃ³n, University\n                        of Salamanca",
+      "MichaÅ Kozak, Backbase",
+      "Cezary Mazurek, Institute of Bioorganic Chemistry\n                        of the Polish Academy of Sciences",
+      "Eveline Wandl-Vogt, Austrian Academy of Sciences",
+      "Aleyda Rocha Sepulveda, Austrian Academy of Sciences"
+    ],
+    "abstract": "This paper describes the experience of a group of interdisciplinary researchers and\n                           research professionals involved in the PROgressive VIsual DEcision-making in Digital\n                           Humanities (PROVIDEDH) project, a four-year project funded within the CHIST-ERA call\n                           2016 for the topic âVisual Analytics for Decision Making under\n                           Uncertainty â VADMUâ. It contributes to the academic literature on how\n                           digital methods can enhance interdisciplinary cooperative work by exploring the\n                           collaboration involved in developing visualisations to lead decision-making in\n                           historical research in a specific interdisciplinary research setting. More\n                           specifically, we discuss how the cross-disciplinary design of a taxonomy of sources\n                           of uncertainty in Digital Humanities (DH), a âprofoundly\n                           collaborative enterpriseâ built at the intersection of computer science and\n                           humanities research, became not just an instrument to organise data, but also a tool\n                           to negotiate and build compromises between different communities of practice.",
+    "publication_date": "2023-07-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Categorising Legal\n                        Records â Deductive, Pragmatic, and Computational Strategies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000708/000708.html",
+    "authors": "Marlene Ernst, University of Passau; Sebastian Gassner, University of Passau; Markus\n                        Gerstmeier, University of Passau; Malte Rehbein, University of Passau",
+    "author_list": [
+      "Marlene Ernst, University of Passau",
+      "Sebastian Gassner, University of Passau",
+      "Markus\n                        Gerstmeier, University of Passau",
+      "Malte Rehbein, University of Passau"
+    ],
+    "abstract": "Reprocessing printed source material and facilitating large-scale qualitative as well\n                           as quantitative analyses with digital methods poses many challenges. A case study\n                           on\n                           approximately 10,000 inventory entries for legal cases from the Special Court Munich\n                           (1933â1945) highlights those and offers a glimpse into a digitisation workflow that\n                           allows for in-depth computer-aided analysis. For this paper, different methods and\n                           procedures for developing categorisation systems for legal charges are discussed.",
+    "publication_date": "2023-07-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Made to Be a Woman: A case study on the categorization of gender using an individuation-based\n                        approach in the analysis of literary texts",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000728/000728.html",
+    "authors": "Mareike Schumacher, University of Regensburg; Marie FlÃ¼h, Hamburg University",
+    "author_list": [
+      "Mareike Schumacher, University of Regensburg",
+      "Marie FlÃ¼h, Hamburg University"
+    ],
+    "abstract": "In this article we analyze Simone de Beauvoirâs The Second Sex in order to come up with a category system including gender categories that do not\n                           only represent a binary notion but also include non-binary forms of gender. By manually\n                           annotating and then visualizing features of gender roles as a networked graph and\n                           analyzing the resulting âgender sphereâ we come up with two category systems, one\n                           containing five, the other one four gender categories, each of which contain a number\n                           of gender roles. We compare the gender sphere Beauvoir creates in her text with one\n                           resulting from the analysis of narrative texts that she used as references for her\n                           analysis of gender roles. In this fiction corpus, we annotated character features,\n                           clothes and gender roles, evaluated them quantitatively and then matched them with\n                           the gender sphere. Thus it becomes visible that the literary corpus creates a scalar\n                           notion of gender ranging from a female to a male pole with a neutral center. Roles\n                           relevant for and characters showing traits of gender-diversity are set at the margins.\n                           Unlike this scalar notion Beauvoir works towards a more spherical understanding of\n                           gender where roles relevant for gender-diversity are well integrated into the center\n                           of the gender sphere. Although Beauvoirâs gender sphere cannot be mapped onto the\n                           graph data of the fiction corpus, it does offer a good starting point for macro- and\n                           microanalysis of literary characters, the features, clothes and roles that are used\n                           to describe them and the resulting gender specific profiling.",
+    "publication_date": "2023-12-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Categorial Relations in (Re)constructing Topoi and in (Re)modeling Topology as a Methodology:\n                        Vertical, horizontal, heuristic and epistemological interdependencies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000732/000732.html",
+    "authors": "Maria Hinzmann, University of Trier",
+    "author_list": [
+      "Maria Hinzmann, University of Trier"
+    ],
+    "abstract": "The article reflects on the process of category development and category application\n                           that was relevant for the analysis of topoi in a specific corpus of travelogues. In\n                           this process, the investigation of the corpus and the (re)modeling of topology as\n                           a methodology were closely intertwined. This includes the interconnected modeling\n                           of the category topos and the (re)construction of concrete topos concepts. The paper\n                           proposes a methodological framework that represents categorial relations understood\n                           as relations between different types of categories, different concepts as instantiations\n                           of the same category as well as relations between categories and different heuristic\n                           levels. In addition to the definition and spatial representation of these relations,\n                           the iterative dimension of research processes in the digital humanities is discussed\n                           with regard to categorial interdependencies. Against the background of this (meta)model\n                           and the discussion of concrete examples from the study of travelogues, perspectives\n                           on possible follow-up differentiations and conceivable future work are touched upon.",
+    "publication_date": "2024-01-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Systems of Intertextuality: Towards a formalization of text relations for manual annotation\n                        and automated reasoning",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000731/000731.html",
+    "authors": "Jan Horstmann, University of MÃ¼nster; Christian LÃ¼ck, University of MÃ¼nster; Immanuel\n                        Normann, University of MÃ¼nster",
+    "author_list": [
+      "Jan Horstmann, University of MÃ¼nster",
+      "Christian LÃ¼ck, University of MÃ¼nster",
+      "Immanuel\n                        Normann, University of MÃ¼nster"
+    ],
+    "abstract": "How can intertextual relations be formalized and annotated? What would be a coherent\n                           category system of intertextuality and which formalization is suitable to make it\n                           computable while not losing its expressiveness. Against the backdrop of the most influential\n                           classical theories of intertextuality, the article does not aim for an automatic detection\n                           of intertextual relations like many other digital humanities approaches did before,\n                           but suggests a formal and expandable model of the core of intertextuality with the\n                           means of description logic, i.e. it models relations and types of entities being related\n                           by them in a machine readable RDF format. The utilization of this theory-driven model\n                           is demonstrated by several examples of intertextual relations as discussed in literary\n                           studies.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Are Ontologies Trees or Lattices?",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000725/000725.html",
+    "authors": "C. M. Sperberg-McQueen, Black Mesa Technologies LLC; Claus Huitfeldt, University of\n                        Bergen",
+    "author_list": [
+      "C. M. Sperberg-McQueen, Black Mesa Technologies LLC",
+      "Claus Huitfeldt, University of\n                        Bergen"
+    ],
+    "abstract": "Ontologies, it is sometimes said, take the form of a hierarchy or tree: each class\n                           is subdivided into distinct subclasses with no cross classifications. But if the purpose\n                           of an ontology is to make possible useful inferences and to guide software users and\n                           developers, it is better to allow a more flexible structure. Using text annotation\n                           as an example (with concrete reference to the CATMA annotation tool), we argue that\n                           it will be more useful to structure ontologies as lattices, not trees.",
+    "publication_date": "2023-12-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Visualization of Categorization: How to see\n                        \t\t\t\t\tthe wood and the trees",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000703/000703.html",
+    "authors": "Ophir MÃ¼nz-Manor, The Open University of Israel; Itay Marienberg-Milikowsky, Ben-Gurion\n                        University of the Negev",
+    "author_list": [
+      "Ophir MÃ¼nz-Manor, The Open University of Israel",
+      "Itay Marienberg-Milikowsky, Ben-Gurion\n                        University of the Negev"
+    ],
+    "abstract": "In the article, we present, theorize and contextualize an investigation of\n                           \t\t\t\t\tfigurative language in a corpus of Hebrew liturgical poetry from late\n                           \t\t\t\t\tantiquity, from both a manual and a computational point of view. The study\n                           \t\t\t\t\ttouches upon questions of distribution and patterns of usage of figures of\n                           \t\t\t\t\tspeech as well as their literary-historical meanings. Focusing on figures\n                           \t\t\t\t\tof speech such as metaphors and similes, the corpus was first annotated\n                           \t\t\t\t\tmanually with markers on papers, and a few years later it was annotated\n                           \t\t\t\t\tmanually again, this time in a computer-assisted way, following a strictly\n                           \t\t\t\t\tcategorized approach, using CATMA (an online literary annotation tool). The\n                           \t\t\t\t\tdata was then transferred into ViS-Ã-ViS (an online visualization tool,\n                           \t\t\t\t\tdeveloped by MÃ¼nz-Manor and his team) that enables scholars to âsee the\n                           \t\t\t\t\t\twoodâ via various visualizations that single out, inter alia,\n                           \t\t\t\t\trepetitive patterns either at the level of the text or the annotations. The\n                           \t\t\t\t\ttool also enables one to visualize aggregated results concerning more than\n                           \t\t\t\t\tone text, allowing one to âzoom outâ and see the âforest aspectâ\n                           \t\t\t\t\tof the entire corpus or parts thereof. Interestingly, after visualizing the\n                           \t\t\t\t\tmaterial in this way, it often turns out that the categories themselves\n                           \t\t\t\t\tneed to be re-assessed. In other words, the categorization and\n                           \t\t\t\t\tvisualization in themselves create a sort of hermeneutical circle in which\n                           \t\t\t\t\tboth parts influence one another reciprocally.\n                           \t\t\t\tThrough the case study, we seek to demonstrate that, by using correct methods\n                           \t\t\t\t\tand tools (not only ViS-Ã-ViS but others also), one can ultimately use\n                           \t\t\t\t\tvisualization of categorization as the basis for what might be called\n                           \t\t\t\t\t\testablished speculation, or not-trivial\n                           \t\t\t\t\t\tgeneralization, which means, an interpretative act that tries\n                           \t\t\t\t\tto be based on clear findings, while at the same time enjoying the\n                           \t\t\t\t\tadvantages of âover interpretationâ. This approach, we argue, enables\n                           \t\t\t\t\tone to see the trees without losing sight of the wood, and vice versa; or\n                           \t\t\t\t\t\tâto give definitionâ\n                           \t\t\t\t\tâ at least tentatively â âto the microcosms and\n                           \t\t\t\t\t\t\tmacrocosms which describe the world around usâ, be they factual or fictional.",
+    "publication_date": "2023-07-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Annotating German in Austria: A Case-study of manual annotation in and for digital\n                        variationist linguistics",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000729/000729.html",
+    "authors": "Markus Pluschkovits, University of Vienna",
+    "author_list": [
+      "Markus Pluschkovits, University of Vienna"
+    ],
+    "abstract": "The following is a case study of manual annotation as used in a large-scale variationist\n                           linguist project focusing of spoken varieties of German in Austria. It showcases the\n                           technical architecture used for annotation, which unifies different granularities\n                           of tokenization through the corpus in a distinct entity designed for annotation. It\n                           furthermore lays out the hierarchical stand-off annotation used in the project Deutsch\n                           in Ãsterreich (âGerman in Austriaâ) and demonstrates how a semantic model for the\n                           hierarchical organization of annotations can bring transparency to the annotation\n                           process while also providing a sounder epistemological basis than monodimensional\n                           annotation.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "From Semi-structured Text to Tangible Categories:\n                        Analysing and annotating death lists in 18th century newspaper issues",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000711/000711.html",
+    "authors": "Claudia Resch, Austrian Academy of Sciences; Nina C. Rastinger, Austrian Academy of\n                        Sciences; Thomas Kirchmair, Austrian Academy of Sciences",
+    "author_list": [
+      "Claudia Resch, Austrian Academy of Sciences",
+      "Nina C. Rastinger, Austrian Academy of\n                        Sciences",
+      "Thomas Kirchmair, Austrian Academy of Sciences"
+    ],
+    "abstract": "Annotating â understood here as the process in which segments of a text are marked\n                           as belonging to a defined\n                           category  â can be seen as a key technique in many disciplines , especially for working\n                           with text in the Humanities [e.g. Unsworth 2000], the\n                           Computational Sciences (e.g. ; ), and the\n                           Digital Humanities . In the field of Digital Humanities, annotations of text are\n                           utilized, among other purposes, for the enrichment of a corpus or digital edition\n                           with (linguistic) information\n                           (e.g. ; ), for close and distant reading methods\n                           (e.g. ), or for machine learning techniques (e.g. ). Defining categories to shape\n                           data has been used in different text analysis contexts, including the study of\n                           toponyms (e.g. ) and biographical data (e.g. ).\n                           The paper at hand showcases the use of annotations within the Vienna Time Machine\n                           project (2020-2022, PI: Claudia\n                           Resch) which aims to connect different knowledge resources about historical Vienna\n                           via Named Entity Recognition\n                           (NER). More specifically, it discusses the challenges and potentials of annotating\n                           18th century death lists found\n                           in the Wien[n]erisches Diarium or Wiener Zeitung, an early modern newspaper which was first published in 1703 and has already been\n                           (partly)\n                           digitized in form of the so-called DIGITARIUM : Here, users can access over\n                           330 high-quality full text issues of the newspaper which contain a number of different\n                           text types, including\n                           articles, advertisements and more structured texts, such as arrival or death lists.\n                           The focus of this article lies\n                           on the semi-structured death lists, which do not only appear in almost every issue\n                           of the historical Wiener Zeitung, but are also relatively consistent in their structure and display a high\n                           semantic density: Each entry contains detailed information about a deceased person,\n                           such as their name, occupation,\n                           place of death, and age.\n                           Annotating these semi-structured list items opens up multiple possibilities: The resulting\n                           classified data can be\n                           used for efficient distant or scalable reading, quantitative analyses ,\n                           and as a gold standard for both rule-based and machine learning NER approaches (e.g.\n                           ). To reach this goal and as a first step of the annotation process, the project\n                           team conducted a close reading of various death lists from multiple decades to identify\n                           recurrent linguistic\n                           patterns and, based hereon, to develop a first expandable set of categories. This\n                           bottom-up approach resulted in\n                           five preliminary categories, namely person, occupation, place, cause-of-death, and\n                           age, which were color-coded  and, accompanied by annotated examples, documented in\n                           the form of annotation\n                           guidelines as intersubjectively applicable and concise as possible. These guidelines\n                           were then used by two\n                           researchers familiar with the historic material to annotate a randomly drawn and temporally\n                           distributed sample of\n                           500 death list entries in the browser-based environment Prodigy (https://prodi.gy).\n                           Hereby, the emphasis was put especially on emerging âchallengingâ cases, i.e. items\n                           where annotators were in doubt about their choice of category, the exact positioning\n                           of annotations or the\n                           necessity to annotate certain text segments at all. Whenever annotators encountered\n                           such ambiguous items, these\n                           were collected, grouped and â as a third step in the annotation process â discussed\n                           with an interdisciplinary group\n                           of linguists, historians and prosopographers. Within this collective, a solution for\n                           each group of issues was\n                           agreed on and incorporated into the annotation guidelines. Also, existing categories\n                           were revised where necessary.\n                           The new, more stable category system was then again used for a new sequence of annotation\n                           and discussion of\n                           ambiguities, resulting in an iterative process where annotation and category development\n                           became intertwined. This\n                           approach, explained in the article in more detail, demonstrates that tagsets are never\n                           entirely final, but always\n                           depend on particular knowledge interests and data material and that even the annotation\n                           of inherently\n                           semi-structured lists requires continuous critical reflection and considerable historical\n                           and linguistic\n                           knowledge.\n                           At the same time, it can be exemplified by this work that it is precisely these âchallengingâ\n                           cases which\n                           carry a great potential for gaining knowledge and can be considered central to the\n                           development of a valid\n                           annotation system (cf. ).",
+    "publication_date": "2023-07-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Developing Computational Models for Formalizing Concepts in the British Colonial India\n                        Corpus",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000724/000724.html",
+    "authors": "Shanmugapriya T, University of Toronto Scarborough",
+    "author_list": [
+      "Shanmugapriya T, University of Toronto Scarborough"
+    ],
+    "abstract": "The concepts embedded in humanities materials are unstructured and possess multifaceted\n                           attributes. New insights from these materials are derived through systematic qualitative\n                           study. However, for the purpose of quantitative analysis using digital humanities\n                           methods and tools, formalizing these concepts becomes imperative. The functionality\n                           of digital humanities relies on the deployment of formalized concepts and models.\n                           Formalization converts unstructured data into a more structured form. Concurrently,\n                           models function as representations created to closely examine the modeled subject,\n                           while metamodels define the structure and properties of these models. In this case,\n                           the absence of formalized concepts and models for studying the British India colonial\n                           corpus hampers the computational application to address humanities research questions\n                           quantitatively. The texts are intricate, and the format is non-standard, as colonial\n                           officials documented extensive information to govern and control the colonized people\n                           and land. In this scenario, the British India colonial corpus cannot be effectively\n                           utilized for topic-specific research questions employing advanced text mining without\n                           formalizing the concepts within it. This article addresses the questions of what the\n                           most effective approach is for identifying multifaceted concepts within the non-standard\n                           British colonial India corpus through models and how these concepts can be formalized\n                           using formal models. It also explores how metamodels can be developed based on this\n                           experiment for a similar corpus.",
+    "publication_date": "2023-12-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Case Study: Annotating the ambiguous modality of \"must\" in Jane Austenâs Emma",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000727/000727.html",
+    "authors": "Angelika Zirker, University of TÃ¼bingen; Michael GÃ¶ggelmann, University of TÃ¼bingen\n                        / University of Cologne",
+    "author_list": [
+      "Angelika Zirker, University of TÃ¼bingen",
+      "Michael GÃ¶ggelmann, University of TÃ¼bingen\n                        / University of Cologne"
+    ],
+    "abstract": "The case study is based on student annotations from a class on âDigital Methods in\n                           Literary Studiesâ taught in the English Studies / English Literatures and Cultures\n                           programme at TÃ¼bingen University. The annotation task consisted in tagging the ambiguous\n                           modality of must in Jane Austenâs novel Emma (1816). The article, in a first step, presents how the criteria for annotation task\n                           were developed on the basis of a close reading of the novel; these evolved into annotation\n                           guidelines which were then translated into tag sets for two annotation tools: CATMA\n                           and CorefAnnotator. The overall results of the annotation process are discussed, with\n                           a particular focus on the difficulties that emerged as well as (patterns of) mistakes\n                           and misconceptions across the groups and individual annotators. This approach will\n                           yield insights into challenges when annotating with a group in a teaching context\n                           as well as foreground conceptual difficulties when it comes to annotating complex\n                           phenomena in literary texts.",
+    "publication_date": "2023-12-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Automated\n                     \t\t\t\t\tTranscription of GÉ'Éz Manuscripts Using Deep Learning",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000682/000682.html",
+    "authors": "Samuel Grieggs, University of Notre Dame; Jessica Lockhart, University of Toronto;\n                     Alexandra Atiya, University of Toronto; Gelila Tilahun, University of Toronto; Suzanne\n                     Akbari, Institute for Advanced Study, Princeton, NJ; Eyob Derillo, SOAS, University\n                     of London; Jarod Jacobs, Warner Pacific College; Christine Kwon, University of Notre\n                     Dame; Michael Gervers, University of Toronto; Steve Delamarter, George Fox University;\n                     Alexandra Gillespie, University of Toronto; Walter Scheirer, University of Notre Dame",
+    "author_list": [
+      "Samuel Grieggs, University of Notre Dame",
+      "Jessica Lockhart, University of Toronto",
+      "Alexandra Atiya, University of Toronto",
+      "Gelila Tilahun, University of Toronto",
+      "Suzanne\n                     Akbari, Institute for Advanced Study, Princeton, NJ",
+      "Eyob Derillo, SOAS, University\n                     of London",
+      "Jarod Jacobs, Warner Pacific College",
+      "Christine Kwon, University of Notre\n                     Dame",
+      "Michael Gervers, University of Toronto",
+      "Steve Delamarter, George Fox University",
+      "Alexandra Gillespie, University of Toronto",
+      "Walter Scheirer, University of Notre Dame"
+    ],
+    "abstract": "This paper describes a collaborative project designed to meet the needs of\n                        \t\t\t\t\tcommunities interested in GÉ'Éz language texts â and other under-resourced\n                        \t\t\t\t\tmanuscript traditions â by developing an easy-to-use open-source tool that\n                        \t\t\t\t\tconverts images of manuscript pages into a transcription using optical character\n                        \t\t\t\t\trecognition (OCR). Our computational tool incorporates a custom data curation\n                        \t\t\t\t\tprocess to address the language-specific facets of GÉ'Éz coupled with a\n                        \t\t\t\t\tConvolutional Recurrent Neural Network to perform the transcription. An\n                        \t\t\t\t\topen-source OCR transcription tool for digitized GÉ'Éz manuscripts can be used\n                        \t\t\t\t\tby students and scholars of Ethiopian manuscripts to create a substantial and\n                        \t\t\t\t\tcomputer-searchable corpus of transcribed and digitized GÉ'Éz texts, opening\n                        \t\t\t\t\taccess to vital resources for sustaining the history and living culture of\n                        \t\t\t\t\tEthiopia and its people. With suitable ground-truth, our open-source OCR\n                        \t\t\t\t\ttranscription tool can also be retrained to read other under-resourced scripts.\n                        \t\t\t\t\tThe tool we developed can be run without a graphics processing unit (GPU),\n                        \t\t\t\t\tmeaning that it requires much less computing power than most other modern AI\n                        \t\t\t\t\tsystems. It can be run offline from a personal computer, or accessed via a web\n                        \t\t\t\t\tclient and potentially in the web browser of a smartphone. The paper describes\n                        \t\t\t\t\tour teamâs collaborative development of this first open-source tool for GÉ'Éz\n                        \t\t\t\t\tmanuscript transcription that is both highly accurate and accessible to\n                        \t\t\t\t\tcommunities interested in GÉ'Éz books and the texts they contain.",
+    "publication_date": "2023-07-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Reconstructing historical texts from fragmentary sources: Charles S. Parnell and the\n                     Irish crisis, 1880-86",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000697/000697.html",
+    "authors": "Eugenio Biagini, University of Cambridge; Patrick Geoghegan, Trinity College Dublin;\n                     Hugh Hanley, University of Cambridge; Aneirin Jones, University of Cambridge; Huw\n                     Jones, University of Cambridge",
+    "author_list": [
+      "Eugenio Biagini, University of Cambridge",
+      "Patrick Geoghegan, Trinity College Dublin",
+      "Hugh Hanley, University of Cambridge",
+      "Aneirin Jones, University of Cambridge",
+      "Huw\n                     Jones, University of Cambridge"
+    ],
+    "abstract": "Charles Stewart Parnell was one of the most controversial and effective leaders in\n                        the\n                        United Kingdom in the second half of the nineteenth century. Almost single-handedly,\n                        he transformed \n                        the proposal of Home Rule for Ireland from a languishing irrelevance to a mass-supported\n                        cause. \n                        Though the historiography on Parnell is substantial, his speeches â the main primary\n                        sources for \n                        accessing both his thinking and strategies â have never been collected or edited.\n                        One of the core \n                        questions in working towards an edition of his speeches was whether it would be possible\n                        \n                        to use automated methods on these fragmentary sources to reconstruct what Parnell\n                        actually said in them. \n                        We were also interested in how the reports varied, and what that variation might tell\n                        us about \n                        the practices and biases of the journalists who wrote them and the newspapers which\n                        published them. \n                        This article discusses the use of two digital tools in our attempts to answer these\n                        \n                        research questions: CollateX, which was designed by Digital Humanities practitioners\n                        for the comparison \n                        of textual variants, and SBERT Sentence Transformers, which establishes levels of\n                        similarity between texts. \n                        In this article we talk about how the application of digital methods to the corpus\n                        led us away \n                        from the idea of producing definitive reconstructions of the speeches, and towards\n                        a deeper \n                        understanding of the corpus and the journalistic practices which went into its creation.",
+    "publication_date": "2023-07-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Discourse cohesion in\n                     Xenophonâs On Horsemanship through Sketch Engine",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000683/000683.html",
+    "authors": "Victoria Beatrix Fendel, University of Oxford; Matthew T.Ireland, Sidney Sussex College,\n                     University of Cambridge",
+    "author_list": [
+      "Victoria Beatrix Fendel, University of Oxford",
+      "Matthew T.Ireland, Sidney Sussex College,\n                     University of Cambridge"
+    ],
+    "abstract": "We build a Sketch Engine corpus for Xenophonâs classical Greek scientific treatise\n                        On Horsemanship. Sketch Engine is a web-based\n                        corpus-analysis tool that allows the user to inspect the lexical makeup of a text\n                        (cf. keyword lists), explore the surroundings of select items (cf. concordances) and\n                        identify fixed expressions in a text (cf. n-grams). We make available our\n                        corpus-preparation tool and our corpus configuration file for Sketch Engine. We use\n                        the Sketch Engine corpus to detect discontinuous verbal multi-word expressions,\n                        specifically support-verb constructions (e.g. to take a\n                           decision). We examine how support-verb constructions â through their\n                        structural and lexical properties â aid discourse coherence and cohesion throughout\n                        Xenophonâs treatise. We furthermore examine how the recurring support-verb\n                        constructions in the treatise reflect the scientific register of the text. The\n                        article shows how an understudied category of lexico-syntactic device (support-verb\n                        constructions) in classical Greek majorly aids discourse cohesion, structurally and\n                        contextually speaking. It also shows how an understudied text in the form of a\n                        technical treatise (On Horsemanship) majorly furthers\n                        insight into scientific literacy of the classical period. Finally, by making\n                        available our corpus-preparation tool and code, we hope to further collaboration and\n                        adaptation and thus improvement of existing tools and counteract the multiplication\n                        of tools.",
+    "publication_date": "2023-07-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "History Harvesting: A Case Study in Documenting Local History",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000674/000674.html",
+    "authors": "Kimberly Woodring, Department of History, East Tennessee State University; Julie Fox-Horton,\n                     Cross-Disciplinary Studies, East Tennessee State University",
+    "author_list": [
+      "Kimberly Woodring, Department of History, East Tennessee State University",
+      "Julie Fox-Horton,\n                     Cross-Disciplinary Studies, East Tennessee State University"
+    ],
+    "abstract": "As a case study for the practice and application of digital history in a mid-size\n                        \n                        university history department, this paper analyzes two History Harvest events \n                        undertaken in a split-level digital history course. By examining the results of \n                        two local History Harvests, specifically through participation of the greater \n                        community, outside the university, and the preservation and digitization of the \n                        local historical items, we discuss the impact history harvests can have on a \n                        community, as well as history students. The primary goal of both History \n                        Harvests outlined in this paper was to work with the local community \n                        surrounding the university to preserve pieces of local history. This article \n                        provides guidelines for conducting a History Harvest including suggestions for \n                        community outreach, local university involvement with the greater community, and\n                        digitizing issues that might occur while conducting the Harvest.",
+    "publication_date": "2023-07-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Cluster Analysis in Tracing Textual Dependencies â a Case of Psalm 6 in 16th-century\n                     English Devotional Manuals",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000694/000694.html",
+    "authors": "Jerzy WÃ³jcik, The John Paul II Catholic University of Lublin",
+    "author_list": [
+      "Jerzy WÃ³jcik, The John Paul II Catholic University of Lublin"
+    ],
+    "abstract": "This article uses cluster analysis in order to track textual affinities and identify\n                        the sources of different versions of historical texts on the basis text of Psalm 6\n                        found in the 16th-century English manuals of devotion. The article offers a brief\n                        overview of the manuals of prayer examined, describes methods of cluster analysis\n                        used within the present work, and shows how cluster analysis can enrich and guide\n                        traditional philological knowledge.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Project Quintessence: Examining Textual\n                     \t\t\t\t\tDimensionality with a Dynamic Corpus\n                     \t\t\t\t\tExplorer",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000709/000709.html",
+    "authors": "Samuel Pizelo, UC Davis; Arthur Koehl, UC Davis; Chandni Nagda, University of Illinois\n                     at Urbana-Champaign; Carl Stahmer, UC Davis",
+    "author_list": [
+      "Samuel Pizelo, UC Davis",
+      "Arthur Koehl, UC Davis",
+      "Chandni Nagda, University of Illinois\n                     at Urbana-Champaign",
+      "Carl Stahmer, UC Davis"
+    ],
+    "abstract": "In this paper, we present a free and open-access web tool for exploring the\n                        \t\t\t\t\tEEBO-TCP early modern English corpus. Our tool combines several unsupervised\n                        \t\t\t\t\tcomputational techniques into a coherent exploratory framework that allows for\n                        \t\t\t\t\ttextual analysis at a variety of scales. Through this tool, we hope to integrate\n                        \t\t\t\t\tclose-reading and corpus-wide analysis with the wider scope that computational\n                        \t\t\t\t\tanalysis affords. This integration, we argue, allows for an augmentation of both\n                        \t\t\t\t\tmethods: contextualizing close reading practices within historically- and\n                        \t\t\t\t\tregionally-specific word usage and semantics, on the one hand, and concretizing\n                        \t\t\t\t\tthematic and statistical trends by locating them at the textual level, on the\n                        \t\t\t\t\tother. We articulate a design principle of textual dimensionality\n                        \t\t\t\t\tor approximating through visualization the abstract relationships between words\n                        \t\t\t\t\tin any text. We argue that Project Quintessence\n                        \t\t\t\t\trepresents a method for researchers to navigate archives at a variety of scales\n                        \t\t\t\t\tby helping to visualize the many latent dimensions present in texts.",
+    "publication_date": "2023-08-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "The Digital Environmental Humanities (DEH)\n                     \t\t\t\t\tin the Anthropocene: Challenges and Opportunities in an Era of Ecological\n                     \t\t\t\t\tPrecarity",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000714/000714.html",
+    "authors": "John Ryan, Southern Cross University; Lydia Hearn, Edith Cowan University; Paul Longley\n                     Arthur, Edith Cowan University",
+    "author_list": [
+      "John Ryan, Southern Cross University",
+      "Lydia Hearn, Edith Cowan University",
+      "Paul Longley\n                     Arthur, Edith Cowan University"
+    ],
+    "abstract": "Researchers in the complementary fields of the digital humanities and the\n                        \t\t\t\t\tenvironmental humanities have begun to collaborate under the auspices of\n                        \t\t\t\t\tthe digital environmental humanities (DEH). The overarching\n                        \t\t\t\t\taim of this emerging field is to leverage digital technologies in\n                        \t\t\t\t\tunderstanding and addressing the urgencies of the Anthropocene. Emphasizing\n                        \t\t\t\t\tDEHâs focus on natural and cultural vitality, this article begins with a\n                        \t\t\t\t\thistorical overview of the field. Crafting an account of the fieldâs\n                        \t\t\t\t\temergence, we argue that the present momentum toward DEH exhibits four\n                        \t\t\t\t\tbroad thematic strains including perennial eco-archiving; Anthropocene\n                        \t\t\t\t\tnarratives of loss; citizen ecohumanities; and human-plant-environment\n                        \t\t\t\t\trelations. Within each of the four areas, the article identifies how DEH\n                        \t\t\t\t\tideas have been implemented in significant projects that engage with,\n                        \t\t\t\t\tenvision, re-imagine, and devise communities for environmental action and\n                        \t\t\t\t\ttransformation. We conclude with suggestions for further bolstering DEH by\n                        \t\t\t\t\tdemocratizing environmental knowledge through open, community-engaged\n                        \t\t\t\t\tmethods.",
+    "publication_date": "2023-08-10",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "DH as Data: Establishing Greater Access through\n                     \t\t\t\t\tSustainability",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000715/000715.html",
+    "authors": "Alex Kinnaman, Virginia Tech; Corinne Guimont, Virginia Tech",
+    "author_list": [
+      "Alex Kinnaman, Virginia Tech",
+      "Corinne Guimont, Virginia Tech"
+    ],
+    "abstract": "This paper presents methodology and findings from a multi-case study exploring\n                        the use of\n                        \t\t\t\t\tpreservation and sustainability measures to increase access to digital humanities\n                        (DH)\n                        \t\t\t\t\tcontent. Specifically, we seek to develop a workflow to both prepare DH content\n                        for\n                        \t\t\t\t\tpreservation while enhancing the accessibility of the project. This work is based\n                        on the\n                        \t\t\t\t\tidea of treating DH as traditional data by applying data curation and digital\n                        preservation\n                        \t\t\t\t\tmethods to DH content. Our outcomes are an evaluation of the process and output\n                        using\n                        \t\t\t\t\tqualitative methods, publicly accessible and described project components on\n                        two Virginia\n                        \t\t\t\t\tTech projects, and a potential workflow that can be applied to future work. By\n                        breaking\n                        \t\t\t\t\tdown individual projects into their respective components of content, code, metadata,\n                        and\n                        \t\t\t\t\tdocumentation and examining each component individually for access and preservation,\n                        we\n                        \t\t\t\t\tcan begin migrating our digital scholarship to a sustainable, portable, and accessible\n                        \t\t\t\t\texistence.",
+    "publication_date": "2023-08-24",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Visualizing a Series: Aggregate Compositional Analysis of Botticelli's Commedia",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000719/000719.html",
+    "authors": "Nathaniel Corley, Amherst College",
+    "author_list": [
+      "Nathaniel Corley, Amherst College"
+    ],
+    "abstract": "Applying digital methods as inputs to an interpretive process, I expose compositional\n                        motifs within Sandro Botticelli's momentous\n                        Divina Commedia codex that depart from canonical manuscript illustrations. I then situate these \n                        visual findings within Quattrocento literary and artistic theory, arguing that Botticelli\n                        manipulated his compositional structures \n                        to harmonize with the humanist Cristoforo Landino's interpretation of the Commedia as an allegory for the\n                        soul's ascension from âdisorderâ to âorderâ. By leafing through the pages of Botticelli's\n                        manuscript and perceiving \n                        the striking structure and style of the illustrations, the observer could experience\n                        the incremental progress of Dante\n                        the Pilgrimâs soul â and perhaps the viewerâs own â through the different stages of\n                        hell to paradise. Ultimately, I reflect on \n                        the implications of digital methodologies within art history, and how these techniques\n                        may enrich or even challenge traditional \n                        modes of âseeingâ works of art.",
+    "publication_date": "2023-07-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/3/index.html",
+    "language": "en]Â",
+    "title": "Starting and Sustaining Digital Humanities/Digital\n                     Scholarships Centers: Lessons from the\n                     Trenches",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/3/000677/000677.html",
+    "authors": "Lynne Siemens, University of Victoria",
+    "author_list": [
+      "Lynne Siemens, University of Victoria"
+    ],
+    "abstract": "Along with the growth in Digital Humanities (DH) and Digital Scholarship (DS) as\n                        digital methods, resources, and tools for research, teaching and dissemination,\n                        interest in starting DH/DS centers as a means to support and sustain researchers and\n                        projects is fast increasing. Â For those leading these initiatives, it raises\n                        questions about the ways to engage possible stakeholders to develop support for a\n                        centre, apply existing models, secure funding sources, and many others.Â  This article\n                        contributes to this discussion by examining the experiences of ten DH/DS centers in\n                        North America and discerning smart practices for those wishing to start a similar\n                        center.Â  Often started by faculty or administrative champions, the interviewed\n                        centers have a long history of operations.Â  They offer a suite of activities and\n                        services, ranging from consulting, training, access to technology, project support,\n                        and others, with staff drawn from libraries, faculties, student ranks, and other\n                        locations. Â These efforts support teachers, researchers, and students in their\n                        efforts to undertake DH/DS projects.Â  The centers are often funded through a\n                        combination of base budgets and soft money and may be based in a library or faculty.Â \n                        The paper concludes with implications for practice for those wishing to start their\n                        own DH/DS center.",
+    "publication_date": "2023-10-06",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "3"
+  }
+]

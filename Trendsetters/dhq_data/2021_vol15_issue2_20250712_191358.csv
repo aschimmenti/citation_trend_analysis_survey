@@ -1,0 +1,144 @@
+abstract,article_url,author_list,authors,issue,issue_from_coins,issue_url,journal,language,publication_date,title,volume,volume_from_coins,year
+"This essay looks back on Johanna Druckerâs âHumanities Approaches to Graphical Displayâ
+                        (2011) ten years after its initial publication in Digital Humanities Quarterly, in particular Drucker's call to âreconceive all data as capta.â Drucker makes several
+                        crucial points about humanistic inquiry, but this essay argues against her embrace
+                        of capta as a replacement term for data in two ways: (1) furnishing a revised and
+                        expanded etymology for the terms data and (2) exploring the benefits of embracing
+                        concepts such as situated data rather than capta.",https://dhq.digitalhumanities.org/vol/15/2/000556/000556.html,"['Matthew Lavin, Data Analytics Program, Denison University']","Matthew Lavin, Data Analytics Program, Denison University",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-06-15,"Why Digital Humanists Should Emphasize Situated Data
+                     over Capta",15,015,2021
+"This paper offers a case study of the development of Hands-On Reading (https://hands-on-reading.atnu.ncl.ac.uk/login),
+                        a web app that explores the
+                        interconnections between digital reading and writing. The app was created as part
+                        of
+                        the AHRC-funded project âManuscripts after Print c.1450-1550:
+                        Producing and Reading Books during Technological Change,â which ran at
+                        Newcastle University between February 2019 and July 2020. It was initially designed
+                        to enable the project to ask two crucial questions: why does handwriting have an
+                        enduring relevance in a digital age; can a more hands-on approach to reading lead
+                        to
+                        a deeper engagement with a digital text? However, as this paper will show, the
+                        creation and testing of this app also raised a number of conceptual issues and
+                        technical challenges of broader relevance to the DH community, relating in particular
+                        to the question of whether reading and writing practices can be translated to the
+                        digital world.Â",https://dhq.digitalhumanities.org/vol/15/2/000558/000558.html,"['Aditi Nafde, Newcastle University', 'Matt Coneys Wainwright, Newcastle University', 'Kate\n                     Court, Newcastle University', 'Fiona Galston, Newcastle University', 'James Cummings,\n                     Newcastle University', 'Tiago Sousa Garcia, Newcastle University']","Aditi Nafde, Newcastle University; Matt Coneys Wainwright, Newcastle University; Kate
+                     Court, Newcastle University; Fiona Galston, Newcastle University; James Cummings,
+                     Newcastle University; Tiago Sousa Garcia, Newcastle University",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-07-17,"Hands-On Reading: An Experiment in Slow Digital
+                     Reading",15,015,2021
+"In this article, we present our reflections on hermeneutic data visualizations
+                        for digital literary studies. Hermeneutic approaches in the digital humanities
+                        have been rather agnostic about the epistemological premises of hermeneutic
+                        theory. These can be summarized as (1) differentiation author/text, (2)
+                        hermeneutic circle and (3) dependency text/recipient. In this article, we
+                        present the concept of hermeneutic visualization as a means of bridging the gap
+                        between âclassicâ literary hermeneutics and the emerging
+                        practice of digital literary hermeneutics. Since data visualization is based on
+                        epistemological premises stemming from the natural or social sciences, it is not
+                        well-equipped to meet hermeneutic demands. In this article, we argue that the
+                        digital humanities can meet hermeneutic demands through a critical interface and
+                        visualization concept. We discuss four postulates that can be used as guidelines
+                        and help transform âmore traditionalâ data visualization into
+                        hermeneutic visualization, while respecting the epistemological foundations of
+                        hermeneutic theory. We demonstrate the usefulness of the postulates with an
+                        interactive prototype Stereoscope designed to
+                        support them.In our article, we refer to the discussions and results of
+                        the three-year research project Three-Dimensional
+                           Dynamic Data Visualisation and Exploration for Digital Humanities
+                           Research (3DH) at the University of Hamburg (04/2016â12/2018).
+                        The considerations on hermeneutic visualizations presented here are
+                        therefore the result of a very productive collaboration. Therefore we cannot
+                        claim the presented ideas as our own.",https://dhq.digitalhumanities.org/vol/15/2/000547/000547.html,"['Rabea Kleymann, Leibniz Center for Literary and Cultural Research', 'Jan-Erik Stange,\n                     Freie UniversitÃ¤t Berlin']","Rabea Kleymann, Leibniz Center for Literary and Cultural Research; Jan-Erik Stange,
+                     Freie UniversitÃ¤t Berlin",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-06-15,"Towards Hermeneutic Visualization in Digital
+                     Literary Studies",15,015,2021
+"Hosted out of the University of Virginia and funded by the National Endowment for
+                        the Humanities, Digital Yoknapatawpha is an
+                        international and collaborative project composed of William Faulkner scholars
+                        and technologists. Its goal is to create a comprehensive database of all the
+                        locations, characters, and events in Faulknerâs Yoknapatawpha fictions with the
+                        aim of visualizing the data through a series of âdeep
+                        atlasesâ and other displays. This paper traces the development
+                        cycle of a supplementary narrative structure analysis dashboard that allows
+                        users to explore the chronology, narrative status, and date range of all of the
+                        texts set in his mythic county. In doing so, it bridges some of the significant
+                        gaps between narratological theory and computational methods, opens up a
+                        conversation about representing narrative data, and suggests some possible
+                        avenues for research with the dashboard.",https://dhq.digitalhumanities.org/vol/15/2/000548/000548.html,"['Johannes Burgers, Ashoka University']","Johannes Burgers, Ashoka University",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-06-15,"Imagining the Continuously Present Past:
+                     Visualizing William Faulknerâs Narratives and Digital
+                        Yoknapatawpha",15,015,2021
+"In this essay, we trace our early and ongoing development in creating a digital
+                        critical edition of J. Hector St. Jean de CrÃ¨vecoeurâs Letters from an American Farmer. We discuss our shift from print to
+                        digital publishing technologies and outline the challenges and lessons learned
+                        as two senior faculty members starting out in the digital humanities. The essay
+                        not only addresses our process in developing the digital edition but also our
+                        various experiences piloting the edition with our students. In several brief
+                        case studies, we analyze the value of integrating print vs. digital mediums into
+                        the classroom as well as our efforts to transfer editorial control over to our
+                        students, using the digital to teach them how to become curators of text.",https://dhq.digitalhumanities.org/vol/15/2/000552/000552.html,"['Mary Mcaleer Balkun, Seton Hall University', 'Diana Hope Polley, United States Air Force\n                     Academy']","Mary Mcaleer Balkun, Seton Hall University; Diana Hope Polley, United States Air Force
+                     Academy",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-06-15,"Going Digital: Teaching Crevecoeur in the
+                     Twenty-First Century",15,015,2021
+"There are a number of risks to interpretability found in the growing use of
+                        complicated computational methods within the humanities. Greater attention needs to
+                        be given to the format and presentation of the underlying data and the interpretation
+                        of any data-derived results. Visually appealing graphic renderings of data, high
+                        classification accuracy and confidence scores, and impressive summary statistics can
+                        be rhetorically structured to appeal to preconceived notions and commonplace
+                        understandings. While making arguments from the summary of significant features might
+                        be permissible in some applications of what is now commonly called data science,
+                        humanistic uses of computation put forward in the service of academic arguments
+                        require much greater access to and grounding in interpretable digital objects. When
+                        features are derived from text, these underlying features need to be shown and
+                        interpreted. This essay argues that claims made on behalf of computational models
+                        need to be evaluated and warranted by a set of shared assumptions and the ability
+                        to
+                        test and verify that the data are indeed comprehensible according to the norms of
+                        the
+                        shared interpretative community.",https://dhq.digitalhumanities.org/vol/15/2/000555/000555.html,"['James Dobson, Dartmouth College']","James Dobson, Dartmouth College",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2020-06-25,"Interpretable Outputs: Criteria for Machine Learning
+                     in the Humanities",15,015,2021
+"Alterations in historical manuscripts such as letters represent a promising field
+                        of
+                        research. On the one hand, they help understand the construction of text. On the
+                        other hand, topics that are being considered sensitive at the time of the manuscript
+                        gain coherence and contextuality when taking alterations into account, especially
+                        in
+                        the case of deletions. The analysis of alterations in manuscripts, though, is a
+                        traditionally very tedious work. In this paper, we present a machine learning-based
+                        approach to help categorize alterations in documents. In particular, we present a
+                        new
+                        probabilistic model (Alteration Latent Dirichlet Allocation, alterLDA in
+                        the following) that categorizes content-related alterations. The method proposed here
+                        is developed based on experiments carried out on the digital scholarly edition Berlin Intellectuals, for which alterLDA
+                        achieves high performance in the recognition of alterations on labelled data. On
+                        unlabelled data, applying alterLDA leads to interesting new insights
+                        into the alteration behavior of authors, editors and other manuscript contributors,
+                        as well as insights into sensitive topics in the correspondence of Berlin
+                        intellectuals around 1800. In addition to the findings based on the digital scholarly
+                        edition Berlin Intellectuals, we present a general
+                        framework for the analysis of text genesis that can be used in the context of other
+                        digital resources representing document variants. To that end, we present in detail
+                        the methodological steps that are to be followed in order to achieve such results,
+                        giving thereby a prime example of a Machine Learning application in the Digital
+                        Humanities.",https://dhq.digitalhumanities.org/vol/15/2/000553/000553.html,"['David Lassner, Machine Learning Group, Technische UniversitÃ¤t Berlin', 'Anne Baillot,\n                     Le Mans UniversitÃ©', 'Sergej Dogadov, Machine Learning Group, Technische UniversitÃ¤t\n                     Berlin', 'Klaus-Robert MÃ¼ller, Machine Learning Group, Technische UniversitÃ¤t Berlin', 'Berlin Big Data Center', 'Germany Department of Brain and Cognitive Engineering, Korea\n                     University', 'Max-Planck-Institut fÃ¼r Informatik', 'Germany Berliner Zentrum fÃ¼r Maschinelles\n                     Lernen', 'Shinichi Nakajima, Machine Learning Group, Technische UniversitÃ¤t Berlin', 'Germany Berlin Big Data Center', 'RIKEN Center for AIP']","David Lassner, Machine Learning Group, Technische UniversitÃ¤t Berlin; Anne Baillot,
+                     Le Mans UniversitÃ©; Sergej Dogadov, Machine Learning Group, Technische UniversitÃ¤t
+                     Berlin; Klaus-Robert MÃ¼ller, Machine Learning Group, Technische UniversitÃ¤t Berlin;
+                     Berlin Big Data Center; Germany Department of Brain and Cognitive Engineering, Korea
+                     University; Max-Planck-Institut fÃ¼r Informatik; Germany Berliner Zentrum fÃ¼r Maschinelles
+                     Lernen; Shinichi Nakajima, Machine Learning Group, Technische UniversitÃ¤t Berlin;
+                     Germany Berlin Big Data Center; RIKEN Center for AIP",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-11-15,"Automatic Identification of Types of Alterations in
+                     Historical Manuscripts",15,015,2021
+"âBeyond the Wordâ explores the entanglements of
+                        Digital and Environmental Humanities (D&EH) with the word and textuality â
+                        but also beyond the word and text â with bodies, art, and digital
+                        apparati at its center as narrative, speculative, performative, and immersive
+                        instruments. Specifically, this article details efforts to incorporate mixmedia
+                        immersive literate, sonic, and visual art as a vehicle for teaching critical,
+                        speculative D&EH at a time of global ecological and digital transformations.
+                        Using two transdisciplinary humanities initiatives developed at the Norwegian
+                        University of Science and Technology as test cases, this text focuses on
+                        pedagogical prototyping experiments that encourage nondeterministic uses of, and
+                        thinking about, digital tools as vehicles for poetry, transmedia environmental
+                        storytelling, critical theory, ethics, and immersive archival reimagining. The
+                        article covers the design process and sample activities incorporated to
+                        transform the multimodal literature and theory classroom into inclusive,
+                        immersive commons, and it concludes with a reflection on the ethical
+                        ramifications of such D&EH work.",https://dhq.digitalhumanities.org/vol/15/2/000557/000557.html,"['Hanna Musiol, Norwegian University of Science and Technology']","Hanna Musiol, Norwegian University of Science and Technology",2,2,https://dhq.digitalhumanities.org/vol/15/2/index.html,Digital Humanities Quarterly,en]Â,2021-08-14,"âBeyond the Word:â
+                     Immersion, Art, and Theory in Environmental and Digital Humanities
+                     Prototyping",15,015,2021

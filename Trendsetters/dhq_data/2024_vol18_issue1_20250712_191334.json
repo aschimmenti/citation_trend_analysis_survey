@@ -1,0 +1,186 @@
+[
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Cuneiform Stroke Recognition and Vectorization in 2D Images",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000733/000733.html",
+    "authors": "AdÃ©la HamplovÃ¡, Czech University of Life Sciences Prague; Avital Romach, Yale University;\n                     Josef PavlÃ­Äek, Czech University of Life Sciences Prague; ArnoÅ¡t VeselÃ½, Czech University\n                     of Life Sciences Prague; Martin Äejka, Czech University of Life Sciences Prague; David\n                     Franc, Czech University of Life Sciences Prague; Shai Gordin, Ariel University; Open\n                     University of Israel",
+    "author_list": [
+      "AdÃ©la HamplovÃ¡, Czech University of Life Sciences Prague",
+      "Avital Romach, Yale University",
+      "Josef PavlÃ­Äek, Czech University of Life Sciences Prague",
+      "ArnoÅ¡t VeselÃ½, Czech University\n                     of Life Sciences Prague",
+      "Martin Äejka, Czech University of Life Sciences Prague",
+      "David\n                     Franc, Czech University of Life Sciences Prague",
+      "Shai Gordin, Ariel University",
+      "Open\n                     University of Israel"
+    ],
+    "abstract": "A vital part of the publication process of ancient cuneiform tablets is creating hand-copies,\n                        which are 2D line art representations of \n                        the 3D cuneiform clay tablets, created manually by scholars. This research provides\n                        an innovative method using Convolutional Neural \n                        Networks (CNNs) to identify strokes, the constituent parts of cuneiform characters,\n                        and display them as vectors â semi-automatically \n                        creating cuneiform hand-copies. This is a major step in optical character recognition\n                        (OCR) for cuneiform texts, which would contribute \n                        significantly to their digitization and create efficient tools for dealing with the\n                        unique challenges of Mesopotamian cultural heritage. \n                        Our research has resulted in the successful identification of horizontal strokes in\n                        2D images of cuneiform tablets, some of them from \n                        very different periods, separated by hundreds of years from each other. With the Detecto\n                        algorithm, we achieved an F-measure of 81.7% \n                        and an accuracy of 90.5%. The data and code of the project are available on GitHub.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Exploring Combinatorial Methods to Produce Sonnets: An Overview of the Oupoco\n                     \t\t\t\t\tProject",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000734/000734.html",
+    "authors": "FrÃ©dÃ©rique MÃ©lanie-Becquet, LATTICE (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle); ClÃ©ment\n                     Plancq, LATTICE (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle); Claude Grunspan, LATTICE\n                     (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle); MylÃ¨ne Maignant, LATTICE (CNRS & ENS/PSL\n                     & Univ. Sorbonne Nouvelle); Matthieu Raffard, Atelier Raffard-Roussel; Mathilde Roussel,\n                     Atelier Raffard-Roussel; Fiammetta Ghedini, RIVA Illustrations; Thierry Poibeau, LATTICE\n                     (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle)",
+    "author_list": [
+      "FrÃ©dÃ©rique MÃ©lanie-Becquet, LATTICE (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle)",
+      "ClÃ©ment\n                     Plancq, LATTICE (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle)",
+      "Claude Grunspan, LATTICE\n                     (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle)",
+      "MylÃ¨ne Maignant, LATTICE (CNRS & ENS/PSL\n                     & Univ. Sorbonne Nouvelle)",
+      "Matthieu Raffard, Atelier Raffard-Roussel",
+      "Mathilde Roussel,\n                     Atelier Raffard-Roussel",
+      "Fiammetta Ghedini, RIVA Illustrations",
+      "Thierry Poibeau, LATTICE\n                     (CNRS & ENS/PSL & Univ. Sorbonne Nouvelle)"
+    ],
+    "abstract": "In this paper, we describe Oupoco (lâOuvroir de PoÃ©sie Combinatoire), a system\n                        producing new sonnets by\n                        \t\t\t\t\trecombining lines of poetry from existing sonnets, following an idea that Queneau\n                        described in his\n                        \t\t\t\t\tbook Cent Mille Milliards de poÃ¨mes (A Hundred Thousand Billion\n                           \t\t\t\t\t\tPoems, 1961). We first give the rationale of the project and review past experiments in\n                        poetry generation\n                        \t\t\t\t\tusing combinatorial methods. We then demonstrate different outputs of our implementation\n                        (a Web site, a Twitter bot\n                        \t\t\t\t\tand a specifically developed device, called the BoÃ®te Ã  poÃ©sie) based on\n                        \t\t\t\t\ta corpus of 19th century French poetry. We describe how this project was an opportunity\n                        to work with artists and\n                        \t\t\t\t\treach a new audience through the BoÃ®te Ã  poÃ©sie, and also through a\n                        \t\t\t\t\tvideo clip that frequently served as an introduction to the project. Our goal\n                        is to revive peopleâs interest in\n                        \t\t\t\t\tpoetry by giving access to automatically produced sonnets through original and\n                        entertaining channels and\n                        \t\t\t\t\tdevices.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Recognition and Analysis of the Proceedings of the Greek Parliament after WWII",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000736/000736.html",
+    "authors": "Epameinondas-Konstantinos Barmpounis, Athens University of Economics and Business;\n                     John Pavlopoulos, Athens University of Economics and Business; Panos Louridas, Athens\n                     University of Economics and Business; Dritsa Konstantina, Athens University of Economics\n                     and Business",
+    "author_list": [
+      "Epameinondas-Konstantinos Barmpounis, Athens University of Economics and Business",
+      "John Pavlopoulos, Athens University of Economics and Business",
+      "Panos Louridas, Athens\n                     University of Economics and Business",
+      "Dritsa Konstantina, Athens University of Economics\n                     and Business"
+    ],
+    "abstract": "The first post-WWII years in Greece were devastating. After a brutal Nazi occupation,\n                        the Greek Civil War (1946â1949) erupted. It \n                        wrecked the economy and the country's infrastructure and altered politics and the\n                        social fabric for decades to come. A study of the \n                        issues discussed in the Greek Parliament during the tense and unstable first years\n                        of the conflict (1946-1947) could \n                        facilitate our understanding of the society at the time. An obstacle is that parliament\n                        proceedings are publicly available in a \n                        machine-readable form beginning in 1989; before that only scanned images of the original\n                        records exist. We show that text recognition \n                        followed by natural language processing can unlock this corpus for historical research.\n                        Using Transkribus, we trained a text recogniser \n                        (1.5% CER) that we applied to 3,156 images from 1946 and 1947. As low-quality recognition\n                        is inevitable, we trained a language model on the \n                        transcribed text and applied it to recognised text, discarding records with high average\n                        cross-entropy. Using information extraction \n                        techniques, we sampled speeches that were applauded and we introduced the first quantification\n                        of issues that were thus received. \n                        All our resources are made available at https://zenodo.org/record/8302990.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Cross-codex Learning for Reliable Scribe Identification in Medieval\n                     \t\t\t\t\tManuscripts",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000738/000738.html",
+    "authors": "Julius WeiÃmann, Media and Digital Technologies, St. PÃ¶lten University of Applied\n                     Sciences; Markus Seidl, Media and Digital Technologies, St. PÃ¶lten University of Applied\n                     Sciences; Anya Dietrich, MEG Unit, Brain Imaging Center; Martin Haltrich, Library,\n                     Klosterneuburg Abbey",
+    "author_list": [
+      "Julius WeiÃmann, Media and Digital Technologies, St. PÃ¶lten University of Applied\n                     Sciences",
+      "Markus Seidl, Media and Digital Technologies, St. PÃ¶lten University of Applied\n                     Sciences",
+      "Anya Dietrich, MEG Unit, Brain Imaging Center",
+      "Martin Haltrich, Library,\n                     Klosterneuburg Abbey"
+    ],
+    "abstract": "Historic scribe identification is a substantial task for obtaining information\n                        about the past. Uniform script\n                        \t\t\t\t\tstyles, such as the Carolingian minuscule, make it a difficult task for classification\n                        to focus on meaningful\n                        \t\t\t\t\tfeatures. Therefore, we demonstrate in this paper the importance of cross-codex\n                        training data for CNN based\n                        \t\t\t\t\ttext-independent off-line scribe identification, to overcome codex dependent\n                        overfitting. We report three main\n                        \t\t\t\t\tfindings: First, we found that preprocessing with masked grayscale images instead\n                        of RGB images clearly\n                        \t\t\t\t\tincreased the F1-score of the classification results. Second, we trained different\n                        neural networks on our\n                        \t\t\t\t\tcomplex data, validating time and accuracy differences in order to define the\n                        most reliable network\n                        \t\t\t\t\tarchitecture. With AlexNet, the network with the best trade-off between F1-score\n                        and time, we achieved for\n                        \t\t\t\t\tindividual classes F1-scores of up to 0,96 on line level and up to 1.0 on page\n                        level in classification. Third,\n                        \t\t\t\t\twe could replicate the finding that the CNN output can be further improved by\n                        implementing a reject option,\n                        \t\t\t\t\tgiving more stable results. We present the results on our large scale open source\n                        dataset â the Codex\n                        \t\t\t\t\tClaustroneoburgensis database (CCl-DB) â containing a significant number of writings\n                        from different scribes in\n                        \t\t\t\t\tseveral codices. We demonstrate for the first time on a dataset with such a variety\n                        of codices that\n                        \t\t\t\t\tpaleographic decisions can be reproduced automatically and precisely with CNNs.\n                        This gives manifold new and\n                        \t\t\t\t\tfast possibilities for paleographers to gain insights into unlabeled material,\n                        but also to develop further\n                        \t\t\t\t\thypotheses.",
+    "publication_date": "2024-02-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Fingerprints of British Book History: A Feminist Labor History of EEBO",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000718/000718.html",
+    "authors": "Ana Quiring, University of Missouri â St. Louis",
+    "author_list": [
+      "Ana Quiring, University of Missouri â St. Louis"
+    ],
+    "abstract": "In this essay, I give a labor history of the commonly used database Early English\n                        Books Online. EEBO began its\n                        \t\t\t\t\tlife as a mirofilm archive produced beginning in 1940: a massive book-copying\n                        project was undertaken during World\n                        \t\t\t\t\tWar II to protect rare books from German bombs. These reproductions were made\n                        largely by unnamed woman archivists\n                        \t\t\t\t\tand led by a team of woman photographers, academics, and secretaries. In this\n                        essay, I draw on existing theories\n                        \t\t\t\t\tand histories of EEBO while highlighting these women's work, which manifests\n                        in the photographs through the shadows\n                        \t\t\t\t\tof the fingertips they used to pin down the fragile books. This archive of reproductive\n                        labor exemplifies the\n                        \t\t\t\t\tartificial divide between auteur and stenographer, artist and secretary, that\n                        animated many of the early twentieth\n                        \t\t\t\t\tcenturyâs avant-garde movements, including ones in which EEBO photographers were\n                        intimately involved. The fingers\n                        \t\t\t\t\trepresent the custodial labor of women working across artistic and administrative\n                        modes during World War II and the\n                        \t\t\t\t\tdecades that followed.Â",
+    "publication_date": "2024-02-27",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "An Annotated Multilingual Dataset to Study Modality in the Gospels",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000737/000737.html",
+    "authors": "Helena BermÃºdez-Sabel, University of NeuchÃ¢tel; Francesca Dell'Oro, University of\n                     NeuchÃ¢tel; Swiss National Science Foundation",
+    "author_list": [
+      "Helena BermÃºdez-Sabel, University of NeuchÃ¢tel",
+      "Francesca Dell'Oro, University of\n                     NeuchÃ¢tel",
+      "Swiss National Science Foundation"
+    ],
+    "abstract": "This paper presents a number of resources for examining the expression of modality\n                        in the Gospels. The main resource is an XML-TEI \n                        dataset that contains the linguistic annotation of a predefined list of potentially\n                        modal markers in both Ancient Greek and Latin. When \n                        one of these markers conveys a modal meaning, each constituent of the modal passage\n                        (i.e., the marker, its scope, and the modal relation \n                        between them) is annotated with a great level of detail through several linguistic\n                        features. One of the original features of our dataset \n                        is the implementation of a cross-referencing system that enables the alignment of\n                        the potentially modal markers of both languages. To \n                        facilitate the exploitation of our data by those unfamiliar with XML technologies,\n                        we also provide summary tables with the most relevant \n                        features of the annotation. In addition, a program written in Apache Ant allows any\n                        user to generate the summary sheets and to align \n                        modal passages in both Ancient Greek and Latin with any other language available in\n                        the Multilingual Bible Parallel \n                           Corpus . This contribution presents the details of the semantic annotation and \n                        its formalization, and how our resources may be exploited within semantics and translation\n                        studies. In addition, the encoding strategies \n                        implemented are relevant for other projects dealing with the combination of multiple\n                        layers of (linguistic) annotation and/or tackling \n                        the development of parallel corpora.",
+    "publication_date": "2024-03-29",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Building an Interface as an Argument? The Case Study of Untangling the Cordel",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000695/000695.html",
+    "authors": "Elina Leblanc, University of Geneva",
+    "author_list": [
+      "Elina Leblanc, University of Geneva"
+    ],
+    "abstract": "The project Untangling the cordel (2020-2024) aims at studying and promoting a\n                        collection\n                        \t\t\t\t\tof 19th-century Spanish chapbooks via a digital library (DL). This resource is\n                        composed of\n                        \t\t\t\t\tdigital scholarly editions of chapbooks and of a catalogue of woodcuts, which\n                        decorate the\n                        \t\t\t\t\tfirst page of almost all the documents. In this paper, after presenting the projectâs\n                        \t\t\t\t\teditorial workflow, we focus our attention of the way we design the interface\n                        of this DL\n                        \t\t\t\t\tto represent the different facets of chapbooks (document, text and illustrations).\n                        For\n                        \t\t\t\t\tthat, we have chosen to follow a method, proposed by Andrews and van Zundert\n                        in 2018, that\n                        \t\t\t\t\tconsider an interface as an argument editors made about their data and their\n                        digital\n                        \t\t\t\t\teditions. Through this case study, we demonstrate the feasibility of this approach,\n                        where\n                        \t\t\t\t\teach component of an interface contributes to the scientific discourse a project\n                        made\n                        \t\t\t\t\tabout its goals and its perception of digital editing. We also stress the impact\n                        of this\n                        \t\t\t\t\tmethod on user experience and on a project itself, as another way to see data\n                        and their\n                        \t\t\t\t\tmodelling.",
+    "publication_date": "2024-03-14",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Tractable Tensions: A Review of Digital Humanities: Knowledge and Critique in a\n                     \t\t\t\t\tDigital Age by David M. Berry and Anders Fagerjord",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000488/000488.html",
+    "authors": "Onyekachi Henry Ibekwe, University of Nigeria",
+    "author_list": [
+      "Onyekachi Henry Ibekwe, University of Nigeria"
+    ],
+    "abstract": "This book analyzes the tensions that arise when the numerical, predictive exactitude\n                        of digital computing embraces\n                        \t\t\t\t\tthe humanities. Such tensions are thrown into frequent and sharper relief, whereas\n                        the sciences\n                        \t\t\t\t\tproceed on the basis of skepticism, and the humanities proceed on the basis of\n                        interpretation, criticism and\n                        \t\t\t\t\tdialectical engagement with given issues. In addition, the pervasive nature of\n                        digital computing heightens the risk\n                        \t\t\t\t\tof over-shadowing the humanities. The authors argue for a critical turn in digital\n                        humanities.",
+    "publication_date": "2024-03-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/1/index.html",
+    "language": "en]Â",
+    "title": "Gamer Trouble: A Review",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/1/000432/000432.html",
+    "authors": "Himadri Agarwal, University of Maryland",
+    "author_list": [
+      "Himadri Agarwal, University of Maryland"
+    ],
+    "abstract": "This review of Amanda Phillipsâ bookÂ Gamer Trouble traces the contents of the book,\n                        \t\t\t\t\tnotes its resonances with larger scholarly discussions, and considers what it\n                        says about gaming and game culture\n                        \t\t\t\t\toverall. It also provides some perspectives on the bookâs importance and appeal.",
+    "publication_date": "2024-03-28",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "1"
+  }
+]

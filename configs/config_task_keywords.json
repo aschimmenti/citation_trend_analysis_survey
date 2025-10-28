@@ -1,0 +1,38 @@
+{
+  "Named Entity Recognition": ["ner", "named entity", "entity recognition", "entity extraction", "entity identification", "entity typing", "type induction", "entity classification"],
+  "Relation Extraction": ["relation extraction", "relationship extraction", "relation detection", "relation mining", "relation"],
+  "Event Extraction": ["event extraction", "event detection", "event identification", "temporal event", "event"],
+  "Information Extraction": ["information extraction", "text mining", "data extraction", "content extraction"],
+  "Knowledge Extraction": ["knowledge extraction", "knowledge mining", "knowledge discovery"],
+  
+  "Entity Linking": ["entity linking", "entity resolution", "entity alignment", "disambiguation", "linking"],
+  "Entity Alignment": ["entity alignment", "entity matching", "entity correspondence", "cross-lingual entity"],
+  "Coreference Resolution": ["coreference", "anaphora resolution", "entity coreference"],
+  
+  "Knowledge Graph Construction": ["knowledge graph construction", "kg construction", "graph construction", "graph building", "ontology construction"],
+  "Knowledge Graph Completion": ["knowledge graph completion", "kg completion", "link prediction", "graph completion", "knowledge base completion"],
+  "Knowledge Graph Enrichment": ["knowledge graph enrichment", "kg enrichment", "graph enrichment", "knowledge augmentation"],
+  "Triple Extraction": ["triple extraction", "triple generation", "rdf generation", "fact extraction", "triple classification"],
+  "Schema Generation": ["schema generation", "ontology generation", "taxonomy construction", "schema induction"],
+  
+  "Question Answering": ["question answering", "qa", "kgqa", "knowledge graph qa", "factoid qa"],
+  "Information Retrieval": ["information retrieval", "search", "retrieval", "document retrieval"],
+  "Knowledge Base QA": ["knowledge base qa", "kb qa", "structured qa", "semantic search"],
+  
+  "Recommendation": ["recommendation", "recommender system", "collaborative filtering", "content recommendation"],
+  "Link Prediction": ["link prediction", "relation prediction", "edge prediction", "graph prediction"],
+  "Knowledge Graph Reasoning": ["reasoning", "logical reasoning", "inference", "deductive reasoning"],
+  
+  "Text Classification": ["text classification", "document classification", "categorization"],
+  "Sentiment Analysis": ["sentiment analysis", "opinion mining", "emotion detection", "sentiment classification"],
+  "Summarization": ["summarization", "text summarization", "abstract generation", "summary"],
+  "Machine Translation": ["translation", "machine translation", "cross-lingual", "multilingual translation"],
+  
+  "Knowledge Graph Evaluation": ["evaluation", "quality assessment", "benchmark", "performance evaluation"],
+  "Error Detection": ["error detection", "quality control", "inconsistency detection", "validation"],
+  "Anomaly Detection": ["anomaly detection", "outlier detection", "fraud detection"],
+  
+  "Text Generation": ["text generation", "natural language generation", "content generation"],
+  "Knowledge Generation": ["knowledge generation", "fact generation", "rule generation"],
+  "Data Augmentation": ["data augmentation", "synthetic data", "data generation"]
+}

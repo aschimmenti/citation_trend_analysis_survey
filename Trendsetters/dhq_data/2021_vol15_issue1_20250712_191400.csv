@@ -1,0 +1,802 @@
+abstract,article_url,author_list,authors,issue,issue_from_coins,issue_url,journal,language,publication_date,section,title,volume,volume_from_coins,year
+"Our special issue explores audio and visual (AV) data as form, method, and practice
+                           in
+                           the digital humanities. Spurred by recent advances in computing alongside disciplinary
+                           expansions of what counts as evidence, audio and visual ways of knowing are enjoying
+                           a
+                           more prominent place in the field. Whether the creation, analysis, and sharing of
+                           audiovisual data or audiovisual ways of communicating scholarly knowledge, scholars
+                           are
+                           building compelling avenues of inquiry that are changing how we know, what we know,
+                           and
+                           why we know in the digital humanities (DH). These epistemological shifts not only
+                           challenge existing methodological and theoretical pathways within the field of audiovisual
+                           studies, but most importantly defy existing knowledge hierarchies within the entire
+                           field
+                           of DH.",https://dhq.digitalhumanities.org/vol/15/1/000541/000541.html,"['Taylor Arnold, University of Richmond', 'Stefania Scagliola, UniversitÃ© du Luxembourg', 'Lauren Tilton, University of Richmond', 'Jasmijn Van Gorp, Utrecht University']","Taylor Arnold, University of Richmond; Stefania Scagliola, UniversitÃ© du Luxembourg;
+                        Lauren Tilton, University of Richmond; Jasmijn Van Gorp, Utrecht University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Front Matter,"Introduction: Special Issue on AudioVisual Data in
+                        DH",15,015,2021
+"An interview with Professor Franciska de Jong (Director at CLARIN ERIC), Dr. Martijn
+                           Kleppe (Head of Research at the KB, National Library of the Netherlands), and Dr.
+                           Max
+                           Kemman (Researcher/Consultant at Dialogic) on the founding of the ADHO Audiovisual
+                           in
+                           Digital Humanities (AVinDH) Special Interest Group. They are interviewed by Stefania
+                           Scagliola (Centre for Contemporary and Digital History), who co-founded the group
+                           and is a
+                           co-editor of this special issue.",https://dhq.digitalhumanities.org/vol/15/1/000542/000542.html,"['Stefania Scagliola, UniversitÃ© du Luxembourg']","Stefania Scagliola, UniversitÃ© du Luxembourg",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Front Matter,"Founding the Special Interest Group Audio-Visual in
+                        Digital Humanities: An Interview with Franciska de Jong, Martijn Kleppe, and Max Kemman",15,015,2021
+"This article presents a case study of Kinolab, a digital platform for the analysis
+                           of
+                           narrative film language. It describes the need for a scholarly database of clips focusing
+                           on film language for cinema and media studies faculty and students, highlighting recent
+                           technological and legal advances that have created a favorable environment for this
+                           kind
+                           of digital humanities work. Discussion of the project is situated within the broader
+                           context of contemporary developments in moving image annotation and a discussion of
+                           the
+                           unique challenges posed by computationally-driven moving image analysis. The article
+                           also
+                           argues for a universally accepted data model for film language to facilitate the academic
+                           crowdsourcing of film clips and the sharing of research and resources across the Semantic
+                           Web.",https://dhq.digitalhumanities.org/vol/15/1/000515/000515.html,"['Allison Cooper, Bowdoin College', 'Fernando Nascimento, Bowdoin College', 'David Francis,\n                        Bowdoin College']","Allison Cooper, Bowdoin College; Fernando Nascimento, Bowdoin College; David Francis,
+                        Bowdoin College",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 1: Annotation of AV Material as Method and Theory,"Exploring Film Language with a Digital Analysis Tool:
+                        the Case of Kinolab",15,015,2021
+"This article describes Mediate: An Annotation Tool for Audiovisual Media,
+                           developed at the University of Rochester, and emphasizes the platform as a source
+                           for the
+                           understanding of film, television, poetry, pop songs, live performance, music, and
+                           advertising as shown in three cases studies from film and media studies, music history,
+                           and linguistics. In each case collaboration amongst students was not only key, but
+                           also
+                           enabled by Mediate, which allows students to work in groups to generate large
+                           amounts of data about audiovisual media. Further, the process of data generation produces
+                           quantitative and qualitative observation of the mediated interplay of sight and sound.
+                           A
+                           major outcome of these classes for the faculty teaching them has been the concept
+                           of
+                           audiovisualities: the physically and culturally interpenetrating modes of
+                           audiovisual experience and audiovisual inscription where hearing and seeing remediate
+                           one
+                           another for all of us as sensory and social subjects. Throughout the article, we chart
+                           how
+                           audiovisualities have emerged for students and ourselves out of digital annotation
+                           in
+                           Mediate.",https://dhq.digitalhumanities.org/vol/15/1/000507/000507.html,"['Joel Burges, University of Rochester', 'Solvegia Armoskaite, University of Rochester', 'Tiamat Fox, University of Rochester', 'Darren Mueller, University of Rochester', 'Joshua\n                        Romphf, University of Rochester', 'Emily Sherwood, University of Rochester', 'Madeline\n                        Ullrich, University of Rochester']","Joel Burges, University of Rochester; Solvegia Armoskaite, University of Rochester;
+                        Tiamat Fox, University of Rochester; Darren Mueller, University of Rochester; Joshua
+                        Romphf, University of Rochester; Emily Sherwood, University of Rochester; Madeline
+                        Ullrich, University of Rochester",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 1: Annotation of AV Material as Method and Theory,"Audiovisualities out of Annotation: Three Case Studies
+                        in Teaching Digital Annotation with Mediate",15,015,2021
+"This essay details the development and current NEH-funded research goals of The Media
+                           Ecology Project (MEP), directed by Prof. Mark Williams and designed by Dr. John Bell
+                           at
+                           Dartmouth. The virtuous cycle of access, research, and preservation that MEP realizes
+                           is
+                           built upon a foundation of technological advance (software development) plus large-scale
+                           partnership networks with scholars, students, and institutions of historical memory
+                           such
+                           as moving image archives. The development of our Onomy vocabulary tool and NEH-funded
+                           Semantic Annotation Tool (SAT) are detailed, including their application in two
+                           advancement grants from the NEH regarding 1) early cinema history, and 2) television
+                           newsfilm that covered the civil rights movement in the U.S.
+                           MEP is fundamentally 1) a sustainability project that 2) develops literacies of moving
+                           image and visual culture history, and 3) functions as a collaborative incubator that
+                           fosters new research questions and methods ranging from traditional Arts and Humanities
+                           close-textual analysis to computational distant reading. New research questions in
+                           relation to these workflows will literally transform the value of media archives and
+                           support the development of interdisciplinary research and pedagogy/curricular goals
+                           (e.g.,
+                           media literacy) regarding the study of visual culture history and its legacies in
+                           the 21st
+                           century.",https://dhq.digitalhumanities.org/vol/15/1/000524/000524.html,"['Mark Williams, Dartmouth College', 'John Bell, Dartmouth College']","Mark Williams, Dartmouth College; John Bell, Dartmouth College",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 1: Annotation of AV Material as Method and Theory,"The Media Ecology Project: Collaborative DH Synergies to
+                        Produce New Research in Visual Culture History",15,015,2021
+"Current theories about the significance of annotations in literary studies are based
+                           primarily on assumptions developed in print culture about verbal texts. In these textual
+                           theories, the text is typically present, authorized, and centralized as the ideal
+                           text for
+                           an ideal reader, and to annotate is to add authorized comments in a sociotechnical
+                           system
+                           that includes publication, dissemination, and reception. To audiate is to imagine
+                           a song
+                           that's not playing. In music learning theory, audiation is based on the concept that
+                           the
+                           musician learns to play music by developing their own musical aptitude, her individual
+                           interpretation of a musical score based on her particular experience of the music.
+                           This
+                           short article introduces audiation as an alternate theoretical framing for articulating
+                           the significance of personal literary annotations. Comparing commentary on psalms
+                           in the
+                           Middle Ages to IIIF (International Image Interoperability Framework) web annotations,
+                           we
+                           use the concept of audiation to situate annotations within literary study in terms
+                           of a
+                           more capacious understanding of the individual's interpretation of text and of the
+                           reading
+                           experience as part of an unauthorized, distributed, and decentralized system. By bringing
+                           together theories and technologies of annotation with sound, we offer the concept
+                           of
+                           audiated annotations as a means to re-evaluate modes of access, discovery, and analysis
+                           of
+                           cultural objects in digital sound studies.",https://dhq.digitalhumanities.org/vol/15/1/000512/000512.html,"['Tanya E. Clement, University of Texas at Austin', 'Liz Fischer, University of Texas\n                        at Austin']","Tanya E. Clement, University of Texas at Austin; Liz Fischer, University of Texas
+                        at Austin",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 1: Annotation of AV Material as Method and Theory,"Audiated Annotation from the Middle Ages to the Open
+                        Web",15,015,2021
+"This paper introduces and unpacks several challenges faced by stewards who work with
+                           audiovisual resources, departing from the premise that audiovisual resources are
+                           undervalued and underutilized as primary source materials for scholarship and therefore
+                           receive less attention in the sphere of digital humanities. It will then present original
+                           research from the Maryland Institute for Technology in the Humanities (MITH), in
+                           conjunction with the University of Wisconsin-Madison and the Wisconsin Historical
+                           Society,
+                           on a project entitled Unlocking the Airwaves: Revitalizing an Early Public Radio
+                           Collection. As a case study, Unlocking the Airwaves successfully meets these challenges
+                           by
+                           employing strategies such as virtual reunification, linked data, minimal computing,
+                           and
+                           synced transcripts, to provide integrated access to the collections of the National
+                           Association of Educational Broadcasters (NAEB), which are currently split between
+                           the
+                           University of Maryland (audio files) and the Wisconsin Historical Society (paper
+                           collections). The project demonstrates innovative approaches towards increasing the
+                           discoverability of audiovisual collections in ways that allow for better contextual
+                           description, and offers a flexible framework for connecting audiovisual collections
+                           to
+                           related archival collections.",https://dhq.digitalhumanities.org/vol/15/1/000509/000509.html,"['Stephanie Sapienza, Maryland Institute for Technology in the Humanities', 'Eric Hoyt,\n                        University of Wisconsin-Madison', 'Matt St. John, University of Wisconsin-Madison', 'Ed\n                        Summers, Maryland Institute for Technology in the Humanities', 'JJ Bersch, University\n                        of Wisconsin-Madison']","Stephanie Sapienza, Maryland Institute for Technology in the Humanities; Eric Hoyt,
+                        University of Wisconsin-Madison; Matt St. John, University of Wisconsin-Madison; Ed
+                        Summers, Maryland Institute for Technology in the Humanities; JJ Bersch, University
+                        of Wisconsin-Madison",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 2: Analyzing (Meta)Data,"Healing the Gap: Digital Humanities Methods for the
+                        Virtual Reunification of Split Media and Paper Collections",15,015,2021
+"Over the past decade, podcasting has grown into one of the most important media forms
+                           in
+                           the world. This article argues that podcastingâs unique technical affordances â
+                           particularly RSS feeds and user-entered metadata â open up productive methods for
+                           exploring the cultural practices and meanings of the medium. We share three different
+                           methods for studying RSS feeds and podcast metadata: 1) visualizing how topics and
+                           keywords trend over time; 2) visualizing networks of commonly associated keywords
+                           entered
+                           by podcasters; and 3) analyzing norms and common practices for the duration of podcasts
+                           (as a time-based media format, podcasting is unusual in that it is not bound by the
+                           programming schedules and technical limitations that provide strict parameters for
+                           most
+                           audiovisual forms). The methods and preliminary results reveal how metadata can function
+                           as a surrogate for studying large collections of time-based media objects. Yet our
+                           study
+                           also shows that, when it comes to born digital media, the metadata are never fully
+                           separate from the objects they describe. We argue that future work in AV in DH needs
+                           to
+                           delineate between methods best suited for digitized media collections compared to
+                           those
+                           most appropriate for born digital media collections.",https://dhq.digitalhumanities.org/vol/15/1/000519/000519.html,"['Eric Hoyt, University of Wisconsin-Madison', 'J.J. Bersch, University of Wisconsin-Madison', 'Susan Noh, University of Wisconsin-Madison', 'Samuel Hansen, University of Michigan\n                        and University of Wisconsin-Madison', 'Jacob Mertens, University of Wisconsin-Madison', 'Jeremy Wade Morris, University of Wisconsin-Madison']","Eric Hoyt, University of Wisconsin-Madison; J.J. Bersch, University of Wisconsin-Madison;
+                        Susan Noh, University of Wisconsin-Madison; Samuel Hansen, University of Michigan
+                        and University of Wisconsin-Madison; Jacob Mertens, University of Wisconsin-Madison;
+                        Jeremy Wade Morris, University of Wisconsin-Madison",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 2: Analyzing (Meta)Data,"PodcastRE Analytics: Using RSS to Study the Cultures and
+                        Norms of Podcasting",15,015,2021
+"The ANTRACT project is a cross-disciplinary apparatus dedicated to the analysis of
+                           the
+                           French newsreel company Les ActualitÃ©s FranÃ§aises (1945-1969)
+                           and its film productions. Founded during the liberation of France, this state-owned
+                           company filmed more than 20,000 news reports shown in French cinemas and throughout
+                           the
+                           world over its 24 years of activity. The project brings together research organizations
+                           with a dual historical and technological perspective. ANTRACT's goal is to study the
+                           production process, the film content, the way historical events are represented and
+                           the
+                           audience reception of Les ActualitÃ©s FranÃ§aises newsreels
+                           using innovative AI-based data processing tools developed by partners specialized
+                           in
+                           image, audio, and text analysis. This article focuses on the data processing apparatus
+                           and
+                           tools of the project. Automatic content analysis is used to select data, to segment
+                           video
+                           units and typescript images, and to align them with their archival description. Automatic
+                           speech recognition provides a textual representation and natural language processing
+                           can
+                           extract named entities from the voice-over recording; automatic visual analysis is
+                           applied
+                           to detect and recognize faces of well-known characters in videos. These multifaceted
+                           data
+                           can then be queried and explored with the TXM text-mining platform. The results of
+                           these
+                           automatic analysis processes are feeding the Okapi platform, a client-server software
+                           that
+                           integrates documentation, information retrieval, and hypermedia capabilities within
+                           a
+                           single environment based on the Semantic Web standards. The complete corpus of Les ActualitÃ©s FranÃ§aises, enriched with data and metadata, will
+                           be made available to the scientific community by the end of the project.",https://dhq.digitalhumanities.org/vol/15/1/000523/000523.html,"[""Jean Carrive, Institut National de l'Audiovisuel"", ""Abdelkrim Beloued, Institut National\n                        de l'Audiovisuel"", ""Pascale Goetschel, Centre d'Histoire Sociale des Mondes Contemporains"", 'Serge Heiden, ENS Lyon', ""Antoine Laurent, Laboratoire d'Informatique de l'UniversitÃ©\n                        du Mans"", 'Pasquale Lisena, EURECOM', ""Franck Mazuet, Centre d'Histoire Sociale des Mondes\n                        Contemporains"", ""Sylvain Meignier, Laboratoire d'Informatique de l'UniversitÃ© du Mans"", 'BÃ©nÃ©dicte Pincemin, ENS Lyon', ""GÃ©raldine Poels, Institut National de l'Audiovisuel"", 'RaphaÃ«l Troncy, EURECOM']","Jean Carrive, Institut National de l'Audiovisuel; Abdelkrim Beloued, Institut National
+                        de l'Audiovisuel; Pascale Goetschel, Centre d'Histoire Sociale des Mondes Contemporains;
+                        Serge Heiden, ENS Lyon; Antoine Laurent, Laboratoire d'Informatique de l'UniversitÃ©
+                        du Mans; Pasquale Lisena, EURECOM; Franck Mazuet, Centre d'Histoire Sociale des Mondes
+                        Contemporains; Sylvain Meignier, Laboratoire d'Informatique de l'UniversitÃ© du Mans;
+                        BÃ©nÃ©dicte Pincemin, ENS Lyon; GÃ©raldine Poels, Institut National de l'Audiovisuel;
+                        RaphaÃ«l Troncy, EURECOM",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 2: Analyzing (Meta)Data,"Transdisciplinary Analysis of a Corpus of French
+                        Newsreels: The ANTRACT Project",15,015,2021
+"Studying collaboration in music is a prominent area of research in fields such as
+                           cultural studies, history, and musicology. For scholars interested in studying
+                           collaboration, network analysis has proven to be a viable methodological approach.
+                           Yet, a
+                           challenge is that heterogeneous data makes it difficult to study collaboration networks
+                           across music genres, which means that there are almost only studies on individual
+                           genres.
+                           To solve this problem, we propose a generalizable approach to studying the topological
+                           properties of music collaboration networks within and between genres that relies on
+                           data
+                           from the freely available Discogs database. To illustrate the approach, we provide
+                           a
+                           comparison of the genres Jazz and Hip Hop.",https://dhq.digitalhumanities.org/vol/15/1/000504/000504.html,"['Lukas Gienapp, Leipzig University', 'Clara Kruckenberg, Leipzig University', 'Manuel Burghardt,\n                        Leipzig University']","Lukas Gienapp, Leipzig University; Clara Kruckenberg, Leipzig University; Manuel Burghardt,
+                        Leipzig University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 2: Analyzing (Meta)Data,"Topological properties of music collaboration networks:
+                        The case of Jazz and Hip Hop",15,015,2021
+"This article is a classroom case study of the Intellectual Mixtape Project, an
+                           AudioVisualÂ digital humanities module. The intellectual mixtape uses jazz and hip
+                           hop as
+                           aÂ framework to create an audio compilation and âconversationâ that samples
+                           literary-audioÂ texts (such as SunRa speeches, Octavia Butler interviews, Tracy K.
+                           Smithâs
+                           poetryÂ readings, etc.). Each track of the intellectual mixtape has three audios: 1)
+                           the
+                           literary-audio texts from the syllabus, 2) the studentsâ voice in their own words,
+                           and 3)
+                           an audioÂ of the studentsâ choice. As a companion to each track, students write 500
+                           words
+                           of linerÂ notes that must include the title of their track and their curation and mixing
+                           decisions.Students then publish their entire intellectual mixtape (three or more tracks)
+                           with originalÂ or âremixedâ cover art on an online platform.
+                           The first part of the study will discuss the structure of the intellectual
+                           mixtapeÂ assignments. In these assignments, students are provided with literary-audio
+                           texts,Â required to complete and submit audio homework assignments, and taught the
+                           basics
+                           ofÂ audio editing. This method of teaching and analyzing literature shifts the practice
+                           ofÂ literary analysis from top down approaches that privileges the authority of the
+                           text
+                           andÂ instead encourages the student to âconverseâ with the text to
+                           create new knowledge.Â This methods also reflects the artistic practice of Afrofuturist
+                           artists and theorist whoÂ improvise, remix, and sample to create their work.
+                           The second part of the study will discuss a performance and midterm adaptation of
+                           theÂ Intellectual Mixtape Project entitled Sound of Space: An Interactive
+                           AfrofuturistÂ Experience. âSound of Spaceâ was an immersive
+                           performance with four-sensoryÂ stations that featured Afrofuturist themes. The midterm
+                           adaptation was showcased inÂ the Cube, a four-story high, state-of-the-art multimedia
+                           black
+                           box theater at VirginiaÂ Tech. In preparation for the performance, students merged
+                           sound
+                           engineering, 360Â degree-video-projection, improvisational performance, and light design.
+                           âSound ofÂ Spaceâ introduced students and audiencesâ to an
+                           immersive Afrofuturist-audioÂ experience and pushed the boundaries of literary
+                           analysis.
+                           The third part of the study will address challenges with the Intellectual Mixtape
+                           Project.Â Challenges include finding relevant literary-audio texts and dealing with
+                           the
+                           manyÂ limitations imposed by U.S. copyright law. Some ways to address the
+                           challengesÂ imposed by U.S. copyright law might be to 1) reclassify sampling audio
+                           as a
+                           form ofÂ quotation, 2) use databases of copyright-free music, 3) find culturally
+                           significant worksÂ from lesser-known artists who will license their tracks, and/or
+                           4) pay
+                           royalties.",https://dhq.digitalhumanities.org/vol/15/1/000516/000516.html,"['Tyechia L. Thompson, Virginia Tech', 'Dashiel Carrera, Virginia Tech']","Tyechia L. Thompson, Virginia Tech; Dashiel Carrera, Virginia Tech",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 3: Creative and Liberatory Ways to Remix AV Data,"Afrofuturist Intellectual Mixtapes: A Classroom Case
+                        Study",15,015,2021
+"The DataScapes Project is an exploration of how Augmented Reality objects
+                           can be used as constituents for Landscape Architecture. Using Stephen Ramsayâs
+                           Screwmeneutics and Harold Innis' Oral Tradition as our theoretical points of departure,
+                           the project integrated the products of Data Art â the visualisation and sonification
+                           of
+                           data â as the constituents for our two works: The Five Senses and Emergence.
+                           The Five Senses was the product of protein data, while
+                           Emergence was generated using text from the King James version of the Holy
+                           Bible. In this exploratory treatment, we present the methods used to generate and
+                           display
+                           our two pieces. We further present anecdotal, qualitative evidence of viewer feedback,
+                           and
+                           use that as a basis to consider the ethics, challenges and opportunities that a future
+                           AR
+                           Landscape Architecture will present for scholars in the Digital Humanities.",https://dhq.digitalhumanities.org/vol/15/1/000505/000505.html,"['John Bonnett, Brock University', 'Joe Bolton, Business Insight 3', 'William Ralph, Brock\n                        University', 'Amy Legault, Billyard Insurance Group', 'Erin MacAfee, University of Ottawa', 'Michael Winter, Brock University', 'Chris Jaques, Badal.io', 'Mark Anderson, Independent\n                        Consultant']","John Bonnett, Brock University; Joe Bolton, Business Insight 3; William Ralph, Brock
+                        University; Amy Legault, Billyard Insurance Group; Erin MacAfee, University of Ottawa;
+                        Michael Winter, Brock University; Chris Jaques, Badal.io; Mark Anderson, Independent
+                        Consultant",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 3: Creative and Liberatory Ways to Remix AV Data,"Annotating our Environs with the Sound and Sight of
+                        Numbers: The DataScapes Project",15,015,2021
+"Computers have the capacity to transpose the pixels, shapes, and other features of
+                           visual
+                           material into sound. This act of data correlation between the visual and the audial
+                           produces a new artifact, a sonic composition created from the visual source. The new
+                           artifact, however, correlates precisely to data in the original, thus allowing for
+                           fresh
+                           ways of perceiving its form, content, and context. Seeming to distort the visual object
+                           into an aural one paradoxically allows an observer to observe the visual evidence
+                           anew,
+                           with more accuracy. A kind of generative, synesthetic criticism becomes possible by
+                           cutting across typical boundaries between the visual and the audio, the optic and
+                           the
+                           aural. Listening to as well as looking at visual artifacts by way of digital
+                           transpositions of data enables better close readings, more compelling interpretations,
+                           and
+                           deeper contextual understandings. Building on my earlier scholarship into image glitching,
+                           remixing, and sonification, this essay investigates a photograph of Joan Baez performing
+                           at the Greek Amphitheater in Berkeley, California, during the early 1960s. The image
+                           comes
+                           from my project on the Berkeley Folk Music Festival and the history of the folk music
+                           revival on the West Coast of the United States. Here, the use of digital image
+                           sonification becomes particularly intriguing. While we cannot magically recover the
+                           music
+                           being made in the photograph, we can more closely attend to the ghosts of sound within
+                           the
+                           silent snapshot. Digital image sonification does not recover the music itself, but
+                           it does
+                           help to amplify issues of gender, power, embodiment, spectacle, performance, hierarchy,
+                           and performance in my perceptions of Baez making music in the photograph. Using the
+                           ear as
+                           well as the eye to scan the image for its multiple levels of meaning leads to unsuspected
+                           perceptions, which then support more revealing analysis. In digital image sonification,
+                           a
+                           cyborgian dance of data, signal, image, sound, history, and human perception emerges,
+                           activating visual materials for renewed scrutiny. In doing so, this mode of AudioVisual
+                           DH
+                           activates the scholarly imagination in promising new ways.",https://dhq.digitalhumanities.org/vol/15/1/000508/000508.html,"['Michael J. Kramer, SUNY Brockport']","Michael J. Kramer, SUNY Brockport",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 3: Creative and Liberatory Ways to Remix AV Data,"What Does A Photograph Sound Like? Digital Image
+                        Sonification As Synesthetic AudioVisual Digital Humanities",15,015,2021
+"Digitization has changed flow music radio. Competition from music streaming services
+                           like
+                           Spotify and iTunes has to a large extend outperformed traditional playlist radio,
+                           and the
+                           global dissemination of software generated playlists in public service radio stations
+                           in
+                           the 1990s has superseded the passionate music radio host. But digitization has also
+                           changed the way we can do research in radio. In Denmark digitization of almost all
+                           radio
+                           programming back to 1989, have made it possible to actually listen to the archive
+                           to
+                           investigate how radio content has changed historically. This article investigates
+                           the
+                           research question: How has the distribution of music and talk on the Danish
+                           Broadcasting Corporationâs radio channel P3 developed 1989-2019 by comparing a
+                           qualitative case study with a new large-scale study. Methodologically this shift from
+                           a
+                           close listening to a few programs to large-scale distant listening to more than 65,000
+                           hours of radio enables us to discuss and critically compare the methods, results,
+                           strengths and shortcomings of the two analysis. Previous studies have demonstrated
+                           that
+                           Convolutional Neural Networks (CNNs) trained for image recognition of spectograms
+                           of the
+                           audio outperforms alternative approaches, such as Support Vector Machines (SVMs).
+                           The
+                           large-scale study presented shows that the CNN-based approach generalizes well, even
+                           without fine-tuning, to speech and music classification in Danish radio, with an overall
+                           accuracy of 98%.",https://dhq.digitalhumanities.org/vol/15/1/000522/000522.html,"['Iben Have, Aarhus University', 'Kenneth Enevoldsen, Aarhus University']","Iben Have, Aarhus University; Kenneth Enevoldsen, Aarhus University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 3: Creative and Liberatory Ways to Remix AV Data,"From close listening to distant listening: Developing
+                        tools for Speech-Music discrimination of Danish music radio",15,015,2021
+"In this article, I outline a method of combining ethnography and computational soundscape
+                           analysis in order to listen to processes of gentrification in Washington, DC. I utilize
+                           Kaleidoscope Pro, a software suite built to visualize and cluster bioacoustic recordings
+                           (typically birds and bats) to cluster points of tension in the soundscape of Shaw,
+                           a
+                           rapidly gentrifying neighborhood in DC. Clustering and visualizing these sounds (which
+                           include car horns, sirens, public transportation, and music) makes audible the sonic
+                           markers of gentrification in Shaw. Furthermore, listening to gentrification is a call
+                           to
+                           engage with the sonic right to the city, histories of legislating sound, and sonorities
+                           of
+                           memory and nostalgia. This work contributes to the burgeoning black digital humanities
+                           canon by thinking through how computational methods can help us to hear black life.
+                           Although the digital humanities have turned to embrace the sonic in recent years,
+                           there is
+                           still much to be done in considering how to embrace the aural in DH work. This project
+                           invites us to listen closely to a changing neighborhood, and emphasizes sound as a
+                           valid
+                           mode of knowledge production, questioning how a sonic rendering of gentrifying space
+                           through the digital might move us toward more equitable soundscapes.",https://dhq.digitalhumanities.org/vol/15/1/000513/000513.html,"['Alison Martin, Dartmouth College']","Alison Martin, Dartmouth College",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 3: Creative and Liberatory Ways to Remix AV Data,"Hearing Change in the Chocolate City: Computational
+                        Methods for Listening to Gentrification",15,015,2021
+"In this paper, we present MINERVA, the first benchmark dataset for the detection of
+                           musical instruments in non-photorealistic, unrestricted image collections from the
+                           realm
+                           of the visual arts. This effort is situated against the scholarly background of music
+                           iconography, an interdisciplinary field at the intersection of musicology and art
+                           history.
+                           We benchmark a number of state-of-the-art systems for image classification and object
+                           detection. Our results demonstrate the feasibility of the task but also highlight
+                           the
+                           significant challenges which this artistic material poses to computer vision. We evaluate
+                           the system to an out-of-sample collection and offer an interpretive discussion of
+                           the
+                           false positives detected. The error analysis yields a number of unexpected insights
+                           into
+                           the contextual cues that trigger the detector. The iconography surrounding children
+                           and
+                           musical instruments, for instance, shares some core properties, such as an intimacy
+                           in
+                           body language.",https://dhq.digitalhumanities.org/vol/15/1/000517/000517.html,"['Matthia Sabatelli, Montefiore Institute', 'Nikolay Banar, University of Antwerp', 'Marie\n                        Cocriamont, Royal Museums of Art and History, Brussels', 'Eva Coudyzer, Royal Institute\n                        for Cultural Heritage', 'Karine Lasaracina, Royal Museums of Fine Arts of Belgium, Brussels', 'Walter Daelemans, University of Antwerp', 'Pierre Geurts, University of LiÃ¨ge', 'Mike\n                        Kestemont, University of Antwerp']","Matthia Sabatelli, Montefiore Institute; Nikolay Banar, University of Antwerp; Marie
+                        Cocriamont, Royal Museums of Art and History, Brussels; Eva Coudyzer, Royal Institute
+                        for Cultural Heritage; Karine Lasaracina, Royal Museums of Fine Arts of Belgium, Brussels;
+                        Walter Daelemans, University of Antwerp; Pierre Geurts, University of LiÃ¨ge; Mike
+                        Kestemont, University of Antwerp",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 4: Reconfiguring Computational Methods for AV,"Advances in Digital Music Iconography: Benchmarking the
+                        detection of musical instruments in unrestricted, non-photorealistic images from the
+                        artistic domain",15,015,2021
+"This paper examines musical artificial intelligence (AI) algorithms that can
+                           					not only learn from big data, but learn in ways that would be familiar to a
+                           					musician or music theorist. This paper aims to find more effective links
+                           					between music-related big data and artificial intelligence algorithms by
+                           					incorporating principles with a strong grounding in music theory. We show
+                           					that it is possible to increase the accuracy of two common algorithms (mode
+                           					prediction and key prediction) by using music-theory based techniques
+                           					during the data preparation process. We offer methods to alter often-used
+                           					Krumhansl Kessler profiles , and the manner
+                           					in which they are employed during preprocessing, to aid the connection of
+                           					musical big data and mode or key predicting algorithms.",https://dhq.digitalhumanities.org/vol/15/1/000520/000520.html,"['Jeffrey A. T. Lupker, The University of Western Ontario', 'William J. Turkel, The University\n                        of Western Ontario']","Jeffrey A. T. Lupker, The University of Western Ontario; William J. Turkel, The University
+                        of Western Ontario",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 4: Reconfiguring Computational Methods for AV,"Music Theory, the Missing Link Between
+                        					Music-Related Big Data and Artificial Intelligence",15,015,2021
+"The recent advent of deep learning-based pose detection methods that can reliably
+                           detect
+                           human body/limb positions from video frames, together with the online availability
+                           of
+                           massive digital video corpora, gives digital humanities researchers the ability to
+                           conduct
+                           ""distant viewing"" analyses of movement and particularly full-body choreography at
+                           much
+                           larger scales than previously feasible. These developments make possible innovative,
+                           revelatory digital cultural analytics work across many sources, from historical footage
+                           to
+                           contemporary images. They are also ideally suited to provide novel insight to the
+                           study of
+                           K-pop choreography. As a specifically non-textual modality, K-pop dance performances,
+                           particularly those of corporate and government-sponsored ""idol"" groups, are a key
+                           component of K-popâs core mission of projecting ""soft power"" into the international
+                           sphere. A related consequence of this strategy is the ready availability in online
+                           video
+                           repositories of many K-pop music videos, starting from the milieu's origins in the
+                           1990s,
+                           including an ever-growing collection of official ""dance practice"" videos and
+                           fan-contributed dance cover videos and supercuts from live performancesâ . These latter
+                           videos are a direct consequence of the online propagation of the ""Korean wave"" by
+                           generations of tech-savvy fans on social media platforms.
+                           In this paper, we describe the considerations and choices made in the process of applying
+                           deep learning-based posed detection to a large corpus of K-pop music videos, and present
+                           the analytical methods we developed while focusing on a smaller subset of dance practice
+                           videos. A guiding principle for these efforts was to adopt techniques for characterizing,
+                           categorizing and comparing poses within and between videos, and for analyzing various
+                           qualities of motion as time-series data, that would be applicable to many kinds of
+                           movement choreography, rather than specific to K-pop dance. We conclude with case
+                           studies
+                           demonstrating how our methods contribute to the development of a typography of K-pop
+                           poses
+                           and sequences of poses (""moves"") that can facilitate a data-driven study of the
+                           constitutive interdependence of K-pop and other cultural genres. We also show how
+                           this
+                           work advances methods for ""distant"" analyses of dance performances and larger corpora,
+                           considering such criteria as repetitiveness and degree of synchronization, as well
+                           as more
+                           idiosyncratic measures such as the ""tightness"" of a group performance.",https://dhq.digitalhumanities.org/vol/15/1/000506/000506.html,"['Peter Broadwell, Stanford University', 'Timothy R. Tangherlini, University of Calfornia,\n                        Berkeley']","Peter Broadwell, Stanford University; Timothy R. Tangherlini, University of Calfornia,
+                        Berkeley",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 4: Reconfiguring Computational Methods for AV,"Comparative K-Pop Choreography Analysis through
+                        Deep-Learning Pose Estimation across a Large Video Corpus",15,015,2021
+"In this paper, we argue for the value of motion capture-driven research that moves
+                           audiovisual analysis in a performative direction to integrate the dancer/researcher
+                           into
+                           the cinematic space. Like the work of videographic practitioners who communicate their
+                           findings through the audiovisual medium, rather than the written medium, this work
+                           seeks
+                           to engage with what Catherine Grant and Brad Haseman have called performative research
+                           by
+                           applying a practice-led approach to moving image analysis. Through a physical and
+                           virtual
+                           embodiment of film and dance form, we seek to better understand the formal implications
+                           of
+                           danceâs integration into cinematic space and the material conditions that affected
+                           filmmakersâ narrative and stylistic choices. The Movement Visualization Tool (mv tool)
+                           is
+                           a virtual research environment that generates live feedback of multiple agentsâ movement.
+                           Accessible motion capture technology renders an abstracted skeleton of the moving
+                           agents,
+                           providing information about movement pathways through space using color-based and
+                           historical traceform filters. The tool can also replicate a mobile frame aesthetic,
+                           allowing for a constructed mover and a virtually constructed camera to engage in
+                           performative dialogue. We use the mv tool and videographic methods to recreate and
+                           disseminate two cases: movement scales from Laban/Bartenieff Movement Studies and
+                           dance
+                           sequences from narrative cinema. Rather than working from existing audiovisual content,
+                           we
+                           posit that the act of recreating the movement phrases leads to a deeper understanding
+                           of
+                           the choreography and, in the case of the filmic examples, of the formal practices
+                           that led
+                           to their creation.",https://dhq.digitalhumanities.org/vol/15/1/000511/000511.html,"['Jenny Oyallon-Koloski, University of Illinois at Urbanaâ\x80\x93Champaign', 'Dora Valkanova,\n                        University of Illinois at Urbanaâ\x80\x93Champaign', 'Michael J. Junokas, University of Illinois\n                        at Urbanaâ\x80\x93Champaign', 'Kayt MacMaster, University of Illinois at Urbanaâ\x80\x93Champaign', 'Sarah\n                        Marks Mininsohn, University of Illinois at Urbanaâ\x80\x93Champaign']","Jenny Oyallon-Koloski, University of Illinois at UrbanaâChampaign; Dora Valkanova,
+                        University of Illinois at UrbanaâChampaign; Michael J. Junokas, University of Illinois
+                        at UrbanaâChampaign; Kayt MacMaster, University of Illinois at UrbanaâChampaign; Sarah
+                        Marks Mininsohn, University of Illinois at UrbanaâChampaign",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 4: Reconfiguring Computational Methods for AV,"Moving Cinematic History: Filmic Analysis through
+                        Performative Research",15,015,2021
+"The annotation process of sign language corpora in terms of glosses, is a highly
+                           labor-intensive task, but a condition for a reliable quantitative analysis. During
+                           the
+                           annotation process the researcher typically defines the precise time slot in which
+                           a sign
+                           occurs and then enters the appropriate gloss for the sign. The aim of this project
+                           is to
+                           develop a set of tools to assist the annotation of the signs and their formal features
+                           in
+                           a video irrespectively of its content and quality. Recent advances in the field of
+                           deep
+                           learning have led to the development of accurate and fast pose estimation frameworks.
+                           In
+                           this study, such a framework (namely OpenPose) has been used to develop three different
+                           methods and tools to facilitate the annotation process. The first tool estimates the
+                           span
+                           of a sign sequence and creates empty slots in an annotation file. The second tool
+                           detects
+                           whether a sign is one- or two-handed. The last tool recognizes the different handshapes
+                           presented in a video sample. All tools can be easily re-trained to fit the needs of
+                           the
+                           researcher.",https://dhq.digitalhumanities.org/vol/15/1/000510/000510.html,"['Manolis Fragkiadakis, Leiden University', 'Victoria Nyst, Leiden University', 'Peter van\n                        der Putten, Leiden University']","Manolis Fragkiadakis, Leiden University; Victoria Nyst, Leiden University; Peter van
+                        der Putten, Leiden University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 4: Reconfiguring Computational Methods for AV,"Towards a User-Friendly Tool for Automated Sign
+                        Annotation: Identification and Annotation of Time Slots, Number of Hands, and Handshape",15,015,2021
+"This article explores how the podcast medium as a form of audio technology has
+                           facilitated the reimagining of academic publication and feminist praxis. In this case
+                           study, we situate the podcast Books Arenât Dead (BAD), an
+                           affiliate of the Fembot Collective, within a broader context of digital humanities
+                           scholarship and the field's potential to utilize audio technology to realize feminist
+                           approaches. BAD, as a podcast, serves as an open-access
+                           medium that brings authors and reviewers together in a collaborative context. Audiobook
+                           reviews allow for a conversation between author and interviewer, whereby the author
+                           can
+                           place the work in a broader scholastic and contemporary context for listeners as well
+                           as
+                           actively engage with constructive critique and questions. The result is a dynamic
+                           scholarly communication rather than the static textual product of a book review. We
+                           discuss the unique role of audio technology within the knowledge production process
+                           from a
+                           performance studies and archival point of view. Additionally, in the spirit of the
+                           project
+                           BAD, we also provide an addendum to our textual discussion
+                           by including a podcast where we discuss these themes as co-producers, graduate students,
+                           and young academics, exploring how audio technology can break down barriers to publication
+                           and authorship.",https://dhq.digitalhumanities.org/vol/15/1/000527/000527.html,"['Emily Edwards, Bowling Green State University', 'Robin Hershkowitz, Bowling Green State\n                        University']","Emily Edwards, Bowling Green State University; Robin Hershkowitz, Bowling Green State
+                        University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 5: Forms of AV Scholarship,"Books Aren't Dead: Resurrecting Audio Technology and
+                        Feminist Digital Humanities Approaches to Publication and Authorship",15,015,2021
+"In this article I propose that motion capture (mocap) and virtual reality (VR) technology
+                           can be used to record and visualize movement histories as a supplement to oral histories
+                           or for when a memory is based in a embodied experience. One specific example would
+                           be the
+                           presentation of illness narratives. To illustrate this situation, I examine the concept
+                           of
+                           illness narratives, particularly those created by dance artists, and use my movement
+                           history, Lithium Hindsight 360, as a case study. This analysis comes from the
+                           perspective of a hybrid movement artist, VR creator, archivist and digital humanist,
+                           with
+                           first-hand experience of the challenges encountered when creating a movement history.
+                           The
+                           challenges are presented within the context of mocap recording, data curation, digital
+                           preservation and sustainability issues. I end this article by providing some basic
+                           practical strategies and recommendations for researchers who are new to documenting
+                           movement histories.",https://dhq.digitalhumanities.org/vol/15/1/000514/000514.html,"['Eugenia S. Kim, The Hong Kong Academy for Performing Arts']","Eugenia S. Kim, The Hong Kong Academy for Performing Arts",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 5: Forms of AV Scholarship,"Another Type of Human Narrative: Visualizing Movement
+                        Histories Through Motion Capture Data and Virtual Reality",15,015,2021
+"Digital source materials such as films can be transformed in ways that suggest an
+                           innovative path for digital humanities research: computationally manipulating sounds
+                           and
+                           images to create new audiovisual artifacts whose insights might be revealed through
+                           their
+                           aesthetic power and transformative strangeness. Following upon the strain of digital
+                           humanities practice that Mark Sample terms the âdeformed
+                           humanities,â this essay subjects a single film to a series of deformations: the
+                           classic musical Singin' in the Rain. Accompanying more than
+                           twenty original audiovisual deformations in still image, GIF, and video formats, the
+                           essay
+                           considers both what each new version reveals about the film (and cinema more broadly)
+                           and
+                           how we might engage with the emergent derivative aesthetic object created by algorithmic
+                           practice as a product of the deformed humanities.",https://dhq.digitalhumanities.org/vol/15/1/000521/000521.html,"['Jason Mittell, Middlebury College']","Jason Mittell, Middlebury College",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Section 5: Forms of AV Scholarship,"Deformin' in the Rain: How (and Why) to Break a Classic
+                        Film",15,015,2021
+"The edited volume Digital Sound Studies brings together
+                           various voices addressing the potential of digital approaches to sound, practically
+                           and
+                           theoretically . Contributors explore methodologies, platforms,
+                           and initiatives that demonstrate interdisciplinary and inclusive work that centers
+                           sound
+                           and listening while demonstrating how such work can advance humanities scholarship.
+                           The
+                           contributions provide a balanced critique of DH as a norm and culture alongside detailing
+                           digital sound studies' contributions to DH, the humanities, and the public. The volume
+                           is
+                           an excellent resource for those interested in digital sound studies.",https://dhq.digitalhumanities.org/vol/15/1/000543/000543.html,"['Tracey El Hajj, University of Victoria']","Tracey El Hajj, University of Victoria",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,Reviews,Book Review: Digital Sound Studies (2018),15,015,2021
+An introduction to the special issue on the 2016 GÃ¶ttingen Dialogues,https://dhq.digitalhumanities.org/vol/15/1/000551/000551.html,"['Marco BÃ¼chler, Institut fÃ¼r Angewandte Informatik (InfAI)']","Marco BÃ¼chler, Institut fÃ¼r Angewandte Informatik (InfAI)",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,Introduction to GÃ¶ttingen Dialogues 2016,15,015,2021
+"Is hierarchical XML apt for the encoding of complex manuscript materials? Some
+                           scholars have argued that texts are non-hierarchical entities and that XML
+                           therefore is inadequate. This paper argues that the nature of text is such that
+                           it supports both hierarchical and non-hierarchical representations. The paper
+                           distinguishes (1) texts from documents and document carriers, (2) writing from
+                           ""texting"", (3) actions that can be performed by one agent only from actions that
+                           require at least two agents to come about (âshared actionsâ), (4) finite
+                           actions from potentially infinitely ongoing actions. Texts are described as
+                           potentially infinitely ongoing shared actions which are co-produced by author
+                           and reader agents. This makes texts into entities that are more akin to events
+                           than to objects or properties, and shows, moreover, that texts are dependent on
+                           human understanding and thus mind-dependent entities. One consequence from this
+                           is that text encoding needs to be recognized as an act participating in texting
+                           which in turn makes hierarchical XML as apt a markup for âtext
+                           representationâ, or rather: for texting, as non-hierarchical markup. The
+                           encoding practices of the Bergen Wittgenstein Archives (WAB) serve as the main
+                           touchstone for my discussion.",https://dhq.digitalhumanities.org/vol/15/1/000525/000525.html,"['Alois Pichler, University of Bergen']","Alois Pichler, University of Bergen",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Hierarchical or Non-hierarchical? A Philosophical Approach to
+                        a Debate in Text Encoding",15,015,2021
+"EuporiaRAGT is one of the pilot projects that adopt the Euporia system as a digital
+                           support to an historico-anthropological research on the form and function of rituals
+                           in
+                           the texts of ancient Greek tragedy. This paper describes the bottom-up approach adopted
+                           in
+                           the project: during the annotation stage, performed with a Domain Specific Language
+                           designed with a user-centred approach, the domain expert can annotate ritual and religious
+                           phenomena, with the possibility of registering different textual and interpretive
+                           variants; the design of a search engine, in a second phase of the work, allows the
+                           database to be tested and reorganized. Finally, the construction of an ontology allows
+                           to
+                           structure the tags, in order to perform complex queries on the database.",https://dhq.digitalhumanities.org/vol/15/1/000538/000538.html,"['Gloria Mugelli, Laboratorio di Antropologia del Mondo Antico, UniversitÃ\xa0 di Pisa', 'Federico Boschetti, CoPhiLab, ILC, CNR Pisa', 'Andrea Bellandi, CoPhiLab, ILC, CNR Pisa', 'Riccardo Del Gratta, CoPhiLab, ILC, CNR Pisa', 'Anas Fahad Khan, CoPhiLab, ILC, CNR\n                        Pisa', 'Andrea Taddei, Laboratorio di Antropologia del Mondo Antico, UniversitÃ\xa0 di Pisa']","Gloria Mugelli, Laboratorio di Antropologia del Mondo Antico, UniversitÃ  di Pisa;
+                        Federico Boschetti, CoPhiLab, ILC, CNR Pisa; Andrea Bellandi, CoPhiLab, ILC, CNR Pisa;
+                        Riccardo Del Gratta, CoPhiLab, ILC, CNR Pisa; Anas Fahad Khan, CoPhiLab, ILC, CNR
+                        Pisa; Andrea Taddei, Laboratorio di Antropologia del Mondo Antico, UniversitÃ  di Pisa",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Annotating ritual in ancient Greek tragedy: a bottom-up approach in
+                        action",15,015,2021
+"The inclusion of semantic features in the stylometric analysis of literary texts
+                           appears to be poorly investigated. In this work, we experiment with the
+                           application of Distributional Semantics to a corpus of Italian literature to
+                           test if words distribution can convey stylistic cues. To verify our hypothesis,
+                           we have set up an Authorship Attribution experiment. Indeed, the results we have
+                           obtained suggest that the style of an author can reveal itself through words
+                           distribution too.",https://dhq.digitalhumanities.org/vol/15/1/000539/000539.html,"['Giulia Benotto, Extra Group']","Giulia Benotto, Extra Group",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Can an author style be unveiled through word
+                        distribution?",15,015,2021
+"With suitable index structures many corpus exploration tasks can be solved in an
+                           efficient way without rescanning the text repository in an online manner. In
+                           this paper we show that symmetric compacted directed acyclic word graphs
+                           (SCDAWGs) - a refinement of suffix trees - offer an ideal basis for corpus
+                           exploration, helping to answer many of the questions raised in DH research in an
+                           elegant way. From a simplified point of view, the advantages of SCDAWGs rely on
+                           two properties. First, needing linear computation time, the index offers a joint
+                           view on the similarities (in terms of common substrings) and differences between
+                           all text. Second, structural regularities of the index help to mine interesting
+                           portions of texts (such as phrases and concept names) and their relationship in
+                           a language independent way without using prior linguistic knowledge. As a
+                           demonstration of the power of these principles we look at text alignment, text
+                           reuse in distinct texts or between distinct authors, automated detection of
+                           concepts, temporal distribution of phrases in diachronic corpora, and related
+                           problems.",https://dhq.digitalhumanities.org/vol/15/1/000526/000526.html,"['Tobias Englmeier, CIS, Ludwig-Maximilians University, Munich, Germany', 'Marco BÃ¼chler,\n                        Institute of Computer Science, University of GÃ¶ttingen, GÃ¶ttingen, Germany', 'Stefan\n                        Gerdjikov, FMI, University of Sofia ""St. Kliment Ohridski"", Sofia, Bulgaria', 'Klaus\n                        U. Schulz, CIS, Ludwig-Maximilians University, Munich, Germany']","Tobias Englmeier, CIS, Ludwig-Maximilians University, Munich, Germany; Marco BÃ¼chler,
+                        Institute of Computer Science, University of GÃ¶ttingen, GÃ¶ttingen, Germany; Stefan
+                        Gerdjikov, FMI, University of Sofia ""St. Kliment Ohridski"", Sofia, Bulgaria; Klaus
+                        U. Schulz, CIS, Ludwig-Maximilians University, Munich, Germany",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Using an Advanced Text Index Structure for Corpus Exploration
+                        in Digital Humanities",15,015,2021
+"This article describes the creation of a database of over 1 million images of
+                           eighteenth-century printersâ ornaments (or fleurons) using computer vision, and
+                           how the database was refined using machine learning. The successes and
+                           limitations of the method used are discussed, and the purpose of the database
+                           for research in the humanities is outlined. The article concludes with a summary
+                           of recent developments in the project, which include the addition of a visual
+                           search function provided by the Seebibyte Project.",https://dhq.digitalhumanities.org/vol/15/1/000537/000537.html,"['Hazel Wilkinson, University of Birmingham, UK', 'James Briggs, Graphcore', 'Dirk Gorissen,\n                        Machine Learning Ltd.']","Hazel Wilkinson, University of Birmingham, UK; James Briggs, Graphcore; Dirk Gorissen,
+                        Machine Learning Ltd.",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Computer Vision and the Creation of a Database of Printersâ
+                        Ornaments",15,015,2021
+"In this paper, we attack the problem of parsing name expressions and inferring
+                           standard name form, gender and nobility status from serial historical sources.
+                           This is a small but important part of modelling historiansâ analysis of such
+                           sources, as they extract a lot of information from the names in text, and this
+                           information constrain their search. The task of parsing proper names seems to be
+                           easy, but it is a hard problem even for the modern languages, and even more
+                           challenging for the languages of historical sources. The test case used for the
+                           research was from the middle 19th century census for the old town centre of
+                           Zagreb. In order to evaluate and compare the fitness of the probabilistic and
+                           rule-based models for the task of inferring standard name form, both conditional
+                           random field (CRF) and rule-based models based on stable model semantics (Answer
+                           Set Programming Rules) were developed. Our results indicated that the rule-based
+                           approach is more suitable for inferring standard name forms from historical
+                           texts than the more widespread statistical approach.",https://dhq.digitalhumanities.org/vol/15/1/000544/000544.html,"['Davor Lauc, Chair of Logic, Department of Philosophy, Faculty of Humanities and Social\n                        Sciences, University of Zagreb', 'Darko Vitek, Department of History, Centre of Croatian\n                        Studies, University of Zagreb']","Davor Lauc, Chair of Logic, Department of Philosophy, Faculty of Humanities and Social
+                        Sciences, University of Zagreb; Darko Vitek, Department of History, Centre of Croatian
+                        Studies, University of Zagreb",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"Inferring standard name form, gender and nobility from
+                        historical texts using stable model semantics",15,015,2021
+"This article cross-culturally compares the German remake of the Quebec sketch
+                           comedy/sitcom series Un Gars, Une Fille (""A Guy and a
+                           Girl"") the the original version by correlating quantitative data derived from the
+                           Adobe Premiere Pro annotation function on the duration of narrative segments and
+                           incorporating these data into a an interpretation of family conflict management
+                           strategies, gender roles and conflicts between the mother-in-law and the the young
+                           30-something couple as protagonists. The article examines a scene in which the
+                           daughter confronts her mother's trauma-inducing behavior on her as a young girl, and
+                           the boyfriend confronts the mother-in-law's animosity toward him. The article delves
+                           into the background for the transactional, belligerent, and obligational thinking
+                           behind the family relationship of the German couple compared to the more affectionate
+                           and conciliatory relationship in all other versions. The investigation postulates
+                           that the family relationships in the German context must be seen within the context
+                           of the Inability to Mourn, a major psychological study
+                           by Margarete and Alexander Mitscherlich in the 1960s of politically salient post
+                           World War 2 trauma among a large variety of social groups in West (and East) Germany.
+                           The emotional repression as a result of various forms of guilt, which never
+                           explicitly surfaced in the confrontations, was passed down from generation to
+                           generation, while this same, or similar social psychological contexts was seemingly
+                           not a factor in other countries, many of which had also experienced repressive
+                           dictatorships during World War 2 and afterwards, in which adaptations of these series
+                           were produced. Further collaborative investigations would be required to uncover the
+                           reasons for this discrepancy.",https://dhq.digitalhumanities.org/vol/15/1/000545/000545.html,"['Edward Larkey, University of Maryland, Baltimore County']","Edward Larkey, University of Maryland, Baltimore County",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-05-21,Articles,"German Narratives in International Television Format
+                        Adaptations: Comparing Du und Ich (ZDF 2002) with Un Gars, Une Fille (Quebec
+                        1997-2002)",15,015,2021
+"For the field of game history to mature, and for game studies more broadly to
+                        function in a scholarly manner in the coming decades, one necessity will be
+                        improvement of game citation practices. Current practices have some obvious problems,
+                        such as a lack of standardization even within the same journal or book series. But
+                        a
+                        more pressing problem is disguised by the fieldâs youth: Common citation practices
+                        depend on the play experiences and cultural knowledge of a generation of game studies
+                        scholars and readers who are largely old enough to have lived through the eras they
+                        are discussing. More sustainable and precise alternatives cannot fall back on the
+                        tools available for fixed media â such as the direct quotations and page numbers used
+                        for books or the screenshots (of images that appear to all viewers) and timecode used
+                        for video. Instead, this essay imagines an alternative approach, working in the
+                        digital humanities traditions of speculative collections and tool-based
+                        argumentation. In the speculative future we present, there are scholarly collections
+                        of software, as well as tools available for citing software states and integrating
+                        these citations into scholarly arguments. A working prototype of such a tool is
+                        presented, together with examples of scholarly use and the results of an evaluation
+                        of the concept with game scholars.",https://dhq.digitalhumanities.org/vol/15/1/000501/000501.html,"['Eric Kaltman, Department of Computer Science, California State University Channel\n                     Islands', 'Joseph Osborn, Department of Computer Science, Pomona College', 'Noah Wardrip-Fruin,\n                     Department of Computational Media, University of California, Santa Cruz']","Eric Kaltman, Department of Computer Science, California State University Channel
+                     Islands; Joseph Osborn, Department of Computer Science, Pomona College; Noah Wardrip-Fruin,
+                     Department of Computational Media, University of California, Santa Cruz",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"From the Presupposition of Doom to the Manifestation
+                     of Code: Using Emulated Citation in the Study of Games and Cultural Software",15,015,2021
+"This article explores the impact that a series of Archives Unleashed datathon events
+                        have had on community engagement both within the web archiving field, and more
+                        specifically, on the professional practices of attendees. We present results from
+                        surveyed datathon participants, in addition to related evidence from our events, to
+                        discuss how our participants saw the datathons as dramatically impacting both their
+                        professional practices as well as the broader web archiving community. Drawing on
+                        and
+                        adapting two leading community engagement models, we combine them to introduce a new
+                        understanding of how to build and engage users in an open-source digital humanities
+                        project. Our model illustrates both the activities undertaken by our project as well
+                        as the related impact they have on the field. The model can be broadly applied to
+                        other digital humanities projects seeking to engage their communities.",https://dhq.digitalhumanities.org/vol/15/1/000536/000536.html,"['Samantha Fritz, Department of History, University of Waterloo', 'Ian Milligan, Department\n                     of History, University of Waterloo', 'Nick Ruest, Digital Scholarship Infrastructure\n                     Department, York Univeristy', 'Jimmy Lin, David R. Cheriton School of Computer Science,\n                     University of Waterloo']","Samantha Fritz, Department of History, University of Waterloo; Ian Milligan, Department
+                     of History, University of Waterloo; Nick Ruest, Digital Scholarship Infrastructure
+                     Department, York Univeristy; Jimmy Lin, David R. Cheriton School of Computer Science,
+                     University of Waterloo",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"Fostering Community Engagement through Datathon
+                     Events: The Archives Unleashed Experience",15,015,2021
+"By bringing forward and interpreting the results from a collaborative research
+                        project that used contemporary computing techniques to investigate Giovanni Morelliâs
+                        nineteenth-century method for making stylistic attributions of old master paintings,
+                        this article examines how humanists make claims to knowledge and how this process
+                        may
+                        or may not be modellable or mechanizable within the context of classical,
+                        deterministic, digital computation. It begins with an explanation of the rationale
+                        behind choosing the Morellian practice of attribution, continues with a survey of
+                        another effort at computationally implementing Morelliâs method, and then presents
+                        our own computational techniques and results. The article concludes with what we have
+                        come to understand about the roles of responsibility, trust, and expertise in the
+                        social practice of art attribution, and the dangers in assuming that such human
+                        entailments are native to digital computers.",https://dhq.digitalhumanities.org/vol/15/1/000540/000540.html,"['Alison Langmead, University of Pittsburgh', 'Christopher J. Nygren, University of Pittsburgh', 'Paul Rodriguez, San Diego Supercomputer Center', 'Alan Craig, Independent Consultant\n                     and Researcher']","Alison Langmead, University of Pittsburgh; Christopher J. Nygren, University of Pittsburgh;
+                     Paul Rodriguez, San Diego Supercomputer Center; Alan Craig, Independent Consultant
+                     and Researcher",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"Leonardo, Morelli, and the Computational
+                     Mirror",15,015,2021
+"Many tools can produce maps, graphs, and charts that may differ in seemingly minor
+                        ways. Data visualization tools are one type of âmiddlewareâ that can be all but forgotten
+                        when one is presented with final
+                        products such as papers and presentations containing visualizations . Since the output
+                        of various software packages is
+                        sometimes similar, it is easy to forget the assumptions that went into the diagram,
+                        the dataset, and the software when looking at the final product â or even while using
+                        the tool if one becomes sufficiently accustomed to the interface. In this review,
+                        I
+                        revisit the visualization suite Palladio â which Miriam Posner has called a âSwiss
+                        Army knife for humanities dataâ
+                        â and the many projects that have made use of Palladioâs
+                        core features in the years since its launch. I examine the strengths and limitations
+                        of Palladio, as a network and map-making tool for exploring data and for rapidly
+                        prototyping diagrams, designed with an iterative process in mind. I contrast this
+                        iterative mentality with the analytic sensibility of tools like Gephi and Cytoscape,
+                        and review the primary features of Palladio with one primary case study (my own
+                        visualizations of the French Enlightenment network) and examples of how the features
+                        have been used in other digital humanities projects. Palladio is very useful for
+                        qualitative studies of data that include geospatial and chronological dimensions,
+                        especially when the data are tagged with different types of qualitative metadata,
+                        but
+                        it also tends to impose a historical geographical view on the data by foregrounding
+                        geospatial relationships, time, and other historical considerations.",https://dhq.digitalhumanities.org/vol/15/1/000534/000534.html,"['Melanie Conroy, The University of Memphis']","Melanie Conroy, The University of Memphis",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"Networks, Maps, and Time: Visualizing Historical
+                     Networks Using Palladio",15,015,2021
+"Zeynep Tufekciâs book Twitter and Tear Gas (Yale University Press; 2017) speaks to
+                        high-profile, anti-authoritarian networked protests. She engages with street protests
+                        and online movements to bring new perspectives andÂ dialogues on the need for
+                        reconfiguration of digitally networked online spaces, and the trajectories of these
+                        social movements online. Her work contributes to scholarship in digital activism,
+                        and
+                        digital humanities in the context of networked movements.",https://dhq.digitalhumanities.org/vol/15/1/000535/000535.html,"['Nanditha Narayanamoorthy, York University']","Nanditha Narayanamoorthy, York University",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"A Review of Twitter and Tear
+                        Gas",15,015,2021
+"This review synthesizes Sakari Taipaleâs book Intergenerational
+                           Connections in Digital Families (Springer International Publishing, 2019),
+                        partially from an auto-ethnographic perspective. Borrowing from the bookâs structure,
+                        the review is divided into three parts. The first section examines the definitions
+                        of
+                        digital families and the role of everyday communication technologies in connecting
+                        such families. The second section critiques the interconnected roles of family
+                        members and generations in maintaining digital connections, especially through
+                        Taipaleâs revival of the notion of the âwarm expert.â The final section assesses the
+                        bookâs conclusions in the context of changing social policies. It also looks at the
+                        possibilities for future research in the domain of digital family studies (and, by
+                        extension, in digital humanities) that can germinate from Taipaleâs concise
+                        study.",https://dhq.digitalhumanities.org/vol/15/1/000530/000530.html,"['Sucharita Sarkar, D.T.S.S. College of Commerce, Mumbai, India']","Sucharita Sarkar, D.T.S.S. College of Commerce, Mumbai, India",1,1,https://dhq.digitalhumanities.org/vol/15/1/index.html,Digital Humanities Quarterly,en]Â,2021-03-05,,"A Review of Intergenerational
+                        Connections in Digital Families",15,015,2021

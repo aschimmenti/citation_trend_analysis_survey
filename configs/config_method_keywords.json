@@ -1,0 +1,30 @@
+{
+  "Traditional ML": ["svm", "random forest", "naive bayes", "logistic regression", "decision tree", "clustering", "regression"],
+  "Rule-based": ["rule", "pattern", "regex", "template", "linguistic", "grammar", "syntax", "heuristic"],
+  
+  "Deep Neural Networks": ["neural network", "deep neural", "deep learning", "feedforward", "mlp"],
+  "CNN": ["cnn", "convolutional neural", "convolutional network", "conv"],
+  "RNN/LSTM": ["rnn", "lstm", "bilstm", "gru", "recurrent neural", "sequence model"],
+  
+  "Graph Neural Networks": ["gnn", "graph neural network", "graph convolutional", "gcn", "graph attention", "gat"],
+  "Knowledge Graph Embeddings": ["knowledge graph embedding", "kge", "graph embedding", "transe", "transh", "transr", "rdf2vec"],
+  
+  "BERT-based": ["bert", "roberta", "deberta", "albert", "electra", "distilbert"],
+  "Transformer": ["transformer", "attention", "encoder", "decoder", "pretrained", "self-attention", "multi-head attention"],
+  "Large Language Models": ["llm", "large language model", "gpt", "chatgpt", "t5", "generative", "language model"],
+  
+  "Reinforcement Learning": ["reinforcement learning", "rl", "reward", "policy", "q-learning"],
+  "Generative Models": ["gan", "generative adversarial", "vae", "variational autoencoder", "generative"],
+  "Autoencoder": ["autoencoder", "encoder-decoder", "reconstruction"],
+  
+  "Few-shot Learning": ["few-shot", "few shot", "zero-shot", "zero shot", "one-shot", "meta-learning"],
+  "Transfer Learning": ["transfer learning", "domain adaptation", "fine-tuning", "pretrained"],
+  "Multi-task Learning": ["multi-task", "multitask", "joint learning", "shared representation"],
+  "Self-supervised": ["self-supervised", "contrastive learning", "masked language model"],
+  "Unsupervised": ["unsupervised", "clustering", "dimensionality reduction"],
+  "Semi-supervised": ["semi-supervised", "weakly supervised"],
+  
+  "Neuro-symbolic": ["neuro-symbolic", "symbolic", "logic", "reasoning"],
+  "Ensemble Methods": ["ensemble", "combination", "voting", "bagging", "boosting"],
+  "Hybrid": ["hybrid", "multi-stage", "pipeline", "cascaded", "integrated approach"]
+}

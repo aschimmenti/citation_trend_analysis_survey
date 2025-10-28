@@ -1,0 +1,157 @@
+[
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "A Named Entity Recognition Model for Medieval Latin Charters",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000574/000574.html",
+    "authors": "Pierre Chastang, UVSQ-UniversitÃ© Paris-Saclay; Sergio Torres Aguilar, UVSQ-UniversitÃ©\n                     Paris-Saclay; Xavier Tannier, Sorbonne UniversitÃ©",
+    "author_list": [
+      "Pierre Chastang, UVSQ-UniversitÃ© Paris-Saclay",
+      "Sergio Torres Aguilar, UVSQ-UniversitÃ©\n                     Paris-Saclay",
+      "Xavier Tannier, Sorbonne UniversitÃ©"
+    ],
+    "abstract": "Named entity recognition is an advantageous technique with an increasing presence\n                        in\n                        digital humanities. In theory, automatic detection and recovery of named entities\n                        can provide new ways \n                        of looking up unedited information in edited sources and can allow the parsing of\n                        a massive amount of \n                        data in a short time for supporting historical hypotheses. In this paper, we detail\n                        the implementation\n                        of a model for automatic named entity recognition in medieval Latin sources and we\n                        test its robustness\n                        on different datasets. Different models were trained on a vast dataset of Burgundian\n                        diplomatic charters\n                        from the 9th to 14th centuries and validated by using general and century ad hoc models\n                        tested on short\n                        sets of Parisian, English, Italian and Spanish charters. We present the results of\n                        cross-validation in each\n                        case and we discuss the implications of these results for the history of medieval\n                        place-names and personal names.",
+    "publication_date": "2021-11-12",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Modernism and\n                     Gender at the Limits of Stylometry",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000566/000566.html",
+    "authors": "Sean Weidman, Pennsylvania State University; Aaren Pastor, Pennsylvania State University",
+    "author_list": [
+      "Sean Weidman, Pennsylvania State University",
+      "Aaren Pastor, Pennsylvania State University"
+    ],
+    "abstract": "Virginia Woolf writes in her novel Orlando that âit is clothes that wear us and\n                        not we them; we may make them take to mould of arm or breast, but they mould our\n                        hearts, our brains, our tongues to their liking.â Her observation remains vital\n                        to the authorâs longstanding, feminist critique of essentializing discourses,\n                        but it also gives recourse to the ways our computational methods of studying\n                        literature and its history sometimes âmould [â¦] to their likingâ their objects.\n                        When studying style and gender, digital humanists have tended to use\n                        computational methods to trace embedded, hidden linguistic structures, showing\n                        how they can contain, conceal, and condition the gendered lives of social groups\n                        and cultural milieus. In this essay, we present a stylometric case study â Woolfâs\n                        Orlando â that reminds us why, when dealing with gender in modern literature,\n                        computational critics must pay particular care when addressing and generalizing\n                        from modernismâs experimental styles. We outline the limitations of our own and\n                        prior approaches to questions of gender and literary style, and we ask whether\n                        flawed stylometric analyses can acquaint us with ways that modernismâs stylistic\n                        innovations productively haunt the conclusions of digital literary\n                        criticism.",
+    "publication_date": "2021-11-12",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Compounded Mediation:\n                     A Data Archaeology of the Newspaper Navigator Dataset",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000578/000578.html",
+    "authors": "Benjamin Lee, The Library of Congress & The University of Washington",
+    "author_list": [
+      "Benjamin Lee, The Library of Congress & The University of Washington"
+    ],
+    "abstract": "The increasing roles of machine learning and artificial intelligence in the construction\n                        of cultural heritage and humanities datasets necessitate critical examination of the\n                        myriad biases introduced by machines, algorithms, and the humans who build and deploy\n                        them. From image classification to optical character recognition, the effects of\n                        decisions ostensibly made by machines compound through the digitization pipeline and\n                        redouble in each step, mediating our interactions with digitally-rendered artifacts\n                        through the search and discovery process. As a result, scholars within the digital\n                        humanities community have begun advocating for the proper contextualization of cultural\n                        heritage datasets within the socio-technical systems in which they are created and\n                        utilized. One such approach to this contextualization is the data\n                        archaeology, a form of humanistic excavation of a dataset that Paul Fyfe defines\n                        as ârecover[ing] and reconstitut[ing] media objects within their changing ecologiesâ\n                        . Within critical data studies, this excavation of a dataset - including its\n                        construction and mediation via machine learning - has proven to be a capacious approach.\n                        However, the data archaeology has yet to be adopted as standard practice among cultural\n                        heritage practitioners who produce such datasets with machine learning. \n                        \n                        In this article, I present a data archaeology of the Library of Congressâs Newspaper Navigator dataset, which I created as part of the\n                        Library of Congressâs Innovator in Residence program . The dataset\n                        consists of visual content extracted from 16 million historic newspaper pages in the\n                        Chronicling America database using machine learning techniques. In\n                        this case study, I examine the manifold ways in which a Chronicling\n                           America newspaper page is transmuted and decontextualized during its journey\n                        from a physical artifact to a series of probabilistic photographs, illustrations,\n                        maps,\n                        comics, cartoons, headlines, and advertisements in the Newspaper\n                           Navigator dataset . Accordingly, I draw from fields of scholarship\n                        including media archaeology, critical data studies, science and technology studies,\n                        and\n                        the autoethnography throughout. \n                        \n                        To excavate the Newspaper Navigator dataset, I consider\n                        the digitization journeys of four different pages in Black newspapers included in\n                        Chronicling America, all of which reproduce the same photograph of\n                        W.E.B. Du Bois in an article announcing the launch of The Crisis,\n                        the official magazine of the NAACP. In tracing the newspaper pagesâ journeys, I unpack\n                        how each step in the Chronicling America and Newspaper Navigator pipelines, such as the imaging process and the construction\n                        of training data, not only imprints bias on the resulting Newspaper\n                           Navigator dataset but also propagates the bias through the pipeline via the\n                        machine learning algorithms employed. Along the way, I investigate the limitations\n                        of\n                        the Newspaper Navigator dataset and machine learning techniques\n                        more generally as they relate to cultural heritage, with a particular focus on\n                        marginalization and erasure via algorithmic bias, which implicitly rewrites the archive\n                        itself. \n                        In presenting this case study, I argue for the value of the data archaeology as a\n                        mechanism for contextualizing and critically examining cultural heritage datasets\n                        within\n                        the communities that create, release, and utilize them. I offer this autoethnographic\n                        investigation of the Newspaper Navigator dataset in the hope that\n                        it will be considered not only by users of this dataset in particular but also by\n                        digital humanities practitioners and end users of cultural heritage datasets writ\n                        large.",
+    "publication_date": "2021-12-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Classifying and Contextualizing Edits in Variants with Coleto: Three Versions of Andy\n                     Weirâs The Martian",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000579/000579.html",
+    "authors": "Erik Ketzan, Trinity College Dublin; Christof SchÃ¶ch, University of Trier",
+    "author_list": [
+      "Erik Ketzan, Trinity College Dublin",
+      "Christof SchÃ¶ch, University of Trier"
+    ],
+    "abstract": "This paper introduces Coleto, an automatic collation tool for the comparison of variant\n                        texts in English, German, or French, which separates edits from variant texts so that\n                        textual changes can be classified and contextualized. Coletoâs proposed methodology\n                        for\n                        the classification of edits in variants includes: major/minor expansion, major/minor\n                        condensation, changes to numbers and whitespace, and common orthographic features.\n                        From\n                        this classification schema, Coleto generates: an aligned table of edits in the variants,\n                        visualizations of the frequency of classified edits, and a visualization of edit density\n                        across the progression of the texts. As a sample use case, we present mixed-method\n                        analyses of Andy Weirâs science fiction bestseller, The Martian,\n                        aided by Coletoâs functions and generated outputs. Code available at: https://github.com/dh-trier/coleto",
+    "publication_date": "2021-12-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Character Recognition Of Seventeenth-Century Spanish American Notary Records Using\n                     Deep Learning",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000581/000581.html",
+    "authors": "Nouf Alrasheed, Department of Computer Science. & Electrical Engineering. University\n                     of Missouri-Kansas City; Praveen Rao, Department of Health Management & Informatics,\n                     Department of Electrical Engineering & Computer Science. University of Missouri-Columbia;\n                     Viviana Grieco, Department of History. University of Missouri-Kansas City",
+    "author_list": [
+      "Nouf Alrasheed, Department of Computer Science. & Electrical Engineering. University\n                     of Missouri-Kansas City",
+      "Praveen Rao, Department of Health Management & Informatics,\n                     Department of Electrical Engineering & Computer Science. University of Missouri-Columbia",
+      "Viviana Grieco, Department of History. University of Missouri-Kansas City"
+    ],
+    "abstract": "Handwritten character recognition is a challenging\n                        pattern recognition problem due to the inconsistency of the handwritten scripts and\n                        the lack of accurate labeled data. Historical documents written in cursive are even\n                        more challenging as characters have unique and varying shapes. Frequently, words are\n                        linked by lines and ornamental doodles. When historical documents are digitized, the\n                        images contain various types of noise and degradation, which further complicates the\n                        recognition of characters. In this paper, we present an empirical study of how well\n                        state-of-the-art convolutional neural networks (CNNs) for image classification\n                        perform for the task of recognizing handwritten characters in seventeenth-century\n                        Spanish American notarial scripts. Professional historians, paleography experts and\n                        trained labelers were involved in preparing the labeled dataset of Spanish\n                        characters for training the CNNs. The\n                        labeled dataset used in this experiment was created from the manuscripts written by\n                        one of the multiple scribes that contributed to the collection of approximately\n                        220,000 digitized images of notary records housed at the\n                        Archivo General de la NaciÃ³n Argentina (National\n                        Archives). We removed the noise in these images by applying standard image\n                        processing techniques. After training different CNNs, we computed the classification\n                        accuracy for all the characters. We observed that ResNet-50 achieved a promising\n                        accuracy of 97.08% compared to InceptionResnet-V2, Inception-V3, and VGG-16, which\n                        achieved 96.66%, 96.33% and 70.91%, respectively.",
+    "publication_date": "2021-12-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Finding Narratives in\n                     News Flows: The Temporal Dimension of News Stories",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000582/000582.html",
+    "authors": "Blanca Calvo Figueras, University of Gronigen; Tommaso Caselli, University of Groningen;\n                     Marcel Broersma, Centre for Media and Journalism Studies, University of Groningen",
+    "author_list": [
+      "Blanca Calvo Figueras, University of Gronigen",
+      "Tommaso Caselli, University of Groningen",
+      "Marcel Broersma, Centre for Media and Journalism Studies, University of Groningen"
+    ],
+    "abstract": "Previous studies indicate that the capacity of media to influence the salience of\n                        issues in the public realm is strongly dependent on specific attributes that\n                        characterize these issues. In this work, we investigate two internal aspects of issue\n                        types related to the attribute of duration. First, we address whether news stories\n                        belonging to different issue types can be identified and represented using a set of\n                        quantifiable temporal dimensions (i.e. lifespan, intensity, and burstiness). Second,\n                        we conduct a qualitative analysis to investigate whether news stories of different\n                        issue types have different narrative patterns, regardless of their specific topic.\n                        We\n                        use a corpus of 50,385 political news articles in Spanish from 2018 as a case study,\n                        and propose a novel system to aggregate the articles into stories. Our results show\n                        that stories belonging to different issue types do have distinguishing behaviours,\n                        especially along the intensity dimension. At the same time, the qualitative analysis\n                        indicates a tendency to associate narrative patterns to issue types. This analysis\n                        shows the potential of using news stories as research units to study framing\n                        strategies.Â",
+    "publication_date": "2022-01-11",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "Innovation Through\n                     Collaboration in Humanities Research",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000597/000597.html",
+    "authors": "Maria Bonn, School of Information Sciences, Univesity of Illinois Urbana Champaign;\n                     Harriett Green, Washington University in St. Louis; Angela Courtney, Indiana University\n                     Bloomington; Megan Senseney, University of Arizona",
+    "author_list": [
+      "Maria Bonn, School of Information Sciences, Univesity of Illinois Urbana Champaign",
+      "Harriett Green, Washington University in St. Louis",
+      "Angela Courtney, Indiana University\n                     Bloomington",
+      "Megan Senseney, University of Arizona"
+    ],
+    "abstract": "âHumanities Collaboration and Research Practices: Exploring\n                        Scholarship in the Global Midwestâ was funded by a Humanities Without Walls\n                        (HWW) Global Midwest award to explore the community of practice engaged in the HWW\n                        Global Midwest initiative. Led by Harriett Green, then at the University of Illinois\n                        of Urbana-Champaign and Angela Courtney from Indiana University Bloomington, the\n                        âHumanities Collaboration and Research Practicesâ\n                        project (hereafter referred to as HCRP) examined the collaborative research practices\n                        of HWW Global Midwest awardees to understand how humanities research happens at the\n                        level of practice, process, and collaboration. The project team conducted\n                        semi-structured interviews between fall 2015 through spring 2016 with twenty-eight\n                        researchers who participated in projects funded by the first round of HWW Global\n                        Midwest awards. Participants were asked about the aims of their collaborative\n                        projects, the processes for developing their collaborations, the types of resources\n                        used to support collaboration and project management (and whether additional\n                        resources are required), the challenges they encountered, data sharing practices,\n                        and\n                        how their research approaches and methodologies were influenced by engaging in\n                        collaborative research. What emerges from these interviews is a rich portrait of the\n                        ongoing evolution of collaborative humanities research and its social and\n                        intellectual benefits, both actual and still potential, as well as indications of\n                        the\n                        institutional and cross-institutional support and development needed to realize that\n                        potential.",
+    "publication_date": "2022-01-11",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/4/index.html",
+    "language": "en]Â",
+    "title": "The Age Old Question: A Review of What is Digital History? by Hannu Salmi",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/4/000575/000575.html",
+    "authors": "Tracy L. Barnett, University of Georgia",
+    "author_list": [
+      "Tracy L. Barnett, University of Georgia"
+    ],
+    "abstract": "A book review of Hannu Salmiâs What is Digital History?.\n                        Salmiâs work offers a clear and coincide introduction to the history of digital\n                        humanities, notes the current state of the field, and address common criticism faced\n                        by digital humanists. In particular, this book would be of interest to those teaching\n                        undergraduate or graduate courses in historical methodology, public history, or\n                        digital history.",
+    "publication_date": "2021-11-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "4"
+  }
+]

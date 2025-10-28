@@ -1,0 +1,105 @@
+{
+  "method_cooccurrence": {
+    "Knowledge Graph Embeddings": [
+      [["knowledge", "graph"], ["embedding", "representation", "vector"]],
+      [["kg"], ["embedding", "representation"]],
+      [["entity"], ["embedding", "representation"]],
+      [["relation"], ["embedding", "representation"]]
+    ],
+    "Graph Neural Networks": [
+      [["graph"], ["neural", "network", "convolution", "attention"]],
+      [["node"], ["classification", "embedding", "representation"]],
+      [["edge"], ["prediction", "classification"]]
+    ],
+    "Few-shot Learning": [
+      [["few"], ["shot", "example", "sample"]],
+      [["zero"], ["shot", "example"]],
+      [["low"], ["resource", "data"]]
+    ],
+    "Transfer Learning": [
+      [["transfer"], ["learning", "knowledge"]],
+      [["domain"], ["adaptation", "transfer"]],
+      [["pretrained", "pre-trained"], ["model", "embedding"]]
+    ]
+  },
+  "task_cooccurrence": {
+    "Triple Extraction": [
+      [["triple"], ["extraction", "generation", "prediction"]],
+      [["fact"], ["extraction", "generation"]],
+      [["rdf"], ["generation", "extraction"]],
+      [["extract"], ["triple", "fact", "relation"]]
+    ],
+    "Information Retrieval": [
+      [["information"], ["retrieval", "search"]],
+      [["document"], ["retrieval", "search", "ranking"]],
+      [["retrieval"], ["technique", "method", "system"]],
+      [["search"], ["document", "information", "semantic"]]
+    ],
+    "Question Answering": [
+      [["question"], ["answering", "answer"]],
+      [["qa"], ["system", "model"]],
+      [["answer"], ["generation", "selection", "extraction"]]
+    ],
+    "Knowledge Graph Construction": [
+      [["knowledge"], ["graph", "base"], ["construction", "building", "creation"]],
+      [["ontology"], ["construction", "building", "generation"]],
+      [["kg"], ["construction", "building"]]
+    ],
+    "Link Prediction": [
+      [["link"], ["prediction", "completion"]],
+      [["relation"], ["prediction", "completion"]],
+      [["edge"], ["prediction", "completion"]]
+    ],
+    "Entity Linking": [
+      [["entity"], ["linking", "resolution", "disambiguation"]],
+      [["disambiguation"], ["entity", "mention"]],
+      [["linking"], ["entity", "mention"]]
+    ],
+    "Relation Extraction": [
+      [["relation"], ["extraction", "detection", "classification"]],
+      [["relationship"], ["extraction", "detection"]],
+      [["extract"], ["relation", "relationship"]]
+    ]
+  },
+  "domain_cooccurrence": {
+    "Biomedical": [
+      [["bio"], ["medical", "informatics"]],
+      [["clinical"], ["data", "text", "note"]],
+      [["medical"], ["text", "data", "record"]]
+    ],
+    "Digital Humanities": [
+      [["digital"], ["humanities", "heritage"]],
+      [["computational"], ["humanities", "social"]]
+    ],
+    "Social Media": [
+      [["social"], ["media", "network"]],
+      [["online"], ["social", "community"]]
+    ],
+    "Scientific Research": [
+      [["scientific"], ["paper", "publication", "literature"]],
+      [["research"], ["paper", "article", "publication"]]
+    ]
+  },
+  "technical_cooccurrence": {
+    "Multi-modal": [
+      [["multi"], ["modal", "modality"]],
+      [["cross"], ["modal", "modality"]],
+      [["visual"], ["text", "textual", "language"]]
+    ],
+    "Large-scale": [
+      [["large"], ["scale", "dataset"]],
+      [["big"], ["data"]],
+      [["massive"], ["dataset", "data"]]
+    ],
+    "Real-time": [
+      [["real"], ["time"]],
+      [["online"], ["learning", "processing"]],
+      [["streaming"], ["data", "processing"]]
+    ],
+    "Explainable AI": [
+      [["explainable"], ["ai", "model", "prediction"]],
+      [["interpretable"], ["model", "prediction"]],
+      [["explain"], ["prediction", "decision"]]
+    ]
+  }
+}

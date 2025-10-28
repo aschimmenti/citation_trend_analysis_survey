@@ -1,0 +1,55 @@
+{
+  "Multilingual": ["multilingual", "cross-lingual", "multi-language", "polyglot", "language-specific"],
+  "Cross-domain": ["cross-domain", "domain adaptation", "domain transfer", "multi-domain"],
+  "Code-switching": ["code-switching", "mixed language", "bilingual"],
+  
+  "Temporal": ["temporal", "time", "diachronic", "chronological", "evolution", "time-series"],
+  "Dynamic": ["dynamic", "streaming", "online", "real-time", "live", "incremental"],
+  "Continual Learning": ["continual learning", "lifelong learning", "continuous learning", "incremental"],
+  
+  "Multi-modal": ["multimodal", "multi-modal", "cross-modal", "multimedia", "visual-textual"],
+  "Few-shot": ["few-shot", "few shot", "zero-shot", "zero shot", "one-shot", "low-resource"],
+  "Noisy Data": ["noisy", "noise", "robust", "error-prone", "imperfect"],
+  "Sparse Data": ["sparse", "sparsity", "incomplete", "missing data"],
+  "Imbalanced": ["imbalanced", "class imbalance", "unbalanced", "skewed"],
+  
+  "Large-scale": ["large-scale", "big data", "massive", "scalability", "scalable"],
+  "Distributed": ["distributed", "parallel", "federated", "decentralized"],
+  "Efficient": ["efficient", "lightweight", "fast", "speed", "optimization"],
+  "Memory-efficient": ["memory", "compact", "compression", "resource-efficient"],
+  
+  "Quality Assessment": ["quality", "quality assessment", "quality control", "reliability"],
+  "Evaluation": ["evaluation", "benchmark", "metric", "assessment", "validation", "testing"],
+  "Performance": ["performance", "accuracy", "precision", "recall", "f1", "effectiveness"],
+  "Robustness": ["robust", "robustness", "adversarial", "stable", "resilient"],
+  
+  "Explainable AI": ["explainable", "explainability", "xai", "explanation"],
+  "Interpretable": ["interpretable", "interpretability", "transparent", "understandable"],
+  "Visualization": ["visualization", "visual", "graph visualization", "interactive"],
+  
+  "Privacy-preserving": ["privacy", "privacy-preserving", "private", "confidential"],
+  "Secure": ["secure", "security", "encrypted", "safe"],
+  "Federated": ["federated", "federated learning", "decentralized learning"],
+  "Differential Privacy": ["differential privacy", "privacy-aware", "anonymized"],
+  
+  "Human-in-the-loop": ["human-in-the-loop", "human-ai", "interactive", "user feedback"],
+  "User-centric": ["user", "personalized", "adaptive", "customized"],
+  "Conversational": ["conversational", "dialogue", "chatbot", "interactive"],
+  
+  "Uncertainty": ["uncertainty", "probabilistic", "confidence", "risk"],
+  "Ambiguity": ["ambiguity", "disambiguation", "polysemy", "multiple meanings"],
+  "Fuzzy": ["fuzzy", "approximate", "soft", "uncertain"],
+  
+  "Semantic Interoperability": ["interoperability", "semantic", "standards", "integration"],
+  "Graph Integration": ["graph integration", "graph fusion", "knowledge fusion"],
+  "Hybrid Systems": ["hybrid", "combined", "integrated", "multi-approach"],
+  
+  "Neuro-symbolic": ["neuro-symbolic", "symbolic", "logic", "reasoning"],
+  "Quantum": ["quantum", "quantum computing", "quantum ml"],
+  "Edge Computing": ["edge", "edge computing", "mobile", "embedded"],
+  "Blockchain": ["blockchain", "distributed ledger", "decentralized"],
+  
+  "Automated": ["automated", "automatic", "autonomous", "self-learning"],
+  "Intelligent": ["intelligent", "smart", "adaptive", "cognitive"],
+  "Self-supervised": ["self-supervised", "unsupervised", "semi-supervised"]
+}

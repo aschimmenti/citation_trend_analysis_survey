@@ -1,0 +1,755 @@
+% PLEASE USE THIS FILE AS A TEMPLATE
+% Check file iosart2x.tex for more examples
+
+% add. options: [seceqn,secthm,crcready]
+\documentclass[sw]{iosart2x}
+
+%\usepackage{dcolumn}
+
+%%%%%%%%%%% Put your definitions here
+\setlength{\marginparwidth}{2cm}
+\usepackage{todonotes}
+
+%%%%%%%%%%% End of definitions
+
+\pubyear{0000}
+\volume{0}
+\firstpage{1}
+\lastpage{1}
+
+\begin{document}
+
+\begin{frontmatter}
+\title{Knowledge Graph Extraction for Cultural Heritage: A Survey of Projects, Challenges and Trends  
+}
+\runtitle{Running head title}
+
+\begin{aug}
+\author[A]{\inits{A.}\fnms{Andrea} \snm{Schimmenti}\ead[label=e1]{andrea.schimmenti2@unibo.it}%
+\thanks{Corresponding author. \printead{e1}.}}
+\author[A]{\inits{F.}\fnms{Fabio} \snm{Vitali}\ead[label=e2]{f.vitali@unibo.it}}
+\author[B]{\inits{M.}\fnms{Marieke} \snm{van Erp}\ead[label=e3]{marieke.van.erp@dh.huc.knaw.nl}}
+\address[A]{Department of Computer Science and Engineering, \orgname{University of Bologna}, \cny{Italy}\printead[presep={\\}]{e1,e2}}
+\address[B]{Digital Humanities Lab, \orgname{KNAW Humanities Cluster}, Amsterdam, \cny{The~Netherlands}\printead[presep={\\}]{e3}}
+\end{aug}
+
+\begin{review}{editor}
+\reviewer{\fnms{First} \snm{Editor}\address{\orgname{University or Company name}, \cny{Country}}}
+\reviewer{\fnms{Second} \snm{Editor}\address{\orgname{University or Company name}, \cny{Country}}}
+\end{review}
+\begin{review}{solicited}
+\reviewer{\fnms{First Solicited} \snm{Reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+\reviewer{\fnms{Second Solicited} \snm{Reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+\end{review}
+\begin{review}{open}
+\reviewer{\fnms{First Open} \snm{Reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+\reviewer{\fnms{Second Open} \snm{Reviewer}\address{\orgname{University or Company name}, \cny{Country}}}
+\end{review}
+
+\begin{abstract}Cultural Heritage (CH) has seen massive efforts in the past decades towards digitization. Knowledge Graphs (KG) have emerged as critical assets for structuring and sharing information in CH as in other fields, leading to increased research on automatic extraction of their constituents to build or enrich Knowledge Bases (KB).
+We investigate text-to-KG extraction in the CH domain through an integrated analysis (Preprocessing techniques, Entity recognition, Relation extraction, and Graph construction), examining both methodological approaches (traditional NLP, Deep learning, LLM-based, and hybrid) and their implementation in influential CH projects. Our analysis illustrates how theoretical advances address practical challenges and how project innovations contribute to methodological development.
+Our findings indicate that humanities texts present unique challenges for KG extraction, including multilingual content, domain-specific terminology disambiguation, and representation of interpretive content. While LLMs show promise, they often struggle with cultural heritage ontologies. Hybrid approaches combining rule-based systems with machine learning offer the most adaptive solutions when tailored to specific pipeline components.
+% Furthermore, we identify current limitations and future research directions and  present a website, open to community contributions, that tracks projects and methodologies of the text-to-KG task to ensure the longevity of this survey's contributions.
+\end{abstract}
+
+\begin{keyword}
+\kwd{cultural heritage}
+\kwd{knowledge graphs }
+\kwd{challenges}
+\kwd{trends}
+\kwd{survey}
+\end{keyword}
+\end{frontmatter}
+
+
+
+
+\section{Introduction}
+\label{sec:introduction}
+
+The digitization of Cultural Heritage (CH) collections over recent decades has produced extensive repositories of digital artifacts, documents, and historically significant materials \cite{digitisation_capurro}. Platforms such as Europeana\footnote{\url{https://www.europeana.eu/}} aggregate diverse content types —from archival documents and printed books to audiovisual media and artworks— making them accessible at an unprecedented scale. However, as these collections grow, so too does the challenge of effectively navigating them and surfacing relevant materials.
+
+Various discovery mechanisms have emerged to address this challenge:
+
+\begin{itemize}
+\item \textbf{Full-text search:} While lways powerful, it generally relies on lexical matches, even with extensions like regex or fuzzy matching, lacking deeper semantic understanding.
+\item \textbf{Metadata-driven querying:} Cultural heritage collections use structured metadata standards (e.g., Dublin Core, EAD), enabling filtering by attributes such as creator, date, or subject.
+\item \textbf{Faceted browsing:} As explored in \cite{faceted_ontologies_search}, facets allow navigation through predefined categorical filters, often leveraging controlled vocabularies or ontologies.
+\item \textbf{User-centered interfaces:} These include curated thematic collections, dynamic storytelling paths, or visualization tools that guide discovery through narrative frameworks \cite{Grasso_Daquino_Renda_2024}.
+\end{itemize}
+
+The effectiveness of these systems, however, depends on how much of a collection is actually made semantically and structurally queryable. This limitation affects both non-textual media (where retrieval depends on metadata or computer vision techniques) and textual documents. Even with full text availability, CH collections are often linguistically heterogeneous, semantically dense, and multilingual—characteristics that challenge traditional search models. Furthermore, relationships between concepts, people, and places are rarely explicit and frequently embedded in complex narrative structures.
+
+Consequently, important references—such as historical figures, changing place names, or implicit cultural concepts—may remain undiscoverable without deeper semantic extraction and linking. For instance, search recall can be hindered by diachronic variation in entity naming (e.g., "Byzantium" vs. "Istanbul"), or by contextually dependent references. Users must often manually traverse collections to reconstruct fragmented knowledge across sources.
+
+Knowledge Graphs (KGs) have emerged as a solution to these discovery challenges, providing structured frameworks to organize, share, and make cultural heritage information interoperable and FAIR (Findable, Accessible, Interoperable, and Reusable) \cite{wilkinson2016fair}. KGs have become critical data structures for Digital Humanities, enabling the representation of complex relationships between entities, events, and concepts in machine-readable formats \cite{haslhofer_knowledge_2018}. As Tomasi et al. \cite{faceted_ontologies_search} demonstrate, KGs and ontologies function as "cognitive tools" that can integrate CH collections into explorable knowledge through conceptual categories and faceted browsing.
+
+Making not only traditional metadata fields queryable, but also structuring the content of individual items creates richer search engines and better user experiences. By identifying named entities and meaningful terms within texts, institutions can transform implicit connections into explicit semantic relationships that support both traditional information retrieval and sophisticated cross-collection analysis.
+
+Manual construction of Knowledge Graphs at scale is prohibitively labor-intensive, particularly for the vast quantities of unstructured text in CH sources. This limitation has driven increased research into automatic and semi-automatic techniques for KG construction, aiming to transform natural language texts into structured knowledge representations. Text-to-KG tasks have gained traction within and beyond the Digital Humanities community, featuring in Semantic Web conferences, specialized workshops (International Workshop on Knowledge Graph Construction@ESWC2024, LM-KBC Challenge@ISWC 2024), and dedicated journal calls.
+
+The GLAM (Galleries, Libraries, Archives, and Museums) sector stands to benefit substantially from advances in this area. Knowledge Graphs enable:
+
+\begin{itemize}
+\item Complex semantic queries that understand relationships between entities, rather than simple keyword matching;
+\item Cross-collection integration revealing connections between items housed in different institutions;
+\item Support for DH research requiring multidimensional analysis across large corpora;
+\item Preservation of contextual relationships between cultural artifacts;
+\item Enhanced discovery of previously hidden connections within collections and Scholarly Digital Editions.
+\end{itemize}
+
+However, these texts present unique challenges for KG extraction that general-purpose techniques often fail to address adequately. Interestingly, humanities data fits - \textit{mutatis mutandis} - the HACE theorem \cite{big_data_mining_hace}. It conceives Big Data as Heterogeneous, Autonomous, Complex, and Evolving, so much that, by looking at it from a single perspective, it becomes almost impossible to describe in a single way its full nature. CH data is inherently heterogeneous (containing a mixture of metadata, facts, opinions, and interpretations); autonomous (produced by different institutions with varying standards and practices); complex (establishing intricate relationships between entities and concepts); and evolving (reflecting changing terminologies and interpretations over time).  
+This review complements existing literature in related areas. While Maynard et al. \cite{maynard_natural_2016} provide a comprehensive overview of natural language processing for the Semantic Web, and Martinez-Rodriguez et al. \cite{hotho_information_2020} offer a systematic survey of Information Extraction (IE) techniques for SW applications, our focus is specifically on the challenges and methodologies for Knowledge Extraction in the Cultural Heritage domain. Similarly, Ranjgar et al. \cite{ranjgar_cultural_2019} examine data modeling and publishing aspects of CH information, whereas our review addresses the complete text-to-KG pipeline for humanities materials. A recent work by Regino et al. \cite{regino2025systematic} surveys the challenges and approaches for Knowledge Graph extraction for the Semantic Web, analyzing 150 different articles sampled from Google Scholar. While the findings that this current survey might overlap with some of Regino et al.'s findings, the domain and works analyzed are not.
+
+
+
+\subsection{Research Questions}
+\label{subsec:research_questions}
+
+This review addresses the following research questions:
+
+\begin{description}
+    \item[RQ1.] Which projects have approached the text-to-KG task to successfully generate a KB in the CH domain, and what are the implementation patterns across different projects? 
+
+        
+    \item[RQ2.]     What are the challenges posed by documents in the CH domain, when KE techniques are applied to automatically generate a KG?
+
+    
+    \item[RQ3.] What concrete examples demonstrate the gap between general-purpose KG extraction tools and humanities requirements, with specific reference to the case studies?
+    
+    \item[RQ4.] What methodological gaps, trends and future directions can be identified in humanities KG extraction approaches, particularly regarding their treatment of ambiguity (factual vs. interpretive/opinionated content), sensitive topics (colonial subjects, long-tail, bias) and provenance preservation? 
+\end{description}
+
+\subsection{Methodology}
+This review employed a multi-faceted approach to identify relevant literature and projects in the field of text-to-KG extraction for Cultural Heritage. Our methodology comprised reading the relevant literature on generating Knowledge Graphs in digital humanities projects, analyzing actual implementations, and identifying the challenges encountered in creating knowledge graphs automatically from their documented experiences.
+
+Based on this analysis, we surveyed relevant literature addressing domain-specific issues through multiple channels:
+
+\begin{itemize}
+    \item \textbf{Scholarly database searches:} We conducted structured queries in Google Scholar, Elsevier, and Springer using boolean combinations of terms such as "knowledge graph extraction", "knowledge extraction", "cultural heritage", "NER", "relationship extraction", "information extraction", "data mining", "relation extraction historical texts", "knowledge base population", "GLAM", "semantic extraction", "automatic annotation", "ontology population", "digital humanities", and "literary texts".
+    
+    \item \textbf{Venue-specific analysis:} We manually analyzed abstracts from key conferences and journals at the intersection of Semantic Web and Digital Humanities, including: conferences (ISWC, ESWC, ADHO, AIUCD, DHBenelux); journals (Semantic Web Journal, Journal of Web Semantics, Journal of Historical and Cultural Computing, Journal of Documentation, Knowledge Based Systems); and workshops (Text2KG, SemDH).
+    
+    \item \textbf{Catalog and directory exploration:} We systematically reviewed projects listed in specialized directories, including the Catalogue of Digital Editions\footnote{\url{https://dig-ed-cat.acdh.oeaw.ac.at/}} and the Digital Humanities Atlas\footnote{\url{https://dh-atlas.github.io/}}, identifying initiatives with explicit knowledge extraction components.
+    
+    \item \textbf{Citation network analysis:} Starting from key papers and project documentation identified in initial searches, we employed forward and backward citation analysis to identify additional relevant work.
+    
+    \item \textbf{Community knowledge:} We leveraged networks within the Digital Humanities community (such as the AIUCD mailing list\footnote{\url{https://www.aiucd.it/}}) to identify ongoing or recently completed projects that may not yet have substantial publication records.
+\end{itemize}
+
+Example search results include: "Knowledge Graph" AND "Digital Edition" (140 items, 6 relevant); "Knowledge Extraction" AND "Digital Edition" (42 items, 10 relevant); "Information Extraction" AND "Knowledge Graph" AND "Humanities" (2120 items, 28 relevant); ("Natural Language Processing" OR "NLP") AND "RDF" AND "cultural" (8080 items, with further filtering applied).
+
+From the initial selection, we applied inclusion criteria focusing on: (1) clear description of text-to-KG methodologies, (2) application to create or enrich CH domain knowledge graphs, (3) concrete implementation details, and (4) accessible evaluation information. 
+
+To systematically analyze text-to-KG approaches across diverse projects, we developed a comprehensive comparison matrix capturing key dimensions of each initiative. This framework, presented in Table \ref{tab:analysis_dimensions}, enables structured comparison across technical, methodological, and application aspects.
+
+\begin{table}[ht]
+\caption{Dimensions of Analysis for Text-to-KG Approaches} \label{tab:analysis_dimensions}
+\begin{tabular}{@{}p{4cm}p{10cm}@{}}
+\hline
+\textbf{Dimension} & \textbf{Elements Analyzed} \\
+\hline
+Project Metadata & Project name, timeline (active years, current status), domain (music, art, literature, archives, etc.), scale (size of resulting KG) \\
+Input Characteristics & Source type (primary texts, archives, catalogs), language(s), text type (informational, literary, mixture), data format (raw text, semi-structured, XML/TEI) \\
+Methodological Approach & Paradigm (rule-based, ML, DL, LLM, hybrid), NLP components, entity linking approach, graph construction method \\
+Knowledge Representation & Ontology used, RDF compliance, property expressiveness, provenance handling \\stematica
+Evaluation \& Validation & Methodology (manual, semi-automated, automated), metrics used, benchmark approach \\
+Output \& Applications & Serialization format, accessibility (public SPARQL endpoint, downloadable), applications (query, exploration, QA, analysis) \\
+Challenges \& Limitations & Coverage issues, quality concerns, scalability, maintainability needs \\
+Distinctive Features & Novel approaches or techniques, integration with other systems, human-in-the-loop aspects \\
+\hline
+\end{tabular}
+\end{table}
+
+Using this framework, we analyzed 12 significant projects conducted between 2015-2025 that employ text-to-KG techniques in the Cultural Heritage domain. The selection process prioritized projects with substantial documentation, publicly available information about their methodologies, and demonstrated impact in their respective domains.
+
+
+
+
+
+
+\subsection{Outline}
+
+This review is structured as follows:
+
+\begin{itemize}
+    \item \textbf{Case Studies} (Section~\ref{sec:case_studies}) presents an analysis of CH projects that have implemented text-to-KG methodologies, including pilots, Scholarly Digital Editions, and institutional initiatives. Projects are selected based on three criteria: (1) CH domain application, (2) processing of unstructured or semi-structured documents, and (3) automatic or semi-automatic KG generation or enrichment.
+    
+    \item \textbf{Challenges} (Section~\ref{sec:challenges}) examines the unique characteristics of CH texts and contexts that require specialized knowledge extraction approaches, distinguishing them from general-purpose text processing scenarios, drawing insights from the case studies presented.
+    
+    \item \textbf{Methods} (Section~\ref{sec:methods}) provides a systematic overview of text-to-KG methodologies, establishing common terminology and examining how different approaches can be applied to various document types (texts, metadata, finding aids, literature) under different conditions.
+    
+    \item \textbf{Trends and Analysis} (Section~\ref{sec:trends}) presents a meta-analysis of methodologies employed across the surveyed projects, identifying patterns, common approaches, and variations in implementation strategies.
+    
+    \item \textbf{Discussion and Future Directions} (Section~\ref{sec:considerations}) synthesizes findings from the case studies, identifies methodological gaps, and discusses emerging trends and future research directions in humanities KG extraction.
+    
+    \item \textbf{Conclusions} (Section~\ref{subsec:conclusion}) summarizes key findings and their implications for the field.
+\end{itemize}
+
+A comprehensive list of abbreviations and domain-specific terms is provided in the Terminology Appendix~\ref{app:terminology}.
+
+
+
+\section{Case Studies}
+\label{sec:case_studies}
+
+This chapter presents an analysis of projects that employed text-to-KG extraction between 2015-2025. We analyze notable projects and approaches that meet three key criteria: (1) focus on the CH domain, (2) use of unstructured or semi-structured textual documents as input, and (3) automatic or semi-automatic generation of KGs (or KG components). Through this analysis, we identify significant trends, emerging patterns, and shifts in methodological approaches over the past decade.
+
+\subsection{Overview of Analyzed Projects}
+\label{subsec:project_overview}
+
+Figure \ref{fig:project_timeline} presents a chronological overview of the analyzed projects, illustrating the evolution of text-to-KG approaches in the Cultural Heritage domain over the past decade.
+
+\begin{figure}[ht]
+\centering
+% Timeline diagram would be inserted here
+\caption{Timeline of major text-to-KG projects in Cultural Heritage (2015-2025)}
+\label{fig:project_timeline}
+\end{figure}
+
+The analyzed projects span diverse Cultural Heritage subdomains, including music history, visual arts, literary studies, historical archives, and museum collections. This diversity enables identification of both domain-specific approaches and cross-domain methodological patterns.
+
+\subsection{Case Studies: Exemplary Project Approaches}
+\label{subsec:case_studies}
+
+Before examining broader trends, we highlight exemplary projects that represent distinct approaches to text-to-KG extraction in Cultural Heritage. These detailed case studies illustrate the diverse methodological landscape and provide concrete context for the subsequent trend analysis. These projects exemplify the ways KE is applied for CH collections of textual documents. 
+
+
+\subsubsection{Polifonia}
+\label{subsubsec:polifonia_overview}
+The Polifonia project \cite{polifonia_ontology_network} is an H2020 European initiative focused on preserving and connecting diverse elements of musical heritage. It aims to address the challenge of describing, connecting, and preserving heterogeneous traces of musical expressions and experiences across Europe.
+Several pilots within Polifonia have produced KGs, including ChoCo (harmonic annotations), Harmory (interconnected harmonic patterns), Tonalities (theoretical concepts from scores), Meetups (historical meetups from 1800-1945), Bells KG (catalogued bells), and MusicBO (performances and encounters between musicians in Bologna).
+Among those pilots, MMKG (see: \ref{subsubsec:polifonia_meetups}) and MusicBO (see: \ref{subsubsec:polifonia_musicobo}) dealed with natural language sources. 
+
+\subsubsection{MMKG - Musical Meetups Knowledge Graph}
+\label{subsubsec:polifonia_meetups}
+MMKG\footnote{\url{https://polifonia-project.eu/pilots/musicbo/}} is a KG that describes historical meetings between musicians extracted from Wikipedia biographies \cite{morales_tirado_musical_2023}.
+The knowledge graph is built upon the MEETUPS ontology, which is structured as a named graph describing key aspects of musical meetings: subject, participants, purpose, time, and locations\footnote{\url{https://github.com/polifonia-project/meetups-ontology}}.
+MMKG employs a multi-step pipeline that integrates both machine learning and rule-based approaches:
+\begin{enumerate}
+\item DBpedia is used as an initial filter to identify relevant Wikipedia biographies about musical artists (approximately 33,000 biographies).
+\item DBpedia Spotlight\footnote{\url{https://www.dbpedia-spotlight.org/}} is applied to identify and link named entities (people, places) within these biographies.
+\item The purpose of meetings is classified using a machine learning approach, with subsequent refinement through GPT using zero-shot instruction to improve precision.
+\item A harmonization algorithm processes consecutive sentences to identify and consolidate meetups while resolving coreferences (pronouns or indirect mentions) using spaCy's \textit{coreferee} library.
+\end{enumerate}
+The harmonization algorithm applies rules to consolidate adjacent sentences, allowing them to inherit missing entities (time, place, or people) from neighboring sentences when they refer to the same event. Sentences with matching or complementary entities can be merged into a single meetup record, creating a more complete description of the event across multiple sentences.
+The processed data is initially formatted into CSV format before conversion into an RDF graph.
+While MMKG claims to be the largest dataset of its kind, its scale is largely facilitated by the availability of Wikipedia biographies and the focused scope of its ontology. The approach represents a direct implementation of the text-to-KG pipeline: a pragmatic orchestration of existing solutions to reconstruct fragmented historical interactions. The pipeline methodology can be adapted for different contexts (such as events, opinions, citations, and other knowledge graphs that require coreference resolution).
+
+
+\subsubsection{MusicBO}
+\label{subsubsec:polifonia_musicobo}
+MusicBO\footnote{\url{https://github.com/polifonia-project/musicbo-knowledge-graph/}} focused on the music history of the city of Bologna. It demonstrates an approach to knowledge graph extraction specifically tailored for musical heritage documentation. The project processed a multilingual corpus of 137 texts in four languages (including 47 English and 51 Italian documents) spanning from the 1700s to present day, covering Bologna's musical heritage through various genres including correspondence, biographies, and musicological studies \cite{gangemi_musicbo_2024}.
+
+The approach used in MusicBO differed significantly from other Polifonia pilots due to the nature of its source materials. While MEETUPS could leverage Wikipedia and rely on DBpedia Spotlight for Named Entity Recognition (NER) and Entity Linking, MusicBO's corpus represents a domain-specific collection with long-tailed entities that are not easily reconcilable with encyclopedic knowledge bases such as Wikidata.
+
+The project implements a pipeline combining Text2AMR2FRED \cite{gangemi_text2amr2fred_2023} with automated quality control measures. The process works as follows:
+\begin{itemize}
+\item Sentences are processed through neural models (SPRING for English and USeA for Italian) to create Abstract Meaning Representation (AMR) graphs 
+\item To ensure quality, these graphs undergo validation using a back-translation approach - the AMR graphs are converted back to text and compared with the original sentences using BLEURT scores for English and cosine similarity for Italian, filtering out low-quality parsings
+\item The validated AMR graphs are then transformed into RDF/OWL knowledge graphs using AMR2FRED.
+\item The resulting graphs are enriched through Framester alignments\footnote{\url{http://etna.istc.cnr.it/framester_web/}} with external knowledge bases like DBPedia, Wikidata, and VerbAtlas.
+\end{itemize}
+
+The output combines linguistic representation (maintaining sentence-level structures and frame semantics) with conceptual knowledge. The pipeline initially processed 62,377 sentence-AMR pairs, but only 7,557 pairs were retained after quality filtering. These filtered pairs generated 531,073 triples in the final knowledge graph \cite{gangemi_musicbo_2024}. While the result is impressive (especially for domain-specific documents in a language other than English) and accessible through a SPARQL endpoint, the resulting knowledge graph's utility for domain-specific queries may be limited by the use of frame semantics as an ontology. Additional cleaning and alignment might, however, help distill a graph which reduces the redundancy of frame-semantic structures.
+
+The evaluation step of the FRED-based approach leveraged BLEURT, an evaluation metric normally used for Natural Language Generation. It compares a \textit{reference} and a \textit{candidate} sentence, returning a similarity score (-1 to 1) that indicates to what extent the candidate is fluent and conveys the meaning of the reference. In this case, it was employed to evaluate the accuracy of the generated AMR graph: by retranslating it to natural language, it could be compared to the reference sentence to ensure the AMR graph was acceptable.
+
+The authors additionally provide a repository to perform OCR'd text-to-AMR conversion\footnote{\url{https://github.com/polifonia-project/Polifonia-Knowledge-Extractor}} and a full software package, called Text2AMR2FRED, that extends the approach employed in MusicBO \cite{gangemi_text2amr2fred_2023}. The pipeline is also available as a Python library\footnote{\url{https://pypi.org/project/py-amr2fred/}}.
+
+\subsubsection{Odeuropa: Multimodal Extraction of Sensory Heritage}
+\label{subsubsec:odeuropa}
+The Odeuropa project (2021-2023) pioneered a comprehensive approach to extracting olfactory experiences from historical texts, addressing the novel challenge of representing sensory heritage using KGs \cite{lisena_data_2021}. The project pioneered the approach of "KG annotation", where the annotation model to represent smell-related events \cite{tonelli_framenet-like_2021} was developed to be adapted as an ontology as LOD \cite{lisena_capturing_2022}.
+\begin{itemize}
+\item Corpus Annotation Model: The project developed a specialized frame-based annotation scheme inspired by FrameNet but specifically tailored to capture olfactory situations in text. This annotation framework defined Frame Elements (FEs) such as Smell Source, Quality, Perceiver, Evoked Odorant, Location, Time, and Effect to comprehensively capture smell-related events. The model was implemented as a multilingual benchmark, with annotations in seven European languages.
+\item Ontology: In parallel, Odeuropa developed a three-layered ontological model based on CIDOC-CRM and CRMsci\footnote{\url{https://cidoc-crm.org/crminf}}, with specific extensions for sensory and olfactory information. The ontology followed a user-centered design approach guided by over 70 competency questions from domain experts.
+\end{itemize}
+A key innovation in Odeuropa was the alignment between the annotation model and the ontology, creating a seamless pipeline from text extraction to KB population. This alignment enabled automated transformation of annotated textual mentions into structured semantic triples. For example, when the text extraction system identified a Smell Word and its associated Smell Source and Quality in a historical document, these elements could be directly mapped to corresponding ontological concepts: \texttt{L11 Smell}, \texttt{L12 Smell Emission} with \texttt{F3 source}, and \texttt{Attribute Assignment} with appropriate assigned values.
+The project created manually annotated benchmarks in seven European languages (English, Italian, French, German, Dutch, Latin, and Slovenian), which were then used to train multilingual BERT-based models for automatically extracting olfactory information from texts \cite{menini_semantic_2024}.
+A distinctive feature of Odeuropa's approach is its ability to capture not just smell-related terminology but the entire perceptual event, including objects emitting odors, their qualities, and associated reactions. This comprehensive framework enables structured representation of inherently subjective sensory information and helps track how the perception of specific smells changed over time.
+The project also developed a multilingual taxonomy of olfactory terms organized into categories and enriched with temporal information. The taxonomy and extraction models were successfully applied to analyze large corpora spanning multiple centuries, revealing historical shifts in the perception and description of smells across European cultures. This exemplifies how domain-specific text-to-KG approaches can uncover previously inaccessible dimensions of cultural heritage.
+The alignment between annotation model and ontology demonstrates how linguistic annotation frameworks can be effectively designed with semantic web standards in mind from the outset, creating more coherent and efficient pipelines for knowledge extraction. This approach enabled the Odeuropa project to bridge the gap between unstructured textual descriptions of olfactory experiences and structured, machine-readable knowledge representations, offering a valuable methodology for capturing other types of sensory or subjective information in CH contexts.
+The output of this KE process is available through a specific UI targeted to domain-experts and general users to explore the olfactory data extracted from the corpus \footnote{\url{https://explorer.odeuropa.eu/}}. 
+
+\subsubsection{Sampo}
+\label{subsubsec:sampo}
+The Sampo model \cite{sampo_dh_sw} represents a comprehensive approach to integrating multiple LOD services and portals of Finnish cultural heritage. The model serves as a foundation for several applications that leverage semantic technologies to transform diverse textual sources into knowledge graphs, enabling sophisticated search and exploration capabilities across different collections.
+Across the following Sampo implementations, several key tools and approaches are shared:
+\begin{itemize}
+    \item Secompling: Used for knowledge extraction and linguistic analysis
+\item FinBERT: A Finnish language version of BERT for deep learning-based text processing
+\item SPARQL ARPA: A configurable automatic annotation tool that uses lexical analysis, SPARQL, and ontologies to identify entities
+\item AATOS: A comprehensive annotation framework that links entities to ontologies and ranks candidate terms
+\item LAS (Lexical Analysis Services): Provides linguistic processing capabilities
+\end{itemize}
+
+The Sampo approach consistently emphasizes publishing extracted knowledge as linked data through SPARQL endpoints, enabling flexible querying and integration across different datasets and applications. This infrastructure supports faceted search interfaces, visualization tools, and analytical capabilities that transform raw textual sources into rich semantic knowledge networks \cite{sampo_dh_sw}
+The technical implementation relies on Python scripts for extraction, RDF for data representation, and specialized configurations for domain-specific entity recognition and disambiguation. Each Sampo implementation builds on this common foundation while adapting to the specific requirements of its domain.
+
+
+\subsubsection{BiographySampo}
+\label{subsubsec:biosampo}
+BiographySampo transforms biographical texts into LOD for prosopographical research and applications \cite{biography_tamper_2018}. The system processes over 13,000 life stories from the Biographical Centre of the Finnish Literature Society, converting them into a knowledge graph published through a SPARQL endpoint.
+The transformation pipeline features two branches: one starts from semi-structured text, another for free text. For semi-structured portions of biographies (like family relations and career events), pattern-based extraction using regular expressions identifies entities and relations in the texts. For free text portions, a more complex NLP pipeline is employed:
+\begin{itemize}
+    \item Text is converted to the NIF (NLP Interchange Format) format
+\item The Finnish dependency parser analyzes text into CoNLL-U format
+\item The CoNLL-RDF tool transforms the linguistic data into RDF
+\item A symbolic reasoner module establishes connections between sentences, words, and document structure
+
+\end{itemize}
+
+
+The resulting knowledge graph enables multiple analytical approaches:
+\begin{itemize}
+    \item Biographical research through "home pages" for protagonists with timelines and maps
+    \item Prosopographical research using faceted search to filter target groups and visualizations (pie charts, histograms)
+    \item Clustering data for recommendation using TF-IDF vectors and cosine similarity
+    \item Network analysis to study social connections between historical figures
+    \item Linguistic analysis comparing language patterns across different groups of biographies
+\end{itemize}
+
+
+\subsubsection{ParliamentSampo}
+\label{subsubsec:parlasampo}
+The ParliamentSampo implementation focuses on parliamentary data, utilizing similar text-to-knowledge graph techniques to create a morpholinguistic knowledge graph \cite{parliament_tamper_2018}. This enables researchers to explore parliamentary discussions and debates through semantic connections. The system employs NIF, Dublin Core Terms, and CIDOC CRM standards to model the parliamentary data.
+
+\subsubsection{WarSampo}
+\label{subsubsec:biosampo}
+WarSampo applies the Sampo framework to World War II historical data \cite{tamper_aatos_2016}. AATOS, a configurable tool for annotation, system was developed to process magazine articles from Kansa Taisteli, which contains War War II memoirs from Finnish military personnel and civilians.
+The annotation pipeline includes:
+\begin{itemize}
+    \item Text extraction from PDFs using OCR tools (ABBYY FineReader and Tesseract)
+    \item Linguistic preprocessing to transform words into base forms
+    \item Entity linking using the SPARQL ARPA tool with multiple domain ontologies
+    \item Candidate ranking based on configurable parameters
+\end{itemize}
+
+WarSampo's ontologies include people, military units, Karelian places, municipalities, and external resources like KOKO ontology and DBpedia. The evaluation on a sample of 433 articles showed significant improvement in results with OCR post-processing, with precision up to 82.02\% and recall up to 75.76\% for military units, depending on the evaluation method.
+
+\subsubsection{InTaVia}
+\label{subsubsec}
+The InTaVia (In/Tangible European Heritage: Visual Analysis, Curation \& Communication) project represents a comprehensive platform for biographical and cultural heritage data integration \cite{Kusnick2024}. As part of an H2020 research initiative, InTaVia bridges the gap between tangible cultural artifacts and intangible biographical information by creating a transnational KG that connects previously isolated data collections across Europe. 
+The KG integrates data from four national biographical dictionaries: Austria (APIS), Finland (BiographySampo), Slovenia (SBI), and the Netherlands (BiographyNet). This biographical data is harmonized according to the InTaVia Data Model (IDM-RDF), which is based on CIDOC-CRM \cite{Kusnick2024}. After the integration and harmonization of all biographical datasets, related cultural objects were retrieved from Europeana and Wikidata for each actor.
+The resulting InTaVia Knowledge Graph contains 24,588,310 triples on 165,960 actors from the four participating countries, 230,068 cultural objects from Europeana, 160,239 from Wikidata, as well as 3,257 institutions and 24,446 places \cite{Kusnick2024}. The majority of documented biographical events (including events of object creations) are concentrated in the 19th and 20th centuries.
+A key innovation in InTaVia is its NLP pipeline designed to transform the content of Wikipedia articles into structured data to enrich the KG. As analyzed by Sugimoto et al. \cite{Sugimoto2024}, the pipeline employs a modular, multi-framework approach with support for multiple languages (English, Dutch, Finnish, and Slovenian). The pipeline is structured around two complementary processing paths that can operate independently or in conjunction:
+\begin{itemize}
+    \item The Flair pipeline performs preprocessing, Named Entity Recognition (NER), Semantic Frame Disambiguation, Relation Extraction (RE), and Entity Linking (EL).
+    \item The complementary AllenNLP pipeline specializes in proposition-level and discourse-level annotation, covering Semantic Role Labeling (SRL) and Coreference resolution.
+\end{itemize}
+
+This dual-framework approach allows the system to leverage the strengths of each framework while mitigating their individual limitations. The pipeline is primarily concerned with retrieving biographical information and tracking the entities linked to those mentioned, creating a network of individuals, cultural heritage objects, and the events that connect them.
+Sugimoto et al. \cite{Sugimoto2024} conducted a detailed comparative analysis of the RDF generated by this NLP pipeline, examining both its quantitative and qualitative differences from existing encyclopedic KGs, DBpedia and Wikidata. Their "closer reading" methodology revealed that the pipeline could capture new biographical information not present in them, while noting certain limitations in capturing complex contextual relationships.
+The InTaVia platform itself consists of three main modules supporting different cultural heritage data practices:
+\begin{itemize}
+\item the Data Curation Lab for searching and curating data, 
+\item the Visual Analytics Studio for analyzing and interpreting data through multiple visualization types (maps, timelines, network graphs)
+\item the Storytelling Suite for communicating cultural and historical information to non-expert audiences \cite{Kusnick2024}.
+\end{itemize}
+The InTaVia platform\footnote{The InTaVia platform is, as of April 2024, marked as beta. It is currently available at \url{https://intavia.acdh-dev.oeaw.ac.at/}} supports multiple ways to explore the KG nodes and relations. It proposes a "post-anthropocentric storytelling" which enables different types of entities — not just people — to serve as protagonists in cultural narratives. Entities can be selected and explored, grouped into collections, and visualizations seen from different perspectives. This functionality makes the platform particularly valuable for museums and cultural institutions seeking to create engaging, multi-perspective presentations of their collections. 
+
+
+\subsubsection{Viewsari}
+\label{subsubsec:viewsari}
+
+The Viewsari project\footnote{\url{https://viewsari.ise.fiz-karlsruhe.de/}} focuses on creating a KG based on Giorgio Vasari's work "Lives of the Most Eminent Painters, Sculptors, and Architects" (often simply referred to as \textit{The Lives}), a seminal Renaissance text published in 1550 and expanded in 1568 \cite{Ondraszek2024eXtremeDF}. This project exemplifies an approach of KE in processing historical narrative texts containing information on artists and CH entities embedded within a literary framework.
+
+The ontological model behind Viewsari starts from implementing the eXtreme Design (XD) methodology, an user-centered design approach. This approach emphasizes stakeholder involvement throughout the ontology engineering process, with domain experts (art historians) providing insights into the specific requirements for representing Vasari's Renaissance world \cite{Ondraszek2024eXtremeDF}.
+
+The project's knowledge extraction pipeline builds on previous work by Santini et al. \cite{santini_art_history}, who conducted experiments on entity recognition and linking using the translated English edition by Gaston C. Du Vere (1912). The extraction process identified various entity types, with different degrees of granularity, including:
+
+\begin{itemize}
+    \item Person (artists and other individuals)
+    \item Locations
+    \item Artifact
+    \item Material
+    \item Technique
+    \item Motifs (recurring themes in art)
+    \item Dates
+\end{itemize}
+
+Entities must also be linked to a KB (VIAF, Wikidata). This becomes more difficult, especially for artworks, materials and places that can change name over time, or being long tail entities for general purpose EL tools \cite{santini_art_history}. Also, an additional challenge is to link art motifs to the ICONCLASS classification system\footnote{\url{https://iconclass.org/}}. 
+A distinctive feature of Viewsari is its approach to modeling relationships between artists through co-reference resolution and statistical association based on the co-occurrence of names within paragraphs \cite{Ondraszek2024eXtremeDF}. This enables the construction of a historical social network representing Renaissance artistic communities and influences.
+The resulting knowledge graph is structured around a three-layered ontology inspired by the FRBR model, distinguishing between:
+\begin{itemize}
+\item The Work level (representing Vasari's original creation).
+\item The Instantiation level (editions, translations, volumes - corresponding to Expression and Manifestation).
+\item The Content level (extracted entities and their relationships from the text).
+\end{itemize}
+
+Co-occurrences are treated as first-class entities rather than simple properties. The project introduces a dedicated \texttt{:Cooccurrence} class that connects a minimum of two resources (e.g., artists) and is annotated with provenance information linking it to specific paragraphs in the text \cite{Ondraszek2024eXtremeDF}. 
+% This modeling choice enables  contextual representation of relationships, preserving their semantic meaning and supporting source criticism—crucial aspects for Digital Hermeneutics in art historical research.
+The project's model is based on Ontology Design Patterns (ODPs), such as the Provenance-Content Pattern, to represent source-evidence for extracted entities and co-occurrences to trace assertions back to specific passages in Vasari's text \cite{Ondraszek2024eXtremeDF}.
+
+% This approach to knowledge extraction addresses several challenges specific to historical art literature:
+
+% \begin{itemize}
+%     \item The need to maintain provenance links between extracted knowledge and source text
+%     \item Representation of both factual and interpretive content
+%     \item Modeling entities that may lack straightforward equivalents in general knowledge bases
+%     \item Capturing the complex network of relationships between artists, patrons, artworks, and locations
+% \end{itemize}
+
+The Viewsari KG enhances existing structured information about Renaissance art with textually extracted relationships and attributions. This case demonstrates how text-to-KG approaches can enrich art historical knowledge with perspectives and connections from historical literature, creating more contextually rich representations of cultural heritage that support both traditional art historical research and computational analysis.
+
+
+
+\subsubsection{Bernoulli-Euler Digital}
+\label{subsubsec:bernoulli-euler}
+
+The Bernoulli-Euler Digital project exemplifies KE from historical scientific texts, building upon the Bernoulli-Euler Online (BEOL) initiative funded by the Swiss National Science Foundation \cite{alassi_unstructured_2023}. This digital humanities project integrates previously incompatible edition projects — including the \textit{Basler Edition der Bernoulli-Briefwechsel} (BEBB), \textit{Leonhardi Euleri Opera Omnia} (LEOO), and Jacob Bernoulli's scientific notebook \textit{Meditationes} — into a unified platform. To explore the editions from the perspective of the subjects' movements, the
+``textToRDFGraph`` pipeline was developed to (1) perform NER and ER, especially relations regarding trips from one place to another (2) link them to standardized identifiers (GND numbers for persons, Geoname IDs for locations), (3) generate RDF-star triples that link the extracted KG with the source document \cite{alassi_unstructured_2023}. The workflow is divided into two stages: NER is used first, and a set of supervised relations, based on  ontology constraint, is searched in the text to find possible trips. 
+
+An important methodological feature is the use of RDF-star technology to express metadata about statements, particularly for provenance tracking — a critical requirement for SDEs. RDF-star triple below represents the source of the triple :euler :livedIns :berlin. <<:euler :livedIn :berlin>> :mentionedIn :en\_swiss'' \cite{alassi_unstructured_2023}. By structuring the Jacob Bernoulli's Reisbüchlein (travel diary) as RDF-star data, the project enables complex scholarly queries across historical documents while preserving source attribution, ontological relationships, and temporal context. \cite{alassi_unstructured_2023}. 
+
+The resulting knowledge graph enriches entity descriptions with external information from Wikidata and supports network visualization as interactive 3D force-directed graphs, enabling researchers to explore correspondence networks—including connections to the scientific letters of Isaac Newton and Leibniz. The project's integration of TEI/XML encoding, LaTeX representation of mathematical notation, and graph-based knowledge representation demonstrates a comprehensive approach to modeling complex scientific heritage materials. This case study illustrates how text-to-KG extraction can effectively balance the need for formal knowledge representation with the preservation of provenance and contextual nuance in specialized historical corpora.
+
+\subsubsection{LINNAE}
+\label{subsubsec:linnae}
+The LINNAE (LInking NOtes of NAturE) project represents a distinctive approach to text-to-KG extraction by working directly with handwritten document images rather than transcribed text \cite{stork2019automated}. Focusing on historical biodiversity field books, LINNAE addresses the challenge of extracting scientific species names from manuscript images where traditional OCR approaches fail.
+Multimodal Approach to Knowledge Extraction
+Unlike most text-to-KG systems that operate on digital text, LINNAE processes word images segmented from handwritten documents using the MONK handwriting recognition system. The project developed a hybrid manual-automated workflow: domain experts first use the Semantic Field Book Annotator (SFB-Annotator) to create semantic annotations by drawing bounding boxes around regions of interest and assigning labels according to the NHC-Ontology \cite{stork2021knowledge}.
+The automated component employs a novel multi-feature neural architecture that combines visual structural features (extracted via pre-trained VGG16 CNN), positional information (word image centroids), and contextual relationships (modeled through bidirectional LSTM networks). This approach achieves an F1 score of 0.86 for identifying scientific species names, demonstrating that effective knowledge extraction is possible without full-text transcription.
+Domain-Specific Innovations
+LINNAE's NHC-Ontology extends the Darwin Semantic Web ontology to model species observations, integrating taxonomic hierarchies, geographical information, and annotation provenance. A key methodological feature is the preservation of verbatim content: rather than immediately linking extracted names to external knowledge bases, the system creates project-specific identifiers that maintain historical context while enabling later reconciliation with contemporary taxonomic databases.
+The contextual modeling proved particularly valuable for author name identification, leveraging co-occurrence patterns in taxonomic writing (e.g., 'genus' precedes 'species' in 91\% of observed cases). This demonstrates how domain-specific structural regularities can be exploited even in challenging handwritten materials.
+LINNAE's contribution extends beyond biodiversity applications by demonstrating that computer vision techniques can effectively replace OCR in knowledge extraction pipelines for manuscript collections. The direct image-to-KG approach bypasses transcription bottlenecks while preserving spatial relationships between text elements. The integration of manual expert annotation with automated extraction creates a sustainable workflow that balances accuracy with scalability—a pattern applicable to other cultural heritage domains with specialized terminology and complex document structures.
+The project exemplifies how domain expertise and technical innovation can transform inaccessible historical collections into structured, queryable knowledge resources, providing a replicable model for text-to-KG extraction from manuscript sources across cultural heritage institutions.
+
+
+\subsubsection{Sphaera (Cidoc2Vec)}
+\label{subsubsec:sphaera}
+The Sphaera project\footnote{\url{https://sphaera.mpiwg-berlin.mpg.de/}} represents a comprehensive approach to studying the evolution of cosmological knowledge during the early modern period through knowledge graph technology \cite{cidoc2vecHassan2021}. The project focuses on 359 different editions of European university cosmology textbooks published between 1472 and 1650, centered on the \textit{Tractatus de Sphaera} by Johannes de Sacrobosco (1195–1256).
+The corpus encompasses five categories of editions: original treatises, annotated original treatises, compilations of texts, compilations with annotated originals, and adaptations. Each edition is atomized into 450 different text-parts representing well-defined subjects within the studied treatises, including content parts, paratext-poetry, paratext-dedications, paratext-letters to readers, and paratext-other categories.
+A distinctive challenge addressed by the Sphaera project is the complexity of CIDOC-CRM knowledge graph structures, where relevant information often lies many hops away from main entities through chains of relations. Traditional knowledge graph embedding approaches prove inefficient for such "atomized" structures that decompose knowledge into generalized atoms stored in separate entities.
+To address this challenge, El-Hajj et al. developed CIDOC2VEC \cite{cidoc2vecHassan2021}, a novel approach specifically designed for CIDOC-CRM knowledge graphs. The method combines two main modules:
+\begin{itemize}
+\item \textbf{Relative Sentence Walk (RSW):} A biased random walk algorithm that generates sentence-like representations from knowledge graph traversals. The algorithm starts from main entities (book editions) and uses bias terms to favor deeper walks toward information-rich branches, creating sentences in the format "head, relation, tail, relation, tail, relation, tail."
+\item \textbf{Document representation using DOC2VEC:} The generated sentences create representative documents for each entity, which are subsequently embedded using natural language processing approaches inspired by word2vec and doc2vec.
+\end{itemize}
+A key innovation in CIDOC2VEC is its ability to make explicit the implicit connections between main entities through "relative sentences." The algorithm evaluates entity importance at each step using adjustable metrics based on node centrality, enabling jumps between different main entities when high-importance nodes are encountered.
+The approach was demonstrated on the complete Sphaera dataset, generating 32-dimensional vectors from 500 sentence-long documents per main entity. Results revealed meaningful clustering patterns that aligned with historical knowledge about the corpus:
+\begin{itemize}
+\item Clear separation of different book types (original treatises, annotated texts, compilations)
+\item Coherent clustering of editions by specific influential authors like Christopher Clavius and Philipp Melanchthon
+\item Discovery of "reprint families" - editions that were reprinted with minimal changes over consecutive years
+\item Identification of content relationships not explicitly encoded in the knowledge graph structure
+\end{itemize}
+The project also demonstrated the approach's effectiveness on text-parts rather than complete books, using an incomplete knowledge graph where entity types were deliberately omitted. This experiment showed the algorithm's ability to discover semantic relationships and cluster entities appropriately even with missing information.
+CIDOC2VEC's contribution to digital humanities lies in its specific adaptation to the complex, atomized structure of CIDOC-CRM knowledge graphs. By transforming implicit relationships into explicit sentence-like representations, the approach enables similarity recommendations and pattern discovery that would be difficult to achieve through traditional triple-based embedding methods. The Sphaera implementation demonstrates how domain-specific graph embedding techniques can unlock insights about knowledge evolution and textual transmission in historical corpora.
+
+\subsubsection{Silver}\label{subsubsec:Silver}
+The Silver project, formally titled "Construction of Cultural Heritage Knowledge Graph Based on Graph Attention Neural Network," focuses on Tang Dynasty gold and silver artifacts as a case study for knowledge extraction in cultural heritage design \cite{constructionCh2024Wang}. The project addresses challenges in cultural heritage knowledge collection, including information diversity, data overload, and semantic ambiguity in artifact descriptions.
+The project processes a comprehensive dataset of Tang Dynasty gold and silver artifacts, drawing from authoritative historical materials and literature that cover significant collections from archaeological sites including the Hejiacun Tang hoard and Buddhist artifacts from the Famen Temple underground palace. The corpus encompasses detailed descriptions of artifact shapes, decorations, craftsmanship techniques, and cultural origins across various artifact categories including vessels, containers, religious implements, and ornamental objects.
+Silver employs a novel joint entity-relationship extraction model combining BERT pre-training with Graph Attention Networks (GAT). The methodological approach includes:
+\begin{itemize}
+\item \textbf{BERT-based encoding:} Bidirectional contextual understanding to capture semantic information in complex artifact descriptions, particularly effective for the multilayered descriptive structures common in cultural heritage texts.
+\item \textbf{Dependency analysis:} Stanford CoreNLP-based parsing to identify structural relationships between entities such as artifact components, decorative patterns, and manufacturing techniques.
+\item \textbf{Graph Attention Network processing:} Dynamic weight assignment between entities to capture interdependencies between elements like shape, pattern, and material properties.
+\item \textbf{Segmental attention fusion mechanism:} Division of text into segments to address overlapping entity relationships, particularly important for nested descriptions of artifact components.
+\end{itemize}
+The project demonstrates superior performance on overlapping entity extraction tasks, achieving F1 scores of 85.2\% on standard datasets and 84.9\% on the Tang Dynasty artifacts dataset. The model effectively handles complex scenarios including Single Entity Overlap (SEO) and Entity Pair Overlap (EPO) relationships common in detailed artifact descriptions.
+A distinctive feature of Silver is its practical application in design knowledge collection. The resulting knowledge graph supports a retrieval platform that enables designers to efficiently access and integrate cultural heritage knowledge for contemporary design applications. The system provides visualization capabilities, comparative analysis tools, and structured queries to facilitate preliminary research in cultural and creative product design.
+The knowledge graph architecture employs a three-layer structure: schema layer (defining entities, attributes, and relationships), data layer (converting structured and unstructured sources), and knowledge management layer (supporting querying, visualization, and graph maintenance). The platform processes entities such as artifact names, shapes, decorations, materials, and cultural origins, with relationships including "decorates," "made\_of," and "cultural\_origin."
+Silver's approach to cultural heritage knowledge extraction demonstrates how domain-specific adaptations of deep learning techniques can address the unique challenges of humanities texts, including specialized terminology, complex descriptive structures, and the need for preserving contextual relationships between cultural concepts. The project establishes a methodology applicable to other categories of cultural artifacts and contributes to the digital preservation and accessibility of China's material cultural heritage.
+
+
+\subsubsection{Notarypedia}\label{subsubsec:Notarypedia}
+
+
+Notarypedia represents a specialized approach to extracting knowledge from historical legal documents, focusing on 15th-century Maltese Notarial Acts housed in the Notarial Archives in Valletta \cite{ellul_notarypedia_2019}. The project addresses the challenge of making over 20,000 historical manuscripts accessible to diverse users, including notaries, historical researchers, students, and genealogists seeking family history information.
+
+The corpus consists of the oldest transcribed registers in the collection, dating back to the 15th century and written primarily in Latin with some medieval Sicilian and Maltese words. These documents present unique linguistic challenges due to their multilingual nature and historical language variants that reflect the cultural complexity of medieval Malta.
+
+Notarypedia employs a hybrid methodological approach combining machine learning with rule-based techniques tailored to the specific characteristics of notarial documents:
+
+\begin{itemize}
+\item \textbf{Entity extraction:} Machine learning models trained on manually annotated data from publication indices automatically identify people's names, places, and domain-specific keywords such as "faldellas," "olej," and "asinj" that provide insights into historical trading practices.
+\item \textbf{Temporal extraction:} A rule-based approach specifically designed to handle the indiction methodology of date representation common in these historical documents.
+\item \textbf{Document classification:} ML-based classification of deed types (Apoca, Debitum, Dos) to address cases where scribes omitted document types or where only partial text is available.
+\end{itemize}
+
+A distinctive feature of Notarypedia is its schema-free storage approach designed for scalability and future enrichment. The extracted information is stored without predefined schemas, allowing for flexible integration of additional data from multiple sources including other archival collections, paleographic studies, conservation records, Maltese linguistic research, and open web data.
+
+The knowledge representation focuses on capturing genealogical relationships (mother of, son of, widow of), geographical connections (residence and territorial limits), and commercial relationships between buyers, sellers, and traded items. The resulting knowledge graph enables visualization of complex historical networks that connect people, places, and economic activities across medieval Malta.
+
+The project includes plans for a user-friendly web interface with crowd-sourcing capabilities, allowing controlled community contributions to enhance the knowledge graph. This approach recognizes the value of domain expert knowledge while maintaining quality control over the extracted and enriched data.
+
+Notarypedia demonstrates how text-to-KG approaches can be specifically adapted for legal historical documents, addressing both linguistic complexity and the need for flexible knowledge representation that can accommodate interdisciplinary enrichment from multiple cultural heritage domains.
+
+
+
+\subsubsection{Marriage is a Peach}
+\label{subsubsec:hyperreal}
+HyperReal is a KG completely dedicated to cultural symbolism. Sartini et al. \cite{marriage_is_a_peach} address a gap in the semantic web context by providing structured representations of symbolic relationships across cultures, with an ontology tailored on 
+The project is built upon the Simulation Ontology, an ontology specifically developed to model background knowledge of symbolic meanings. This ontology combines concepts from Jean Baudrillard's theory of Simulacra and Simulations with symbolic structures and content extracted from "Symbolism: a Comprehensive Dictionary" by Steven Olderr.
+The knowledge graph was created through re-engineering symbolic knowledge from heterogeneous resources and converting it into the Simulation Ontology schema. The development process involved several key components:
+
+Theoretical foundation: The ontology design was based on Baudrillard's conceptualization of simulations, where a symbolic element (simulacrum) is linked to what it represents (reality counterpart) through a simulation relationship.
+Pattern-based modeling: The ontology incorporates reusable ontology patterns including situation, semiotics, and information realization to provide a solid foundation for representing symbolic relationships.
+Data conversion: Data was extracted and converted from three main sources: DBpedia, WordNet, and Olderr's dictionary of symbols, resulting in over 41,000 simulations captured in nearly 500,000 triples.
+
+A distinctive feature of HyperReal is its ability to express context-dependent symbolic meanings. For example, it can represent how an owl symbolizes death in Hindu, Japanese, and Mayan contexts, while representing helpful spirits in a Siberian context. The ontology also includes specialized properties to express different types of symbolic relationships, such as protection simulations (where a simulacrum symbolically protects against something) or healing simulations (where a simulacrum symbolically cures something).
+The developers conducted experiments on HyperReal to demonstrate its potential for quantitative research on symbolism. In one case study, they investigated correlations between the symbolic meaning of white roses and the colors of other simulacra sharing the same meanings. This analysis revealed patterns in color symbolism across cultures, showing how the knowledge graph enables novel quantitative approaches to studying symbolic relationships that were not previously possible.
+HyperReal represents an important advancement in Digital Humanities infrastructure, providing a structured framework for encoding, querying, and analyzing cultural symbolism that can enhance both traditional humanities research and computational approaches to cultural analysis. By making implicit symbolic knowledge machine-readable and interconnected, HyperReal enables new research questions and interdisciplinary applications that bridge cultural heritage and semantic web technologies.
+
+\section{Challenges}
+\label{sec:challenges}
+From the reviewed projects, multiple challenges have been highlighted that impacted not only the ability to fullfill the ontology, but also shaped the pipelines in their entirety. As expected, many of those overlap with those already highlighted from non-domain-specific literature reviews. One of the most comprehensive reviews on information extraction and the Semantic Web was made by Hotho et al. \cite{hotho_information_2020}, and it highlights the cross-domain problems of ambiguity, alignment, and data sparseness. A more focused review on text processing by Regino et al. \cite{regino2025systematic} distinguishes between problems in \textit{generating new triples} (language ambiguity, contextual dependencies, NER) and in adding new triples to an existing Knowledge Graph, specifically:
+\begin{itemize}
+    \item T-Box alignment: A new RDF triple can be composed of entity and property types not described in the initial version of the KG. 
+    \item A-Box alignment: A new RDF triple may already be described in the KG. 
+    \item URI alignment: adding new identifiers in the KG should be preceded by checking if the same resource already exists.
+\end{itemize} 
+
+The CH domain is not an exception for these, of course, but they become more and more nuanced. The already noted  challenges cross with the particular nature of CH documents, their complex structure, and the specialized knowledge they contain. This section analyzes the characteristics of humanities documents that impact KG extraction and the specific obstacles they present to automated processing.
+
+\subsection{Document Phenomenology in the Humanities}
+\label{subsec:text_types}
+
+KGs serve multiple purposes in the CH, including KB querying, exploration and reasoning, question answering, and computational literary analysis \cite{tomasi_organizzare_2022}. The effectiveness of extraction techniques varies significantly depending on the text type being processed. These documents exist along a spectrum from purely informational to primarily literary, with many falling somewhere in between.
+
+
+Informational texts in the humanities primarily deliver factual content, though with distinctive characteristics that differentiate them from texts in other domains such as the natural sciences. According to Combettes \cite{combettes_texte_1986}, these texts operate on a shared knowledge assumption between author and reader, exhibit calibrated information density, and employ specific patterns of thematic progression to ensure logical information flow.
+
+In the humanities context specifically, informational texts extend beyond simple factual statements to include contextual background, interdisciplinary connections, critical commentary, references to primary sources, and narrative elements that illustrate concepts. These characteristics create a complex extraction environment where factual statements are interwoven with interpretation, requiring sophisticated approaches to separate these different types of content \cite{van_zundert_screwmeneutics_2015}.
+
+The interdisciplinary nature of many humanities texts introduces additional complexity through domain-crossing terminology and concepts. A single text might incorporate terminology from history, art, literature, philosophy, and social sciences, necessitating robust disambiguation capabilities beyond what general-purpose extractors typically provide. As Haslhofer et al. \cite{haslhofer_knowledge_2018} note, "scholarly humanities research differs insofar as there is a much higher degree of specificity to particular—sometimes even niche—domains," creating challenges for universal extraction approaches.
+
+Wellek and Warren \cite{wellek_theory_1956} characterize literary language as highly connotative, abundant in ambiguities, and intended not merely to express information but to influence the reader's attitudes and perceptions. This contrasts sharply with the denotative, precision-oriented language typically assumed by KG extraction systems.
+Shklovsky \cite{crawford_viktor_1984} conceptualizes literary language through his theory of defamiliarization (\textit{ostranenie}), where artistic devices deliberately increase the "difficulty and length of perception." Unlike practical language that aims for efficiency, literary texts intentionally deform familiar objects and concepts, presenting them as if seen for the first time. This deliberate complication of language directly challenges the assumptions underlying most KG extraction approaches. Where extraction systems typically seek clear semantic relationships between well-defined entities, literary texts present ambiguity, metaphor, and multivalence as essential features. Kristeva \cite{worton_intertextuality_1990} further complicates this picture by emphasizing the intertextual nature of literary texts, which exist in dialogue with other texts through allusions, quotations, and shared cultural codes, creating layered meanings that resist straightforward entity-relation extraction.
+Nevertheless, extracting knowledge from literary texts remains valuable for computational literary analysis, character relationship mapping, and narrative understanding \cite{santana_survey_2023}. 
+
+These literary characteristics fundamentally challenge the assumptions underlying most KG extraction approaches. Where extraction systems typically seek clear semantic relationships between well-defined entities, literary texts present ambiguity, metaphor, and multivalence as features rather than bugs. Nevertheless, extracting knowledge from literary texts remains valuable for computational literary analysis, character relationship mapping, and narrative modeling and reasoning. While modeling narratives is possible, as the ODI and BACODI  \cite{bruno_italo_2024} platform, the Labyrinth \cite{damiano_ontological_2013} and CADMOS \cite{cataldi_representing_2011} projects proved.
+
+
+Scholarly digitization of documents frequently uses markup, particularly using standards like TEI (Text Encoding Initiative) \footnote{\url{https://tei-c.org/}} for literary texts, specific archival protocols to describe archives and museum collections. These documents are often structured, but not semantically: as \cite{ciotti_formal_2018}, XML is not inherently semantic, and entities, relations and other forms of information that can be encoded in KGs is not inherently modeled. This means that, even if the text layer may be structured, the content is not. Between unstructured and structured documents lie various semi-structured document types prevalent in the GLAM sector. These documents present both unique opportunities and challenges for KG extraction.
+
+Archival finding aids exemplify this hybrid nature. They typically combine structured metadata elements (creator, date range, physical description) and long string fields with narrative components (biographical notes, scope and content descriptions) arranged in hierarchical organizational structures. As Tomasi \cite{tomasi_archival_2023} observes, when transforming traditional archival descriptions into Linked Open Data (LOD), the process is never merely technical but involves significant interpretation. The description itself represents choices about what aspects to document and how to represent them.
+
+Giagnolini et al. \cite{giagnolini_affinare_2024} highlight a specific challenge: in migrating traditional archival inventories to LOD, crucial information blocks — such as biographical notes, archival history, and arrangement criteria — are often transposed exclusively as lengthy literal text strings. These text fields are extremely rich in information that could be structured more functionally, particularly for enhancing semantic queries and revealing latent contextual relationships. The authors test different approaches to extract structured information from these text fields, using generic tools such as TINT, FRED, and GPT-3.5, demonstrating how these can identify entities, relationships, and contextual information from archival descriptions.
+
+Beyond textual characteristics, several domain-specific factors complicate KG extraction for cultural heritage materials. Linguistic complexity manifests in long-distance syntactic structures, multilingual and historical language variants, and pervasive rhetorical devices that challenge parsers trained on contemporary standardized text \cite{santana_survey_2023}. The humanities' embrace of nuance and qualification often produces syntactic structures specifically designed to convey uncertainty, comparison, or conditional relationships—precisely the complexity that extraction systems typically struggle to capture.
+Entity and relationship extraction face particular challenges in the cultural heritage domain. These challenges can be categorized into several interconnected dimensions:
+
+Cultural heritage texts contain numerous specialized entity types that rarely appear in general corpora. Art historical texts reference artistic techniques, movements, and stylistic elements; musicological texts contain instrument classifications and performance directions; literary texts reference rhetorical figures and narrative devices. These domain-specific entities require specialized entity recognition models or extensive gazetteers, as they are typically absent from general-purpose KBs \cite{santini_art_history}. Furthermore, as Haslhofer et al. \cite{haslhofer_knowledge_2018} note, humanities research operates with a "higher degree of specificity to particular—sometimes even niche—domains," requiring extraction systems to recognize entities at varying levels of granularity.
+
+Historical texts pose unique challenges through their reference to entities whose properties, names, and relationships change over time. Tietz et al. \cite{tietz_challenges_2020} highlight this problem through their analysis of \textit{concept drift}, showing how even seemingly stable concepts like "apple pie" evolve across different temporal and cultural contexts. Geographic entities pose particular challenges, as borders, names, and political affiliations shift throughout history. For instance, a reference to "Breslau" in a 19th-century text and "Wrocław" in a contemporary source denote the same city but require knowledge of historical toponyms to be correctly linked—knowledge that general-purpose entity linkers typically lack.
+
+Cultural heritage materials are characterized by long-tail entities — specialized concepts and named entities that appear infrequently in general corpora but are vital within specific humanities domains \cite{unflattening_marieke_2023}. Luthra et al. \cite{luthra_unsilencing_2024} highlight how, in their case study of records from the Dutch East India Company, there are numerous references to enslaved and colonized peoples who remain essentially invisible in standard finding aids, representing a significant "long tail" of entities crucial for historical understanding but rarely captured in traditional KE systems.
+Unlike frequently mentioned "head entities" that benefit from robust representation in general knowledge bases, these long-tail entities often lack sufficient training examples for accurate extraction and linking. This problem is particularly acute for regional cultural phenomena, local historical figures, and specialized artifacts that may be central to a particular scholarly discourse but virtually absent from general reference works. 
+
+Different KBs might require classes, relations and entities that sometimes cannot or should not be linked to general knowledge bases, as van Erp \cite{unflattening_marieke_2023} emphasizes in her discussion of identity challenges in KGs. Instead, they might require the construction of localized, contextually appropriate knowledge structures that preserve the interpretive frameworks of the original documents while facilitating computational analysis. Additionally, KBs may fail to capture the multidimensional nature of concepts like "coffee," which simultaneously refers to a plant, a beverage, a social ritual, and a commodity with colonial associations \cite{unflattening_marieke_2023}. Similarly, humanitarian texts frequently discuss entities whose identities shift depending on historical, cultural, or disciplinary context, given their diachronic focus. 
+
+These challenges collectively demonstrate why general-purpose KG extraction tools often fail when applied to humanities materials. The issue becomes even more complex when extraction involves colonial archives, which as Luthra et al. \cite{unsilencing_colonial_archives} note, often contain "the deep and unbridgeable chasm between what these archives offer and the needs of contemporary users seeking traces of their history." In these contexts, extraction is not merely a technical challenge but also an ethical and representational one, requiring systems designed to surface previously marginalized voices and perspectives.
+Effective extraction requires approaches that can handle linguistic complexity, temporal dynamics, semantic evolution, domain-specific terminology, and contextual interpretations — capabilities that extend well beyond standard NLP pipelines. As subsequent sections will show, addressing these challenges has driven significant methodological innovation in CH-specific KE over the past decade.
+
+The ontological challenges in representing the full extent of CH knowledge further limits the ambitions of extraction efforts. Some types of knowledge, while extractable, might be difficult to represent and integrate properly within existing frameworks
+% Examples [TB EXTENDEND] - some of this sections might even be unnecessary (paragraphs might be enough. 
+\subsubsection{Opinionated Knowledge}
+-- Interpretation and conflicting information
+-- Expressing Without Asserting 
+\subsubsection{Time-indexed Knowledge}
+-- Modelling semantic change
+\subsubsection{Context-dependent Knowledge}
+-- Entity Identity and "glocal" problems in KR 
+
+
+
+The practical challenges of KG extraction in the CH domain extend to the available training data and modeling approaches. Unlike domains such as biomedicine or news, CH lacks large-scale annotated corpora specifically designed for KE tasks. The sparseness of ontology models, domains, languages and specific makes not only developing, but also using, a single, general-purpose tool a difficult choice: lose specificity, data points and richness in exchange for reliability and homogeneity. While Encyclopedic KBs serve as points of interactions, data reuse and entity linking (Wikidata, for instance, is widely used in the CH domain), they limit users to the available properties (which, while many and with barely no T-Box limitations) can make CH domain-experts wary of relying on it \cite{rossenova_wikidata_2022} \cite{candela_systematic_2024}. 
+While many, datasets for Cultural Heritage are not always ready to be used as training or testing for Machine Learning, limiting many applications. The project \textit{Collections as Data} addressed this issue, leading to the Santa Barbara and Vancouver statements \cite{padilla_vancouver_2023}, to support responsible development and computational use of CH collections as data. 
+
+
+The diverse requirements of different text types and application scenarios in the humanities domain necessitate varied approaches to knowledge extraction and representation. Table \ref{tab:output_req} summarizes these distinctions.
+
+\begin{table}[ht]
+\caption{Output Requirements for Different Text Types} \label{tab:output_req}
+\begin{tabular}{@{}p{3cm}p{5cm}p{5cm}@{}}
+\hline
+\textbf{Aspect} & \textbf{Informational Text} & \textbf{Literary Text} \\
+\hline
+Primary Use Cases & KG construction, refinement, enrichment & Computational literary analysis, narratology \\
+Focus & Metadata, facts, events, concepts & Mentions, actions, story events \\
+Ontological Strictness & Strict ontologies, formal relations & Less strict, more flexible schemas \\
+Queryability & Highly queryable & Less queryable, more exploratory \\
+Applications & Knowledge representation, question answering & Text consultation, literary research \\
+\hline
+\end{tabular}
+\end{table}
+
+Informational texts generally align better with traditional extraction methodologies, focusing on facts, events, and concepts structured within formal ontologies for knowledge representation and question answering. Literary texts, by contrast, benefit from more flexible approaches that capture mentions, actions, and story events with less rigid schemas, primarily serving computational literary analysis and research purposes \cite{}.
+
+These challenges, while substantial, also present opportunities for innovation in KG extraction methodologies. The unique characteristics of humanities texts demand approaches that go beyond the statistical patterns and entity-relation paradigms that dominate general-purpose extraction. By developing methods specifically attuned to the nuances of cultural heritage materials—their linguistic complexity, interpretive dimensions, and structural diversity—researchers can not only improve extraction performance but also potentially advance the broader field of knowledge representation.
+
+As subsequent chapters will demonstrate, the period 2015-2025 has witnessed significant progress in addressing these challenges through innovative methodologies and domain-specific adaptations. By examining how different approaches have navigated these obstacles across various cultural heritage projects, we can identify promising directions for future research and development in this crucial area of digital humanities infrastructure.
+
+
+\section{Trends}\label{sec:trends}
+To identify trends, experiments, projects and such around KE in the Cultural Heritage sector, we used three separate approaches. First, we selected a list of venues where we noticed the papers of the projects above were published, resulting in the list shown in Table \ref{tab:surveyed_publications}. From these venues, we select papers between 2020-2025.
+
+
+\begin{table}[ht]
+\caption{Manually Surveyed Publications for Literature Review (2020-2025)} \label{tab:surveyed_publications}
+\begin{tabular}{@{}p{3.5cm}p{11.5cm}@{}}
+\hline
+\textbf{Publication Type} & \textbf{Venues} \\
+\hline
+\textbf{Journals} & Semantic Web Journal, Knowledge-based Systems, Journal of Semantic Web, ACM Digital Library, Digital Humanities Quarterly, Umanistica Digitale, Journal on Computing and Cultural Heritage \\
+\hline
+\textbf{Conference Proceedings} & European Semantic Web Conference (ESWC), International Semantic Web Conference (ISWC), Digital Humanities (DH), Computational Humanities Research (CHR), DH Benelux, AIUCD \\
+\hline
+\textbf{Workshops} & Text2KG, SemDH, X-Tail \\
+\hline
+\end{tabular}
+\end{table}
+
+The second approach was, again, to use Google Scholar with the following queries.
+\\
+\textbf{Primary Methodological Queries:}
+\begin{itemize}
+\item "knowledge graph extraction" AND "cultural heritage"
+\item "text to knowledge graph" AND "digital humanities"
+\item "information extraction" AND "knowledge graphs" AND "humanities"
+\item "relation extraction" AND "cultural heritage" AND "NLP"
+\item "entity extraction" AND "digital humanities" AND "RDF"
+\item "knowledge base population" AND "cultural heritage"
+\item "semantic extraction" AND "GLAM"
+\end{itemize}
+
+\textbf{Domain-Specific Challenges:}
+\begin{itemize}
+\item "long tail entities" AND "cultural heritage" AND "entity linking"
+\item "historical language" AND "NLP" AND "knowledge extraction"
+\item "multilingual" AND "knowledge graphs" AND "cultural heritage"
+\item "ambiguity" AND "knowledge extraction" AND "humanities texts"
+\item "provenance" AND "knowledge graphs" AND "digital humanities"
+\item "temporal knowledge" AND "cultural heritage" AND "extraction"
+\end{itemize}
+
+\textbf{Methodological Approaches:}
+\begin{itemize}
+\item "BERT" AND "knowledge extraction" AND "humanities"
+\item "LLM" AND "knowledge graph construction" AND "cultural heritage"
+\item "AMR" AND "knowledge graph" AND "text extraction"
+\item "hybrid approaches" AND "knowledge extraction" AND "humanities"
+\item "CIDOC-CRM" AND "knowledge extraction" AND "text mining"
+\item "frame semantics" AND "knowledge graphs" AND "cultural heritage"
+\end{itemize}
+
+Given this second list, we selected 15 highly cited papers (30+ citations), including survey papers that we assume are referenced in experiments that rely on state-of-art approaches, to generate a list of tables using the OpenCitations Index \footnote{\url{https://api.opencitations.net/index/v2}} to find all the papers that cited the selection. 
+These three approaches resulted in a list of more than 1000+ papers. Using titles and abstracts, we selected those that were actually relevant to detect trends in Knowledge Extraction for the Cultural Heritage. 
+
+SWJ: 51
+SemDH: 4
+Text2KG: 23
+JOWS: 32
+KBS: 66
+International Journal: 5
+Conferences from Springer: 240
+ADHO: 33
+ESWC: 164
+ISWC: 75
+EKAW: 42
+CHR: 40
+Misc: 229 
+
+This list was semi-automatically pruned, removing out-of-scope papers.  
+
+Until 2018, papers that documented experiments in KG extraction were often limited to semi-structured data or simpler, pattern-based extraction. The emergence of PLMs such as BERT made a huge shift in general, and this also concretized in the CH domain. Odeuropa symbolizes this shift. These projects, however, needed major resources to be doable: annotating large corpora for KE is a resource and time intensive task, that only larger projects or institutions can start. From 2023, instead, a new trend emerged. Large Language Models (LLMs) made KE from text a much more feasible task, as they can leverage transfer learning to also be appliable to domain specific tasks.  
+Workshops, conference papers and specialized issues in journals of the sector make this trend more clear. Does this mean that the challenges above have been resolved? Probably not, as most papers in this regard still show the same limitations as before, just on a smaller scale, and a very common conclusion is to try and introduce human-in-the-loop solutions, or, instead of annotating large datasets, create workflows to generate enough data to fine-tune smaller models instead of larger ones. 
+Apart from the technological shift, another one is noticeable: DH started to be interested not only in automatically extracting not only the metadata of the resources it was working with, but also the content of such resources. This is an advance noticed not only in KE but also in knowledge representation, where more ontologies now can represent actions, events, 
+As we noted already, three major technological shifts can be noticed in the past seven years: 
+\begin{itemize}
+    \item 2020-2022: BERT and transformer-based approaches dominate
+\item 2023-2024: LLMs start being extensively tested in multiple areas; Semantic Web and Humanities venues start publishing more and more works on this topic 
+\item 2024-: LLMs become mainstream and specialized venues appear (e.g. Cultural Heritage and AI) 
+\end{itemize}
+
+
+
+
+\subsubsection{Giacomo Leopardi Digital Edition KG}
+\label{subsubsec:leopardi}
+\footnote{\url{https://github.com/sntcristian/leopardi_kg}}
+
+
+
+
+\section{Conclusion}\label{sec:conclusion}
+
+This article has established a conceptual framework for understanding text-to-KG extraction in the humanities domain, examining both the standard pipeline components and the major methodological approaches employed in their implementation. By analyzing how different approaches address the unique challenges of cultural heritage materials, we provide guidance for methodology selection based on document type and extraction requirements.
+
+The following chapter will build on this foundation to analyze specific case studies, examining how these methodological approaches have been implemented in practice across notable cultural heritage projects.
+
+
+
+
+\begin{acks}
+Please include your acknowledgements in \verb|acks| environment. For short acknowledgment you may use \verb|ack| environment.
+\end{acks}
+
+\begin{appendix}
+\label{app:terminology}
+\begin{description}
+    \item[Abstract Meaning Representation (AMR):] A semantic representation language that captures the meaning of a sentence in a rooted, directed graph. AMR is used as an intermediate representation in some text-to-KG pipelines.
+    
+    \item[CIDOC-CRM:] The Conceptual Reference Model developed by the International Committee for Documentation, serving as a standard ontology for cultural heritage information.
+    
+    \item[Competency Questions:] Queries that a knowledge base should be able to answer, used during ontology design to define scope and guide modeling decisions. These questions typically reflect actual information needs of domain experts and are crucial for ensuring KGs serve humanities research purposes.
+    
+    \item[Cultural Heritage (CH):] The legacy of physical artifacts and intangible attributes inherited from past generations, maintained in the present and preserved for future generations. In this review, we focus specifically on the textual representations of CH.
+    
+    \item[Digital Humanities (DH):] The interdisciplinary field that applies computational methods to humanities research questions, frequently employing knowledge graphs to represent cultural and historical information.
+    
+    \item[Domain Expert:] A specialist with deep knowledge of a particular field (e.g., art history, musicology, literary studies) who may lack technical expertise in knowledge engineering but provides essential domain understanding and interpretation in the cultural heritage domain.
+    
+    \item[Entity Linking (EL):] The process of connecting entity mentions identified in text to their corresponding entries in a knowledge base, establishing identity and enabling integration with existing knowledge.
+    
+    \item[FAIR Principles:] An acronym for Findable, Accessible, Interoperable, and Reusable, establishing guidelines for scientific data management and stewardship. In cultural heritage, FAIR principles guide the creation of knowledge bases that can be easily discovered, accessed, and integrated with other resources.
+    
+    \item[Frame Semantics:] A theory of linguistic meaning that relates linguistic semantics to encyclopedic knowledge, often used in text-to-KG extraction to identify event structures and participant roles.
+    
+    \item[GLAM:] Acronym for Galleries, Libraries, Archives, and Museums, representing the cultural heritage sector that maintains and provides access to cultural collections.
+    
+    \item[Information Extraction (IE):] The broader field concerned with automatically extracting structured information from unstructured or semi-structured textual sources. IE encompasses various subtasks including entity and relation extraction.
+    
+    \item[Knowledge Base (KB):] A technology used to store complex structured and unstructured information used by a computer system. In cultural heritage contexts, KBs serve as repositories of cultural, historical, and artistic information.
+    
+    \item[Knowledge Engineer:] A specialist in knowledge representation and formal modeling who translates domain knowledge into appropriate ontological structures.
+    
+    \item[Knowledge Extraction (KE):] A specialized form of information extraction specifically focused on extracting structured knowledge suitable for knowledge base population. KE typically includes additional steps for knowledge representation and integration with existing KGs.
+    
+    \item[Knowledge Graph (KG):] A structured representation of knowledge where entities (nodes) are connected by relationships (edges), enabling the representation of complex semantic information in a machine-readable format.
+    
+    \item[Large Language Models (LLMs):] Neural network models trained on vast amounts of text data, capable of generating and processing natural language. Recent LLMs are increasingly being used for knowledge extraction tasks.
+    
+    \item[Linked Open Data (LOD):] Structured data published on the web following linked data principles, emphasizing connections between datasets through shared identifiers.
+    
+    \item[Named Entity Recognition (NER):] The task of identifying and classifying named entities (e.g., persons, organizations, locations) within text, forming a critical first step in most text-to-KG pipelines.
+    
+    \item[Natural Language Generation (NLG):] The subfield of NLP concerned with producing human-readable text from structured data, often used in graph-to-text applications to verbalize KG content.
+    
+    \item[Natural Language Processing (NLP):] The overarching field concerned with computational processing and analysis of human language, providing foundational techniques for text-to-KG pipelines.
+    
+    \item[Natural Language Understanding (NLU):] The subfield of NLP focused on comprehending the meaning and semantics of text, including capabilities like semantic parsing and inference that support knowledge extraction.
+    
+    \item[Ontology:] A formal specification of a conceptualization that defines the types, properties, and interrelationships of entities within a particular domain, providing the schema for knowledge representation.
+    
+    \item[Relation Extraction (RE):] The task of identifying semantic relationships between entities mentioned in text, forming the basis for edge creation in knowledge graphs.
+    
+    \item[Resource Description Framework (RDF):] The W3C standard model for data interchange on the web, providing the foundational representation format for knowledge graphs.
+    
+    \item[Scholarly Digital Edition (SDE):] A digital resource that provides an authoritative version of a text or collection of texts, often enriched with scholarly annotations, critical apparatus, and semantic links.
+    
+    \item[Semantic Web (SW):] An extension of the World Wide Web that promotes common data formats and exchange protocols, enabling data to be shared and reused across application, enterprise, and community boundaries.
+    
+    \item[SPARQL:] The standardized query language for retrieving and manipulating data stored in RDF format.
+    
+    \item[Text Encoding Initiative (TEI):] A standard for representing texts in digital form, widely used for encoding literary and historical texts in the humanities.
+    
+    \item[Text-to-KG:] The complete process of transforming unstructured or semi-structured textual content into formal knowledge graph structures, typically involving multiple processing stages from text analysis to graph construction. This term is central to our review.
+\end{description}
+\end{appendix}
+\bibliographystyle{ios1}           % Style BST file.
+\bibliography{bibliography} 
+\end{document}

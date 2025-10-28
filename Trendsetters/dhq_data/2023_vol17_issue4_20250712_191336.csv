@@ -1,0 +1,141 @@
+abstract,article_url,author_list,authors,issue,issue_from_coins,issue_url,journal,language,publication_date,title,volume,volume_from_coins,year
+"This paper examined seventy-one âHyakki YagyÅ Emakiâ 
+                        (âNight Parade of One Hundred Demonsâ Picture Scroll; Demons Scroll) and estimated
+                        the artistic editing 
+                        process using a digital humanities approach. The edit distance was used to illustrate
+                        the lineage trees 
+                        of Demons Scrolls, focusing on the arrangement of the demons in the procession. The
+                        author concluded that 
+                        a type of scroll depicted the demon arrangement closest to the prototype of the renowned
+                        Shinjuan lineage 
+                        scrolls. By numbering the demons in the procession, the author contributed quantitative
+                        evidence to the 
+                        ongoing iconographical interpretation debate. The paper ends with a discussion of
+                        new questions 
+                        regarding Demons Scrolls that have arisen as a result of this research. By applying
+                        similar methods to other 
+                        materials, the scope of digital humanities can be expanded.",https://dhq.digitalhumanities.org/vol/17/4/000717/000717.html,"['Shoji Yamada, International Research Center for Japanese Studies']","Shoji Yamada, International Research Center for Japanese Studies",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-15,"Unveiling the Editing Process of Japanese Demons Picture Scrolls:
+                     How Digital Humanities Played a Role in Developing a New Theory in Art History",17,017,2023
+"Digital Humanities pedagogy seminars (DHPSs) are a common occurrence on small liberal
+                        arts campuses that are seen as acts of 
+                        service within the logic of the Teaching-Research-Service model of tenure and promotion
+                        in the U.S. academy. Yet, the goal of 
+                        these events is to teach faculty colleagues DH methods, inflected by DH pedagogy values,
+                        which they can then use in their 
+                        undergraduate courses. As tenured and tenure-track DH specialists at small liberal
+                        arts colleges, we argue that a DHPS is 
+                        pedagogical labor and should be evaluated as teaching in order to enact values-based
+                        DH more broadly. The paper provides 
+                        qualitative data based on experiences at our institutions as well as quantitative
+                        data about 226 DHPSs offered in North 
+                        America from July 2015 to July 2019. We focus on the impact of DHPS duration and the
+                        home institutions and roles of instructors 
+                        on collaboration, experimentation, and intersectional feminism as practiced in the
+                        field.",https://dhq.digitalhumanities.org/vol/17/4/000721/000721.html,"['Crystal Hall, Bowdoin College', 'Lauren Tilton, University of Richmond', 'Griffin Ng,\n                     Bowdoin College']","Crystal Hall, Bowdoin College; Lauren Tilton, University of Richmond; Griffin Ng,
+                     Bowdoin College",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-15,What Counts? Digital Humanities Pedagogy Seminars as Teaching,17,017,2023
+"This study examines the potential of using Augmented Reality to increase urban
+                        participation to deal with identified problems in Maputo city, Mozambique, southern
+                        Africa. The studyâs aim is twofold; first, it seeks to add to the nascent literature
+                        on Augmented Reality (AR) in Africa; second, to experiment with AR for public
+                        participation in urban Maputo to explore the affordances of AR and examine the
+                        possibility and limitations of deploying the technology for such purposes. The study
+                        concludes that AR can enhance public participation and engagement with public spaces
+                        in Maputo city. However, technical and economic limitations must be considered when
+                        designing projects to deploy AR technologies in the city.",https://dhq.digitalhumanities.org/vol/17/4/000712/000712.html,"['Anselmo Matusse, Bloco 4 Foundation, Maputo, Mozambique']","Anselmo Matusse, Bloco 4 Foundation, Maputo, Mozambique",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-15,"AR and Public Participation in Maputo City: An
+                     Exploratory Study",17,017,2023
+"The presented article proposes that one of the problems regarding authorship attribution
+                        tasks is the attribution of a 
+                        specific book rather than the author. This often leads to overestimated reported performance.
+                        This problem is in general 
+                        connected to the dataset construction and more specifically to the train-test data
+                        split. Using a heavily delexicalized 
+                        and diverse dataset of Czech authors and basic LinearSVC classifiers, we designed
+                        a three-step experiment setting to 
+                        explore book versus author attribution effects. First, the authorship attribution
+                        task is performed on a dataset split 
+                        to train and test data segments across books. Second, the same task is performed on
+                        a dataset where individual books 
+                        are used wholly either for training or testing. Expectedly, this leads to poorer results.
+                        In the third step, we do not 
+                        attribute book segments to authors but to books themselves. This step reveals that
+                        there is a general tendency towards 
+                        attributing to a specific book rather than to different books of the same author.
+                        The results indicate that authors 
+                        who show a higher inner confusion among their works (i.e., the model attributes their
+                        works to other works of theirs) 
+                        tend to perform better in the task of attribution of an unseen book.",https://dhq.digitalhumanities.org/vol/17/4/000723/000723.html,"['FrantiÅ¡ek VÃ¡lek, National Library of the Czech Republic', 'Department of Philosophy\n                     and Religious Studies, University of Pardubice', 'Institute of Ancient Near Eastern\n                     Studies, Charles University', 'Jan HajiÄ\x8d, Jr., National Library of the Czech Republic', 'Masaryk Institute and Archive, Czech Academy of Sciences', 'Institute of Formal and\n                     Applied Linguistics, Charles University']","FrantiÅ¡ek VÃ¡lek, National Library of the Czech Republic; Department of Philosophy
+                     and Religious Studies, University of Pardubice; Institute of Ancient Near Eastern
+                     Studies, Charles University; Jan HajiÄ, Jr., National Library of the Czech Republic;
+                     Masaryk Institute and Archive, Czech Academy of Sciences; Institute of Formal and
+                     Applied Linguistics, Charles University",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2024-01-12,Problems of Authorship Classification: Recognising the Author Style or a Book?,17,017,2023
+"New technologies for seeking information are based in machine learning techniques
+                        such as statistical or deep learning approaches that require a large number of
+                        computational resources as well as the availability of huge corpora to develop the
+                        applications that, in this concrete sub-area of Artificial Intelligence, are the
+                        so-called models. Nowadays, the reusability of the developed models is
+                        approached with fine-tuning and transfer learning techniques. When the available
+                        corpus is written in a language or domain with scarce resources, the accuracy of
+                        these approaches decreases, so it is important to address the start of the task by
+                        using state-of-the-art techniques.
+                        This is the main problem tackled in the work presented here, coming from the art
+                        historiansâ interest in an image-based digitized collection of newspapers called
+                        Diario de Madrid (DM) from the Spanish press between
+                        18th and 19th centuries, which is freely available at the Spanish National Library
+                        (BNE). Their focus is on information related to entities such as historical persons,
+                        locations as well as objects for sale or lost and others, to obtain geo-localization
+                        visualizations and solve some historical riddles. The first step needed technically
+                        is to obtain the transcriptions of the original digitalized newspapers from the DM
+                        (1788-1825) collection. After that, the second step is the development of a Named
+                        Entity Recognition (NER) model to label or annotate automatically the available
+                        corpus with the entities of interest for their research. For this, once the CLARA-DM
+                        corpus is created, a sub-corpus must be manually annotated for the training step in
+                        current Natural Language Processing (NLP) techniques, using human effort helped by
+                        selected computational tools. To develop the necessary annotation model (CLARA-AM),
+                        an experimentation step is carried out with state-of-the-art Deep Learning (DL)
+                        models and an already available corpus, which complements the corpus that we have
+                        developed.
+                        A main contribution of the paper is the methodology developed to tackle similar
+                        problems like that of art historiansâ digitized corpus: selecting specific tools when
+                        available, reusing developed DL models to carry out new experiments in an available
+                        corpus, reproducing experiments in the art historiansâ own corpus and applying
+                        transfer learning techniques within a domain with few resources. Four different
+                        resources developed are described: the transcribed corpus, the DL-based transcription
+                        model, the annotated corpus and the DL models developed for the annotation using a
+                        specific domain-based set of labels in a small corpus. The CLARA-TM transcription
+                        model learned for the DM is accessible from January 2023 at the READ-COOP website
+                        under the title âSpanish print XVIII-XIX - Free Public AI Model
+                        for Text Recognition with Transkribusâ(https://readcoop.eu/model/spanish-print-xviii-xix/).",https://dhq.digitalhumanities.org/vol/17/4/000735/000735.html,"['Eva SÃ¡nchez-Salido, ETSI InformÃ¡tica, UNED', 'Antonio Menta, ETSI InformÃ¡tica, UNED', 'Ana GarcÃ\xada-Serrano, ETSI InformÃ¡tica, UNED']","Eva SÃ¡nchez-Salido, ETSI InformÃ¡tica, UNED; Antonio Menta, ETSI InformÃ¡tica, UNED;
+                     Ana GarcÃ­a-Serrano, ETSI InformÃ¡tica, UNED",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2024-02-07,"Seeking Information
+                     in Spanish Historical Newspapers: The Case of Diario de
+                        Madrid (18th and 19th Centuries)",17,017,2023
+"Described by the author as a âmorphing bookâ, John Miles
+                        Foleyâs Oral Tradition and the Internet: Pathways of the
+                           Mind is an ambitious project that extends from the textual to the
+                        digital. Through a nonlinear reading, the book illustrates and explains to
+                        readers the various similarities and potential interactions âbetween humankindâs oldest
+                        and newest thought technologies.â Without
+                        traditional organization, the book invites readers to jump from section to
+                        section much like the way one might peruse a website â and in fact was paired
+                        with the accompanying Pathways Project website (currently offline). The nodes as
+                        Foley calls them (small chapters arranged in alphabetical order) cover a variety
+                        of topics, utilizing the authors prefix appended terminology (such as tAgora and
+                        ewords) including thought experiments that challenge our conception of what
+                        constitutes a text. The argument lies therein: a nontraditional and nonlinear
+                        âbookâ reveals the tension and dynamic relationship
+                        between oral tradition and Internet technology.",https://dhq.digitalhumanities.org/vol/17/4/000564/000564.html,"['Ali M. Rahman, UC Santa Barbara']","Ali M. Rahman, UC Santa Barbara",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-15,"A Review of Oral Tradition
+                        and the Internet: Pathways of the Mind by John Miles Foley",17,017,2023
+"An Introduction to Text Mining: Research Design, Data
+                           Collection, and Analysis by Gabe Ignatow and Rada Mihalcea is most
+                        effective in balancing clear explanations of analytical techniques with sufficient
+                        technical details to engage a cross-disciplinary audience. Its process-oriented
+                        approach can broaden interest and build greater proficiency in applied
+                        text-mining.",https://dhq.digitalhumanities.org/vol/17/4/000650/000650.html,"['Charlie Harper, Case Western Reserve University']","Charlie Harper, Case Western Reserve University",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-15,"Rich Veins of Ore: A Review of Gabe Ignatow and Rada
+                     Mihalceaâs An Introduction to Text Mining: Research Design, Data
+                        Collection, and Analysis",17,017,2023
+"Biemann, Heyer, and Quasthoffâs Wissensrohstoff Text is concerned with conveying a basic understanding of the models and techniques of
+                        text mining, as well as insight into which method is procedurally suitable for whichever
+                        problem in this area. The book imparts indispensable knowledge, and the new edition
+                        makes it possible to describe and discuss the most recent developments in text mining.
+                        The book deals also with linguistic fundamentals and with principles of human language
+                        processing which is very noteworthy and a unique asset. The book shows in an exemplary
+                        way how complex knowledge can be conveyed by means of didactic reduction.",https://dhq.digitalhumanities.org/vol/17/4/000730/000730.html,"['Michael Richter, University of Leipzig']","Michael Richter, University of Leipzig",4,4,https://dhq.digitalhumanities.org/vol/17/4/index.html,Digital Humanities Quarterly,en]Â,2023-12-18,A Synoptic Primer: Review of Wissensrohstoff Text: Eine EinfÃ¼hrung in das Text Mining (2022),17,017,2023

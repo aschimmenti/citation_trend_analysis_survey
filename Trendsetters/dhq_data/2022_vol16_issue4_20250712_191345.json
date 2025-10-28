@@ -1,0 +1,157 @@
+[
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Rule-based Adornment\n                     of Modern Historical Japanese Corpora using Accurate Universal Dependencies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000627/000627.html",
+    "authors": "Jerry Bonnell, Department of Computer Science, University of Miami; Mitsunori Ogihara,\n                     Department of Computer Science, University of Miami",
+    "author_list": [
+      "Jerry Bonnell, Department of Computer Science, University of Miami",
+      "Mitsunori Ogihara,\n                     Department of Computer Science, University of Miami"
+    ],
+    "abstract": "Historical materials are an indispensable resource for many scholarly workflows in\n                        the Digital Humanities. These workflows can benefit from the application of natural\n                        language processing (NLP) pipelines that offer support for tokenization, tagging,\n                        lemmatization, and dependency parsing. However, the application of these tools is\n                        not\n                        trivial as âoff-the-shelf,â or pre-trained, tools are prone to error when given\n                        historical text as input and training data development can be expensive to carry out\n                        in terms of time and expertise needed. This paper introduces a rule-based workflow\n                        that can produce improved annotations encoded in Universal Dependencies (UD) targeted\n                        for modern historical Japanese corpora using only a pre-trained UD tool as a starting\n                        point. The proposed workflow reduces the amount of manual review time needed for\n                        training data development and brings improvements over pre-trained tools on a word\n                        segmentation task. Moreover, the workflow has the potential to pave the path toward\n                        adapting advanced NLP technologies to historical corpora under study.",
+    "publication_date": "2022-08-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "The circus we deserve? A front row look at\n                     \t\t\t\t\tthe organization of the annual academic conference for the Digital\n                     \t\t\t\t\tHumanities",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000643/000643.html",
+    "authors": "Laura Estill, St. Francis Xavier University; Jennifer Guiliano, Indiana University\n                     Purdue University at Indianapolis; Ãlika Ortega, University of Colorado, Boulder;\n                     Melissa Terras, University of Edinburgh; Deb Verhoeven, University of Alberta: Edmonton;\n                     Glen Layne-Worthey, University of Illinois at Urbana Champaign",
+    "author_list": [
+      "Laura Estill, St. Francis Xavier University",
+      "Jennifer Guiliano, Indiana University\n                     Purdue University at Indianapolis",
+      "Ãlika Ortega, University of Colorado, Boulder",
+      "Melissa Terras, University of Edinburgh",
+      "Deb Verhoeven, University of Alberta: Edmonton",
+      "Glen Layne-Worthey, University of Illinois at Urbana Champaign"
+    ],
+    "abstract": "Academic conferences are considered central to the dissemination of research\n                        \t\t\t\t\tand play a key role in the prestige systems of academia. And yet the\n                        \t\t\t\t\torganization of these, and the power systems they maintain, have been\n                        \t\t\t\t\tlittle discussed. What is a conference supposed to achieve? Who and what is\n                        \t\t\t\t\tit for? The annual Alliance of Digital Humanities Organization (ADHO)âs\n                        \t\t\t\t\tDigital Humanities conference is a central occasion in the digital\n                        \t\t\t\t\thumanities academic calendar, and, as an international, interdisciplinary,\n                        \t\t\t\t\tregular, long-standing, large-scale event, it provides an ideal locus to\n                        \t\t\t\t\tconsider various aspects of contemporary academic conference organization,\n                        \t\t\t\t\tand how this impacts the shape and definition of a scholarly field.\n                        \t\t\t\t\tExamining this annual event allows us to clarify ADHOâs policies and\n                        \t\t\t\t\tprocedures to consider how they frame the digital humanities at large. This\n                        \t\t\t\t\tpaper approaches the annual Digital Humanities conference via a\n                        \t\t\t\t\tReflection-in-Action and Reflection-on-Action approach encompassing the\n                        \t\t\t\t\texperiences of various people formally involved in organizing the\n                        \t\t\t\t\tconference over the past decade. Considering the last seven years of the\n                        \t\t\t\t\tconference as well as its broader history, we argue that conferences are\n                        \t\t\t\t\tcentral mechanisms for agenda setting and fostering a community of digital\n                        \t\t\t\t\thumanities practitioners. Through analyses of the selection of Program\n                        \t\t\t\t\tCommittees, the choosing of conference themes, the preparation of calls for\n                        \t\t\t\t\tpapers, the peer review process, and the selection of keynotes, we contend\n                        \t\t\t\t\tthat existing structures and processes inadequately address concerns around\n                        \t\t\t\t\trepresentation, diversity, multilingualism, and labor. Our recommendations,\n                        \t\t\t\t\tincluding aligning the conference budget with its priorities, fostering\n                        \t\t\t\t\tfair labor practices, and creating accountability structures will be useful\n                        \t\t\t\t\tto those organizing future Digital Humanities events, and conference\n                        \t\t\t\t\torganizers throughout academia interested in making academic conferences\n                        \t\t\t\t\tmore inclusive, welcoming environments that encourage a plurality of voices\n                        \t\t\t\t\tto fully partake in academic discourse.",
+    "publication_date": "2022-08-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Digital Humanities Inside Out: Developing a Digital\n                     Humanities Curriculum for Computer Scientists in Singapore",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000647/000647.html",
+    "authors": "Alastair Gornall, Singapore University of Technology and Design; Sayan Bhattacharyya,\n                     Singapore University of Technology and Design",
+    "author_list": [
+      "Alastair Gornall, Singapore University of Technology and Design",
+      "Sayan Bhattacharyya,\n                     Singapore University of Technology and Design"
+    ],
+    "abstract": "This article explores the pedagogical challenges and opportunities of bringing the\n                        Digital Humanities into a STEM-orientated and Singaporean educational context.\n                        Teaching DH from the inside out â to computer scientists rather than humanists â has\n                        allowed us to see more clearly neglected areas of DH pedagogy that are in need of\n                        greater attention. Our experiences have shown us that if DH is to thrive as a field\n                        beyond traditional humanities departments in the U.S. and Europe, we need to better\n                        articulate and theorize the connections between humanities and computer scientific\n                        epistemologies. When teaching non-humanities students, in particular, we have found\n                        it necessary to pay more attention to humanities research methods and projects\n                        grounded in humanities research questions. In developing a curriculum that reflects\n                        our Singaporean context too, we have found that diversity in global DH should go\n                        beyond simply broadening DHâs cultural scope but must involve a more open and global\n                        engagement with computational, cultural research that may not identify disciplinarily\n                        as DH.",
+    "publication_date": "2022-08-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Interpreting Measures of Meaning:\n                     \t\t\t\t\tIntroducing Salience Differentiated Stability",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000648/000648.html",
+    "authors": "Hugo Dirk Hogenbirk, University of Groningen, Departement of the History of Philosophy;\n                     Wim Mol",
+    "author_list": [
+      "Hugo Dirk Hogenbirk, University of Groningen, Departement of the History of Philosophy",
+      "Wim Mol"
+    ],
+    "abstract": "In digital studies of the use of words in intellectual history, meaning is\n                        \t\t\t\t\tmeasured based on the idea of Firth that a word can be characterized by the\n                        \t\t\t\t\tcompany it keeps. The words that are literally close to it in the texts in\n                        \t\t\t\t\twhich it is written should tell us something about what the word means. In\n                        \t\t\t\t\tpractice, we will look at meaning being measured by a method called Pointwise Mutual Information or PMI for short.\n                        \t\t\t\t\tHowever, even granting that we use PMI, this description is still quite\n                        \t\t\t\t\tvague and allows for multiple different ways to interpret 'the company a\n                        \t\t\t\t\tword keeps' in the practice of coding an actual algorithm to discern this\n                        \t\t\t\t\tcompany. In this paper we will look specifically at the choice to 1. use\n                        \t\t\t\t\tall words close to another or 2. use merely the ones that are most\n                        \t\t\t\t\tdisproportionately present. Using work from contemporary philosophers of\n                        \t\t\t\t\tlanguage Mark Wilson and Sally Haslanger, we argue that both capture an\n                        \t\t\t\t\taspect of meaning, 2 capturing the most salient way to understand a word,\n                        \t\t\t\t\tand 1 capturing the subtle, not so salient, but nonetheless important ways\n                        \t\t\t\t\tin which words are used overall. Then we will look to measure the overall\n                        \t\t\t\t\tstability in word meaning, the degree to which it is used similarly in\n                        \t\t\t\t\tdifferent texts within a corpus. Having characterized PMI, salience and\n                        \t\t\t\t\tstability we will introduce Salience Differentiated\n                           \t\t\t\t\t\tStability or SDS, a value indicating both the salient and less\n                        \t\t\t\t\tsalient stability of a word, which will help identify words that are\n                        \t\t\t\t\tsimpler or more shifty than they at first appear. Lastly we will test the\n                        \t\t\t\t\tuse of this new value by doing a case study of the salience differentiated\n                        \t\t\t\t\tstability of common terms in early modern physics text books.",
+    "publication_date": "2022-09-16",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Underlying\n                     \t\t\t\t\tSentiments in 1867: A Study of News Flows on the Execution of Emperor\n                     \t\t\t\t\tMaximilian I of Mexico in Digitized Newspaper Corpora",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000649/000649.html",
+    "authors": "AdÃ¡n Israel Lerma Mayer, Universidad AnÃ¡huac; Ximena Gutierrez-Vasques, University\n                     of Zurich; Ernesto Priani Saiso, Universidad Nacional AutÃ³noma de MÃ©xico; Hannu Salmi,\n                     University of Turku",
+    "author_list": [
+      "AdÃ¡n Israel Lerma Mayer, Universidad AnÃ¡huac",
+      "Ximena Gutierrez-Vasques, University\n                     of Zurich",
+      "Ernesto Priani Saiso, Universidad Nacional AutÃ³noma de MÃ©xico",
+      "Hannu Salmi,\n                     University of Turku"
+    ],
+    "abstract": "This article focuses on the international news flow regarding the execution of\n                        \t\t\t\t\tMaximilian, the Emperor of Mexico. The execution occurred in June 1867, but it\n                        \t\t\t\t\treceived global attention only at the beginning of July when the news started\n                        to\n                        \t\t\t\t\tspread over the borders, via telegraph, and rapidly through the network of\n                        \t\t\t\t\tnewspapers. The article concentrates on international news on Maximilian's\n                        \t\t\t\t\texecution between 5 and 20 July 1867. The aim of the study is both empirical\n                        and\n                        \t\t\t\t\tmethodological. It explores the sentiments underlying the news about the\n                        \t\t\t\t\texecution and the regional differences in these sentiments on an empirical\n                        \t\t\t\t\tlevel. On a methodological level, the article investigates the strategies to\n                        \t\t\t\t\tanalyze sentiments via newspaper corpora in a multilingual research setting.\n                        The\n                        \t\t\t\t\tstudy is based on optically recognized historical newspapers in three languages\n                        \t\t\t\t\t(German, Spanish and English), and four regions (Austria, Germany, Mexico, and\n                        \t\t\t\t\tthe United States). Our analysis shows content variations in the corpora, mainly\n                        \t\t\t\t\tthat news was framed differently in each studied region, indicating that the\n                        \t\t\t\t\tlocal perception of the event and political interests shaped the news. In our\n                        \t\t\t\t\tcorpus, the Mexican press âpublished in the middle of a political crisisâ tended\n                        \t\t\t\t\ttowards a neutral stance, the Austrian and German papers mainly were negative,\n                        \t\t\t\t\tand the United States showed mixed sentiments on the incident.",
+    "publication_date": "2022-09-16",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "The Banality\n                     \t\t\t\t\tof Big Data: A Review of Discriminating\n                        \t\t\t\t\tData",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000656/000656.html",
+    "authors": "Amanda Furiasse, Nova Southeastern University",
+    "author_list": [
+      "Amanda Furiasse, Nova Southeastern University"
+    ],
+    "abstract": "This review critically interrogates Wendy Chunâs book Discriminating Data: Correlation, Neighborhoods, and the New Politics\n                           \t\t\t\t\t\tof Recognition (MIT Press, 2021) from the perspective of the\n                        \t\t\t\t\tdigital medical or health humanities. The monographâs exploration of\n                        \t\t\t\t\tpredictive machine learning and big dataâs propensity to encode segregation\n                        \t\t\t\t\tthrough their default assumptions about correlation raises important\n                        \t\t\t\t\tquestions about machine learningâs growing uses in fields, such as medicine\n                        \t\t\t\t\tand pharmacology, where the stakes of such digital experimentation are\n                        \t\t\t\t\tparticularly high. Chunâs exploration of the predictive processes by which\n                        \t\t\t\t\tdata analytics replicates 20th-century eugenics discourses makes an\n                        \t\t\t\t\timportant contribution to the field of digital medical ethics and also\n                        \t\t\t\t\toffers unique insight into the mechanisms by which digital humanities\n                        \t\t\t\t\tscholars can disrupt and challenge the use and application of such\n                        \t\t\t\t\tpredictive programs.",
+    "publication_date": "2022-10-14",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Annotation: A\n                     \t\t\t\t\tUniting, but Multifaceted Practice. A Review of Nantke and Schlupkothen\n                     \t\t\t\t\t(2020)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000655/000655.html",
+    "authors": "Melanie Andresen, UniversitÃ¤t Stuttgart",
+    "author_list": [
+      "Melanie Andresen, UniversitÃ¤t Stuttgart"
+    ],
+    "abstract": "The volume Annotations in Scholarly Editions and\n                           \t\t\t\t\t\tResearch: Functions, Differentiation, Systematization, edited\n                        \t\t\t\t\tby Julia Nantke and Frederik Schlupkothen, assembles research papers that\n                        \t\t\t\t\tare united in their focus on annotation, but display a broad variety of\n                        \t\t\t\t\tpossible understandings of and approaches to annotation.",
+    "publication_date": "2022-10-14",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 4,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/4/index.html",
+    "language": "en]Â",
+    "title": "Response to\n                     \t\t\t\t\t\tâThe circus we deserve? A front row look at the\n                     \t\t\t\t\t\torganization of the annual academic conference for the Digital\n                     \t\t\t\t\t\tHumanitiesâ",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/4/000664/000664.html",
+    "authors": "The Alliance of Digital Humanities Organizations,",
+    "author_list": [
+      "The Alliance of Digital Humanities Organizations,"
+    ],
+    "abstract": "The annual, international Digital Humanities conference is what originally\n                        \t\t\t\t\tbrought ADHO (the Alliance of Digital Humanities Organizations) together.\n                        \t\t\t\t\tMany see it as a cornerstone of our collective identity which enables\n                        \t\t\t\t\tcollaboration, networking, and the international dissemination of\n                        \t\t\t\t\tscholarship in the field. This response to âThe circus we deserve? A front\n                        \t\t\t\t\trow look at the organization of the annual academic conference for the\n                        \t\t\t\t\tDigital Humanitiesâ by Laura Estill, Jennifer Guiliano, Ãlika Ortega,\n                        \t\t\t\t\tMelissa Terras, Deb Verhoeven and Glen Layne-Worthey engages with its call\n                        \t\t\t\t\tfor ADHO to improve its processes and practices surrounding the DH\n                        \t\t\t\t\tconference by describing the work that has been done to date, and\n                        \t\t\t\t\tinitiatives ADHO is now undertaking.",
+    "publication_date": "2022-12-23",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "4"
+  }
+]

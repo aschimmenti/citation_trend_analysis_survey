@@ -1,0 +1,629 @@
+[
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Introduction: The\n                        Questions of Minimal Computing",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000646/000646.html",
+    "authors": "Roopika Risam, Dartmouth College; Alex Gil, Yale University",
+    "author_list": [
+      "Roopika Risam, Dartmouth College",
+      "Alex Gil, Yale University"
+    ],
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Front Matter"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Ensuring Minimal\n                        Computing Serves Maximal Connection",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000596/000596.html",
+    "authors": "Grant Wythoff, Princeton University",
+    "author_list": [
+      "Grant Wythoff, Princeton University"
+    ],
+    "abstract": "Originally devised as an insult by Richard Wollheim, the term âminimalismâ\n                           described a 1960s movement that foregrounded the relationship between an art object\n                           and\n                           its museum viewer. Today, minimalism is the guiding ethos for a surprising variety\n                           of\n                           pop cultural phenomena, from belongings that spark joy to\n                           contemplative practice that increases mindfulness. This article first takes a broader\n                           view of minimalism to register several problematic echoes of minimal computing among\n                           digital detoxers and disaster survivalists in intensities ranging from Luddism to\n                           asceticism. Attention needs to be given to these echoes, especially when valorizing\n                           DIY\n                           infrastructures built out of necessity by Indigenous, poor, or coastal communitiesÂ and\n                           out of privilege by doomsday preppers. Second, this article asks what becomes of minimal\n                           computing now that we have seen the vital importance of maximal connection during\n                           the\n                           COVID-19 pandemic. Do arguments for minimalism still hold in a socially-distant,\n                           unevenly-connected world? I argue that it will be important to reframe the digital\n                           minimalist conversations of the 2010s for the demands of digital equity in the 2020s.\n                           Going forward, we should ask: which of these competing claims to minimalism â as a\n                           form\n                           of attention, mindfulness, and agency â are compatible with maximal connection, with\n                           maximal choice, with maximal investment in communities and infrastructures? And when\n                           we\n                           hold up minimalism as a virtue, is that virtue a property of particular tools or\n                           specific techniques for using them? Finally, this article profiles the ways that\n                           academic conversations on minimal computing have independently taken root outside\n                           universities through grassroots organizing and activism under the banner of community\n                           technology. I close by suggesting ways that minimal computing can be led by community\n                           input, while also playing a role in public scholarship and community partnerships\n                           that\n                           extend existing academic research.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Essays"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Minimal Computing\n                        from the Labor Perspective",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000600/000600.html",
+    "authors": "Tiffany Chan, University of Victoria Libraries; Jentery Sayers, University of Victoria",
+    "author_list": [
+      "Tiffany Chan, University of Victoria Libraries",
+      "Jentery Sayers, University of Victoria"
+    ],
+    "abstract": "The process of making digital objects available and discoverable demands a great deal\n                           of labor, from digitization, to creating metadata, to preservation, to importing it\n                           into a digital asset management system, and finally to presenting it. We begin this\n                           essay with a case study of one such system, called âVault,â in the University of\n                           Victoria Libraries, and the work required to migrate from a Software as a Service\n                           (SAAS) model (called ContentDM) to a free and open-source software (FOSS) model (a\n                           customized instance of Samvera).\n                           \n                           Vault illustrates what we call âminimal computing from the labor\n                           perspective,â which seeks to reduce the opacity of software through\n                           âlow-techâ practices such as pseudocode, thereby reducing the alienation of\n                           practitioners from their projects. Drawing from feminist ecological work on\n                           capitalism, affective labor, and care, we advocate for the âdegrowthâ of digital\n                           projects by resisting tendencies to reinvest surplus labor and value into increased\n                           productivity. Instead, degrowth as minimal computing prompts practitioners to\n                           articulate a projectâs needs and desires; what work is required and from whom; and\n                           how or whether to sustain this labor for the future.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Essays"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Minimizing Computing Maximizes Labor",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000594/000594.html",
+    "authors": "Quinn Dombrowski, Stanford University",
+    "author_list": [
+      "Quinn Dombrowski, Stanford University"
+    ],
+    "abstract": "This paper focuses on the practical realities of implementing the most common minimal\n                           computing methods for web development. It addresses the amount of technically-oriented\n                           detail-work required to configure the complex set of components that underpin widely-used\n                           platforms for static site generation. When going âminimalâ requires a great deal of\n                           technical labor, what implications does that have for its adoption by scholars without\n                           ongoing technical support, or the money or connections to delegate that work? What\n                           is the added emotional labor for technical collaborators who are only allowed to âconsultâ\n                           with scholars, when they attempt to coach scholars through implementing a minimal\n                           computing site on their own? What opportunities are lost when a web development methodology\n                           cannot reasonably be taught in a hands-on way in a short workshop? After describing\n                           these challenges, this paper proposes that an infrastructural intervention â encompassing\n                           everything from writing better documentation, tutorials, and templates, to developing\n                           interfaces that mediate between users and technical complexity â is necessary to realize\n                           the potential of minimal computing as a framework for sustainable websites.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Essays"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Hidden in\n                        Plain-TeX: Investigating Minimal Computing Workflows",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000588/000588.html",
+    "authors": "Nabeel Siddiqui, Susquehanna University",
+    "author_list": [
+      "Nabeel Siddiqui, Susquehanna University"
+    ],
+    "abstract": "Drawing on software studies, data feminism, digital rhetoric studies, information\n                           science, and the history of computing, this paper foregrounds Markdown as a cultural\n                           object to analyze the social, cultural, and political pressures surrounding the\n                           digital humanities. Rather than beginning with contemporary discourse, it draws\n                           parallels between Markdown and Donald Knuth's TeX.Â From the 1970s to 1990s, academic\n                           researchers used TeX to construct plain-text scholarship in mathematics and the hard\n                           sciences to enhance typography. Most academics saw these concerns as holding marginal\n                           importance and quickly abandoned the approach for WYSIWYG word processors. Drawing\n                           on\n                           queer theorist Michael Warner, I argue that the community surrounding TeX responded\n                           reactionarily to these transformations by forming a counterpublic constituted through\n                           a\n                           circulation of texts bemoaning word processors . This\n                           counterpublic persisted well into the 2000s but only made headway amongst niche\n                           users.\n                           This plain-text focused counterpublic mutated in response to the neoliberalization\n                           of\n                           higher ed. Rather than viewing plain-text as âsustainable\n                           scholarship,â academic lifehacking and minimal computingÂ embraced what\n                           David Golumbia calls âcomputationalism,â an ideological construct postulating social,\n                           political, economic, and cultural ills as cybernetic systems to be optimized â or\n                           âhacked.â Minimal computingâs fetishization and casting of\n                           plain-text as transformative mirrors similar discourses amongst older lifehacking\n                           enthusiasts. Although plain-text scholarship is not representative of minimal\n                           computing as a totality, minimal computing's emphasisÂ on workflows leads to few of\n                           the supposed benefits advocates profess, and in many cases, worsens inequalities.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Essays"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Lessons from the\n                        Library: Extreme Minimalist Scaling at Pirate Ebook Platforms",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000587/000587.html",
+    "authors": "Martin Paul Eve, Birkbeck College, University of London",
+    "author_list": [
+      "Martin Paul Eve, Birkbeck College, University of London"
+    ],
+    "abstract": "At 33TB of data in its main collection, the highly illegal Library Genesis project\n                           is\n                           one of the largest repositories of copyright-violating educational ebooks ever\n                           created. Established over a decade ago in 2008, the goal of Library Genesis is nothing\n                           short of a modern Library of Alexandria, albeit without anyoneâs legal sanction. As\n                           one of its administrators wrote: âwithin decades, generations of\n                           people everywhere in the world will grow up with access to the best scientific\n                           texts of all time. [...] [T]he quality and accessibility of education to the poor\n                           will grow dramatically too. Frankly, I see this as the only way to naturally\n                           improve mankind: we need to make all the information available to them at any\n                           timeâ\n                           . Rooted in its homelandâs Russian communist principles and\n                           particularly the Soviet isolationist copyright policies of the twentieth century,\n                           Library Genesis is a formidable resource and threat to conventional academic publishers.\n                           The Library Genesis database had just short of 1.2m records (books) in 2014 . As of\n                           January 2020, this capacity has doubled to 2.5m\n                           books. In this article, I examine the minimal computational design choices taken\n                           by this maximal-in-intent, illicit archive of epistemological dissent and how such\n                           decisions have shaped the scalability and growth of the platform. This includes\n                           Library Genesisâs numerical subdivision of record identifiers into âbucketsâ to work\n                           around\n                           directory file limitations in the GNU/Linux operating system; its use of md5 hashing\n                           of filenames within directories capped at 1,000 files to avoid future hashing\n                           collisions while allowing for on-disk integrity checking; and its use of the MySQL\n                           socket/network server as opposed to SQLite or similar disk-based database.\n                           Beyond these computational details, though, the theoretical tension that this article\n                           highlights is the path dependencies that are set in (illegal) computational projects\n                           that have goals of absolute abundance and maximalist capacity, and the minimalist\n                           design principles that they must instigate at the outset to ensure a degree of\n                           scalability. I also query the ways in which the projectâs contested mission\n                           statements target an economic (geographic) audience demographic with only minimalist\n                           access to high-capacity computing resources. I finally examine the limits on\n                           scalability of the distribution of the Library Genesis through its torrent archive\n                           and other distributed networking technologies such as IPFS, which despite their\n                           promise of peer-to-peer redundancy fall down on an archive of this size.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Essays"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Relocating\n                        Complexity: The Programming Historian and Multilingual Static Site Generation",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000585/000585.html",
+    "authors": "Matthew Lincoln, JSTOR Labs; Jennifer Isasi, Pennsylvania State University; Sarah\n                        Melton, Boston College; FranÃ§ois Dominic LaramÃ©e, University of Ottawa and UniversitÃ©\n                        de MontrÃ©al",
+    "author_list": [
+      "Matthew Lincoln, JSTOR Labs",
+      "Jennifer Isasi, Pennsylvania State University",
+      "Sarah\n                        Melton, Boston College",
+      "FranÃ§ois Dominic LaramÃ©e, University of Ottawa and UniversitÃ©\n                        de MontrÃ©al"
+    ],
+    "abstract": "In this case study, we show how the challenges of maintaining a sustainable\n                           static-site architecture for the Programming Historian\n                           are deeply intertwined with the logistical challenges of expanding the original\n                           project into a multilingual set of publications. In our desire to democratize access\n                           to knowledge, we constantly encounter situations where easing the complexity of one\n                           workflow requires increasing the complexity of another, in turn relocating complexity\n                           (and the labor it entails) between different members of our project team.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Power and Precarity:\n                        Lessons from the Makers by Mail Project",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000590/000590.html",
+    "authors": "Christina Boyles, Michigan State University; Andy Boyles Petersen, Michigan State\n                        University",
+    "author_list": [
+      "Christina Boyles, Michigan State University",
+      "Andy Boyles Petersen, Michigan State\n                        University"
+    ],
+    "abstract": "This article examines notions of precarity within the Makers by Mail project to\n                           interrogate the relationship between minimal computing methodologies and academic\n                           austerity. Doing so pushes us to reconsider the question âWhat do we need?â to\n                           center not only technological tangibles but also human(e) requirements for effective\n                           and ethical engagement. While this piece focuses on Makers by Mail, we hope our\n                           experience can bring attention to the ways in which precarity operates and is\n                           operationalized by individuals and institutions to reinforce traditional notions of\n                           power, limiting opportunities for marginalized peoples and groups. We hope that our\n                           experiences offer insight into the lives of precarious digital humanists, and that\n                           they continue pushing our field to reconsider when and how we support digital\n                           scholars and their projects. There are many ways to push against precarity in digital\n                           humanities â providing better contracts, paying higher wages, offering funding\n                           opportunities, developing mentorship networks, giving appropriate credit, supporting\n                           career growth, and promoting structural change. Any of the above can help shift our\n                           work away from precarity and toward praxis â working with and supporting communities.\n                           While minimal computing methodologies can help us alleviate some of the structural\n                           inequalities within higher education, we cannot achieve maximum justice until we\n                           address the problem of precarity within our own communities.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "es]Â",
+    "title": "United Fronteras como\n                        tercer espacio: Modelo transfronterizo a travÃ©s de las humanidades digitales\n                        poscoloniales y la computaciÃ³n mÃ­nima",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000608/000608.html",
+    "authors": "Sylvia Fernandez, University of Texas in San Antonio; Rubria Rocha de Luna, Texas\n                        A&M University; Annette M. Zapata, University of Houston",
+    "author_list": [
+      "Sylvia Fernandez, University of Texas in San Antonio",
+      "Rubria Rocha de Luna, Texas\n                        A&M University",
+      "Annette M. Zapata, University of Houston"
+    ],
+    "abstract": "En el 2019, el proyecto de United Fronteras (UF) surge con la intenciÃ³n de\n                           contrarrestar la representaciÃ³n oficial o hegemÃ³nica de la frontera\n                           MÃ©xico-Estados Unidos en el registro cultural digital e impulsar el\n                           cuestionamiento y desarrollo crÃ­tico de materiales o proyectos que utilizan\n                           tecnologÃ­as digitales para representar la frontera desde un nÃºmero mayor de\n                           perspectivas. Este artÃ­culo aborda el proceso de cÃ³mo UF crea un modelo de\n                           trabajo transfronterizo entre acadÃ©micos de distintas disciplinas de las\n                           humanidades y miembros de la comunidad no acadÃ©mica para hacer uso de prÃ¡cticas\n                           y metodologÃ­as de las humanidades digitales poscoloniales y la computaciÃ³n\n                           mÃ­nima y generar un tercer espacio digital que muestre la multiplicidad de\n                           historias de la frontera y resguarde la memoria pÃºblica de la producciÃ³n\n                           digital de esta regiÃ³n. AdemÃ¡s, plantea el uso de la computaciÃ³n mÃ­nima como\n                           parte fundamental en proyectos que trabajan de forma independiente y autÃ³noma y\n                           se dedican a resistir las estructuras de poder y vigilancia fÃ­sica y digital en\n                           regiones fronterizas al permitir tener autonomÃ­a, independencia, accesibilidad,\n                           funcionalidad, seguridad, neutralidad y estabilidad del material en ambos lados\n                           de la frontera.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Open, Equitable, and\n                        Minimal: Teaching Digital Scholarly Editing North and South",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000591/000591.html",
+    "authors": "Raffaele Viglianti, Maryland Institute for Technology in the Humanities, University\n                        of Maryland, USA; Gimena del Rio Riande, National Council on Scientific and Technical\n                        Research, Argentina; Nidia HernÃ¡ndez, National Council on Scientific and Technical\n                        Research, Argentina; Romina De LÃ©on, CONICET (National Council on Scientific and Technical\n                        Research, Argentina)",
+    "author_list": [
+      "Raffaele Viglianti, Maryland Institute for Technology in the Humanities, University\n                        of Maryland, USA",
+      "Gimena del Rio Riande, National Council on Scientific and Technical\n                        Research, Argentina",
+      "Nidia HernÃ¡ndez, National Council on Scientific and Technical\n                        Research, Argentina",
+      "Romina De LÃ©on, CONICET (National Council on Scientific and Technical\n                        Research, Argentina)"
+    ],
+    "abstract": "In this paper, we present our preliminary reflections on whether minimal computing\n                           as\n                           a practice can extend beyond âcomputing done under some\n                           technological constraintsâ to served as a common ground between different\n                           digital humanities research dynamics in the Global North and South. We explore this\n                           question by commenting on our experience in developing and teaching an undergraduate\n                           course to students enrolled from both the University of Maryland, College Park in\n                           the\n                           United States and Universidad del Salvador in Buenos Aires, Argentina. The class was\n                           delivered for its first iteration in SeptemberâNovember 2020 and introduced students\n                           to digital publishing and textual scholarship of bilingual Spanish and English texts,\n                           presenting minimal computing as a shared set of values including: use of open\n                           technologies, ownership of data and code, and reduction in computing\n                           infrastructure.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Minimal Computing for\n                        Exploring Indian Poetics",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000589/000589.html",
+    "authors": "Zahra Rizvi, Department of English, Jamia Millia Islamia; Rohan Chauhan, Department\n                        of Modern Indian Languages and Literary Studies, University of Delhi; A. Sean Pue,\n                        Department of Linguistics, Languages and Cultures, Michigan State University; Nishat\n                        Zaidi, Department of English, Jamia Millia Islamia",
+    "author_list": [
+      "Zahra Rizvi, Department of English, Jamia Millia Islamia",
+      "Rohan Chauhan, Department\n                        of Modern Indian Languages and Literary Studies, University of Delhi",
+      "A. Sean Pue,\n                        Department of Linguistics, Languages and Cultures, Michigan State University",
+      "Nishat\n                        Zaidi, Department of English, Jamia Millia Islamia"
+    ],
+    "abstract": "This paper explores multilingual minimal computing and plain text for Indian literatures.\n                           It focuses on our workflow designed to produce multilingual, annotated digital critical\n                           editions of Indian-language poetry, and to model, explicate, and visualize their poetics.\n                           In the absence of digital scholarly corpora, resources developed by citizen scholars\n                           working outside of academia are essential; for our team and audience, this includes\n                           free and open source solutions â including optical character recognition tools â developed\n                           in other contexts. Modeling formal, metrical, thematic, and rhythmic structures opens\n                           up the possibility for computer-assisted scholarly analysis across the variously related\n                           languages and literary histories of India, which are usually treated in isolation.\n                           Positioning our work as a form of minimal computing, we discuss our workflow as a\n                           jugaad â a North Indian term for reuse and innovation in the presence of constraints.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Open Arabic\n                        Periodical Editions: A Framework for Bootstrapped Scholarly Editions Outside the\n                        Global North",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000593/000593.html",
+    "authors": "Till Grallert, Orient-Institut Beirut",
+    "author_list": [
+      "Till Grallert, Orient-Institut Beirut"
+    ],
+    "abstract": "This paper introduces and evaluates the project Open Arabic\n                           Periodical Editions (OpenArabicPE) as a case study of minimal computing.\n                           It confronts hyperbolic promises of mass digitization and computational methods for\n                           the exploration of digitized cultural heritage as a hegemonic episteme\n                           rooted in 20th-century, English-speaking, neoliberal capitalism from the margins.\n                           OpenArabicPE is a framework for open, collaborative, and scholarly digital editions\n                           of early Arabic periodicals from the late Ottoman Eastern Mediterranean. It addresses\n                           the specific affordances of a historical multilingual society, whose material\n                           heritage continues to be looted, destroyed, and neglected; whose material heritage\n                           resists digitization efforts by being dependent on non-Latin scripts and, for\n                           instance, non-Gregorian calendars; and whose contemporary heirs cannot draw on the\n                           vast resources in wealth and socio-technical infrastructures of the Global North.\n                           Centered around generosity and minimal computing, OpenArabicPE is run by volunteers\n                           and currently hosts six editions with some 630 journal issues and more than 7 million\n                           words, without any funding, by re-purposing data, software, and\n                           infrastructures.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Minimal Computing\n                        with Progressive Web Apps",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000584/000584.html",
+    "authors": "Chris Diaz, Northwestern University",
+    "author_list": [
+      "Chris Diaz, Northwestern University"
+    ],
+    "abstract": "Caravans of Gold is a multilingual digital exhibit that was built as both a static\n                           website and Progressive Web App (PWA). This case study describes the process of\n                           developing Caravans of Gold, situating PWAs as minimal computing technologies. PWAs\n                           are websites with mobile app features that specifically help disseminate digital\n                           content to people who rely on mobile devices for access to the internet. Caravans of\n                              Gold was built using Wax, a Jekyll-based framework, and demonstrates the similarities\n                           between PWA requirements and minimal computing approaches.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Simple but Beautiful:\n                        A Case Study on the ZHI Project of Traditional Craftsmanship",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000592/000592.html",
+    "authors": "Jing Chen, School of Art, Nanjing University; Mengqi Li, Shanghai Traditionow Culture\n                        Development Corp; Wensi Lin, Shanghai Museum, China; Yinzhou Zhao, Art Institute of\n                        Nanjing University; Mengyue Zhang, Nanjing University; Han Chen, Nanjing Art Institute;\n                        Qiang Hu, N/A; Yongqing Xie, Nanjing Art Institute",
+    "author_list": [
+      "Jing Chen, School of Art, Nanjing University",
+      "Mengqi Li, Shanghai Traditionow Culture\n                        Development Corp",
+      "Wensi Lin, Shanghai Museum, China",
+      "Yinzhou Zhao, Art Institute of\n                        Nanjing University",
+      "Mengyue Zhang, Nanjing University",
+      "Han Chen, Nanjing Art Institute",
+      "Qiang Hu, N/A",
+      "Yongqing Xie, Nanjing Art Institute"
+    ],
+    "abstract": "This essay offers a case study of the ZHI project, a digital craftsmanship project\n                           showcasing the beauty of traditional craftsmanship at three levels: knowing, making,\n                           and\n                           intelligence. The project began with a Designer Residency Program and was developed\n                           to\n                           answer three crucial questions: (1) How could we bridge the gap between enthusiastic\n                           outsiders and little-known creators of intangible cultural heritage? (2) How could\n                           we\n                           help students understand and participate in craftwork? and (3) How could we facilitate\n                           sustainable knowledge production about intangible cultural heritage among the audiences,\n                           students, and craftsmen so everyone benefits and contributes? The ZHI project uses\n                           minimal computing strategies to encourage craftspeople to pass their skills and\n                           knowledge onto others, particularly younger generations, through digitization and\n                           online\n                           exhibitions that use minimal computing practices. The project provides user-friendly,\n                           accessible information to researchers and craftspeople who do not possess expensive\n                           digital equipment or high-level technical skills. This offers them opportunities to\n                           virtually present their craft and research, share knowledge, and tell their own stories\n                           to audiences unfamiliar with craftsmanship.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "The AudiAnnotate\n                        Project: Four Case Studies in Publishing Annotations for Audio and Video",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000586/000586.html",
+    "authors": "Tanya Clement, University of Texas at Austin; Ben Brumfield, Brumfield Labs; Sara\n                        Brumfield, Brumfield Labs",
+    "author_list": [
+      "Tanya Clement, University of Texas at Austin",
+      "Ben Brumfield, Brumfield Labs",
+      "Sara\n                        Brumfield, Brumfield Labs"
+    ],
+    "abstract": "Access to audio collections is often restricted by institutions for copyright,\n                           privacy, and preservation reasons, but it is the lack of descriptive metadata and\n                           annotations that stands in the way of all levels of access and use. Libraries,\n                           archives, and museums (LAMs) often hold physical audio artifacts that are unmarked\n                           and lacking important identifiable information such as title, date, location,\n                           subject, participants, or context. Annotating is only one of a list of scholarly\n                           primitives including discovering, comparing, referring, sampling, illustrating, and\n                           representing . IIIF (International Image\n                           Interoperability Framework) is one standardized solution that LAMs have adopted for\n                           giving users the ability to perform these primitives with images held in cultural\n                           heritage institutions. The AudiAnnotate project builds on the new IIIF standards for\n                           AV to address the gaps in engaging with audio by developing a solution to bring\n                           together free audio annotation tools and the Web as a standardized collaboration and\n                           presentation platform. The AudiAnnotate use case presented here includes a\n                           presentation by Tanya Clement titled âZora Neale Hurston's WPA\n                           field recordings in Jacksonville, FL (1939)â which provides context to\n                           three recordings of Hurston created during the Works Project Administration Federal\n                           Writers Project from 1937-1942 and made available online at the Library of Congress\n                           as part of the Florida Folklife Collections Florida Memory (FM) project.Â",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2",
+    "section": "Case Studies"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Linked data from TEI (LIFT): A Teaching Tool for\n                     TEI to Linked Data Transformation",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000605/000605.html",
+    "authors": "Francesca Giovannetti, University of Bologna; Francesca Tomasi, University of Bologna",
+    "author_list": [
+      "Francesca Giovannetti, University of Bologna",
+      "Francesca Tomasi, University of Bologna"
+    ],
+    "abstract": "The purpose of this paper is to introduce Linked data from\n                           TEI (LIFT), an open source tool written as a set of Python scripts\n                        for generating linked data from TEI-encoded texts. LIFTâs goal is to walk users\n                        through the transformation process from TEI to linked data step by step, as well\n                        as to promote a better understanding of the theoretical and methodological\n                        aspects that underpin the transformation. LIFT was created in the context of the\n                        University of Bolognaâs Master Degree in Digital Humanities and Digital\n                        Knowledge as a teaching tool for students encountering linked open data for the\n                        first time as a method of organizing and publishing cultural knowledge and,\n                        specifically, digital scholarly editions on the web in a perspective of data\n                        integration.",
+    "publication_date": "2022-04-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Universal\n                     Dependencies and Author Attribution of Short Texts with Syntax Alone",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000606/000606.html",
+    "authors": "Robert Gorman, Department of Classics and Religious Studies, University of Nebraska-Lincoln",
+    "author_list": [
+      "Robert Gorman, Department of Classics and Religious Studies, University of Nebraska-Lincoln"
+    ],
+    "abstract": "Improving methods of stylometrics and classification so that they give good results\n                        with small texts is the focus of much research in the digital humanities and in the\n                        NLP community more generally. Recent work  has suggested\n                        that an approach using combinations of shallow and deep morpho-syntactic information\n                        can be quite successful. But because the data in that study were taken from hand\n                        annotated dependency treebanks, the wider applicability of such an approach remains\n                        in question. The present paper seeks to answer this question by using\n                        machine-generated morphological and syntactic annotations as the basis for a\n                        closed-set classification experiment. Texts were parsed according to the Universal\n                        Dependency schema using the âudpipeâ package for R. Experiments were carried out\n                        on data from several languages covering a range of morphological complexity. To limit\n                        confounders, consideration of vocabulary was excluded. Results were quite promising,\n                        and, not surprisingly, a more complex morphology correlates with better accuracy\n                        (e.g., 100-token texts in Polish: 88% correct; 100-token texts in English: 74%).The\n                        method presented here has particular advantages for stylometrics as practiced in\n                        literary analysis and other fields in the humanities. The Universal Dependency\n                        annotation categories are generally similar to those used in traditional grammars.\n                        Thus, the variables which serve to distinguish the style of a given author are\n                        relatively easier to interpret and understand than, for example, are character\n                        n-grams or function words. This fact, combined with the availability of easy-to-use\n                        dependency parsers, opens up the study of a syntax-centered stylometrics to persons\n                        with a wide range of expertise. Even students at the early stages of their studies\n                        can identify and investigate the morpho-syntactic âsignatureâ of a particular\n                        author. Therefore, the characterization of texts based on computational annotation\n                        of\n                        this type deserves a place in classification studies because of its combination of\n                        good results and good interpretability.",
+    "publication_date": "2022-04-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "The Making and\n                     Re-making of The Philadelphia Negro",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000609/000609.html",
+    "authors": "Stephanie Boddie, Baylor University, Diana R. Garland School of Social Work, the School\n                     of Education, and the George W. Truett Seminary and University of South Africa, Institute\n                     for Gender Studies; Amy Hillier, University of Pennsylvania School of Social Policy\n                     & Practice",
+    "author_list": [
+      "Stephanie Boddie, Baylor University, Diana R. Garland School of Social Work, the School\n                     of Education, and the George W. Truett Seminary and University of South Africa, Institute\n                     for Gender Studies",
+      "Amy Hillier, University of Pennsylvania School of Social Policy\n                     & Practice"
+    ],
+    "abstract": "This article sheds light on the methods and meaning of W. E. B. Du Boisâ 1899 study\n                        of the everyday lives of Black residents of Philadelphiaâs Seventh Ward. It does so\n                        by juxtaposing the way Du Bois conducted his research with our contemporary efforts\n                        to recover, recreate, and preserve The Philadelphia\n                           Negro using digital and geospatial technologies to document historical and\n                        contemporary patterns relating to race and class. Beginning with an exploration of\n                        primary source documents that provide new details about how Du Bois went about his\n                        original research, we focus on the humanities and social science research methods\n                        that he employed. Of note is the color-coded parcel-level map Du Bois created to\n                        illustrate Black social class status, which reflected both the influence of the\n                        Social Survey Movement and Du Boisâ efforts to present a new understanding of the\n                        color line. His findings were groundbreaking, considering that most white scientists\n                        of his time assumed Black people to be biologically inferior and socially homogeneous.\n                        Instead, he documented the variability and social stratification within\n                        Philadelphiaâs Black population and the systematic exclusion they faced because of\n                        anti-Black racism. Our ongoing project â The WARD: Race and Class\n                           in Du Boisâ Seventh Ward, which seeks to recreate Du Boisâ study â\n                        includes new technologies and participatory research methods that engage high school\n                        and college students. In-depth, intergenerational oral histories conducted with\n                        students also add a new dimension to this work and complement our high school\n                        curriculum, which incorporates online mapping, documentaries, a board game, a walking\n                        tour, and a mural to engage others to create their own primary sources. This research\n                        provides a historical context for todayâs racial tensions as we seek new ways to\n                        address the 21st century color line.",
+    "publication_date": "2022-04-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Scholarly Primitives of Scholarly Meetings: A\n                     DH-Inspired Exploration of the Virtual Incunabular in the Time of COVID\n                     19",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000607/000607.html",
+    "authors": "Jennifer Edmond, Trinity College Dublin, Ireland; Nicole Basaraba, Maastricht University,\n                     the Netherlands; Michelle Doran, Centre for Digital Humanities, Trinity College Dublin,\n                     Ireland; Vicky Garnett, DARIAH-EU; Courtney Helen Grile, School of Creative Arts,\n                     Trinity College Dublin, Ireland; Eliza Papaki, DARIAH-EU; ErszÃ©bet Toth-Czifra, DARIAH-EU",
+    "author_list": [
+      "Jennifer Edmond, Trinity College Dublin, Ireland",
+      "Nicole Basaraba, Maastricht University,\n                     the Netherlands",
+      "Michelle Doran, Centre for Digital Humanities, Trinity College Dublin,\n                     Ireland",
+      "Vicky Garnett, DARIAH-EU",
+      "Courtney Helen Grile, School of Creative Arts,\n                     Trinity College Dublin, Ireland",
+      "Eliza Papaki, DARIAH-EU",
+      "ErszÃ©bet Toth-Czifra, DARIAH-EU"
+    ],
+    "abstract": "This article documents the theoretical and practical considerations underpinning\n                        the COVID-19-inspired digital humanities event: âThe\n                        Scholarly Primitives of Scholarly Meetings.âÂ  Drawing from both the\n                        long tradition of work on scholarly primitives as well as the rush of new work\n                        that appeared in the early months of 2020, the event described here was designed\n                        as both an exercise in critical making and a response to the constraints of the\n                        virtual incunabular state so many organisations found themselves in, attempting\n                        to recreate their planned face-to-face meetings in virtual formats without due\n                        consideration of the affordances and constraints of each context. As a\n                        structurally distributed organisation, the DARIAH European Research\n                        Infrastructure as event host was able to bring its experience of virtual\n                        interaction to the recosideration of these challenges, but also the sensitivity\n                        to research processes and practices that is central to our positioning in the\n                        digital humanities. As such, the resulting model for a virtual event, realised\n                        in May 2020 and described in this paper, was built upon a very self-conscious\n                        set of considerations, meta-reflection, and goals regarding what we might\n                        tacitly and could expect from a virtual event. The instruments designed to\n                        deliver this, as well as their performance in practice, is documented alongside\n                        consideration of what lessons the experience delivers about both virtual\n                        meetings and more generally about the interactions of scholarly communities.",
+    "publication_date": "2022-04-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Rediscussing the\n                     Political Struggle in the Light of Reform in Late 11th Century China under the View\n                     of Digital Humanities",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000613/000613.html",
+    "authors": "Wenyi Shang, School of Information Sciences, University of Illinois, Urbana-Champaign;\n                     Winbin Huang, Department of Information Management, Peking University",
+    "author_list": [
+      "Wenyi Shang, School of Information Sciences, University of Illinois, Urbana-Champaign",
+      "Winbin Huang, Department of Information Management, Peking University"
+    ],
+    "abstract": "In late 11th century, a reform carried out by Wang Anshi (1021â1086) brought about\n                        controversies and initiated a series of political struggles between factionalized\n                        reformers and anti-reformers. The origin and nature of these factionalized struggles\n                        have been discussed for a long time among scholars. In this paper, we discuss the\n                        issue based on the literary and political relationships among people in the era of\n                        the reform. First, two matrices are respectively constructed of the literary and\n                        political relations among these people based on the data collected from CBDB (China\n                        Biographical Database). Then a Poission-Gamma factorization model is adopted to\n                        obtain the key factors of the matrices, and the Louvain Modularity algorithm is used\n                        for community detection. The results show that people engaging in similar literary\n                        pursuits were more likely to share political interests and people belonging to the\n                        same literary groups were more likely to join in the same political groups,\n                        suggesting. Ensuing discussions illustrate that peopleâs differing academic views\n                        indeed\n                        played a shaping role in the formation and exacerbation of factionalized struggle,\n                        for which the mechanism unfolded herein of âliterati politicsâ was highly\n                        responsible.",
+    "publication_date": "2022-04-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Automated Transcription of Non-Latin Script\n                     Periodicals: A Case Study in the Ottoman Turkish Print Archive",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000577/000577.html",
+    "authors": "Suphan Kirmizialtin, NYU Abu Dhabi; David Joseph Wrisley, NYU Abu Dhabi",
+    "author_list": [
+      "Suphan Kirmizialtin, NYU Abu Dhabi",
+      "David Joseph Wrisley, NYU Abu Dhabi"
+    ],
+    "abstract": "Our study discusses the automated transcription with deep learning methods of a\n                        digital newspaper collection printed in a historical language, Arabic-script Ottoman\n                        Turkish (OT), dating to the late nineteenth- and early twentieth-century. We situate\n                        OT text collections within a larger history of digitization of periodicals,\n                        underscoring special challenges faced by Arabic script languages. Our paper approaches\n                        the question of automated transcription of non-Latin script languages, such\n                        as OT, from the broader perspective of debates surrounding OCR use for historical\n                        archives. In our study with OT, we have opted for training handwritten text\n                        recognition (HTR) models that generate transcriptions in the left-to-right, Latin\n                        writing system familiar to contemporary readers of Turkish, and not, as some scholars\n                        may expect, in right-to-left Arabic script text. As a one-to-one correspondence\n                        between the writing systems of OT and modern Turkish does not exist, we also discuss\n                        approaches to transcription and the creation of ground truth and argue that the\n                        challenges faced in the training of HTR models also draw into question\n                        straightforward notions of transcription, especially where divergent writing systems\n                        are involved. Finally, we reflect on potential domain bias of HTR models in other\n                        historical languages exhibiting spatio-temporal variance as well as the significance\n                        of working between writing systems for language communities that also have\n                        experienced language reform and script change.",
+    "publication_date": "2022-04-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Stitching the\n                     Fragmented: Feminist Maker Pedagogy and Immersive Technologies for Cultural\n                     Learning",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000614/000614.html",
+    "authors": "MÃ©lanie PÃ©ron, University of Pennsylvania; Meaghan Moody, University of Rochester;\n                     Vickie Karasic, Bryn Mawr College",
+    "author_list": [
+      "MÃ©lanie PÃ©ron, University of Pennsylvania",
+      "Meaghan Moody, University of Rochester",
+      "Vickie Karasic, Bryn Mawr College"
+    ],
+    "abstract": "To immerse and engage her learners in the particularly difficult topic of WWII Paris,\n                        a French instructor, with assistance from the university libraries and digital\n                        humanities lab, embarked upon distinct yet iterative digital projects that allowed\n                        students to connect with course material through critical making. Starting with\n                        digital mapping and moving to 360Â° virtual reality video projects, instructor,\n                        librarians, and students stitched together fragments of the past to further their\n                        collective experience of this historical period via immersive technology. Studentsâ\n                        work was founded upon feminist maker pedagogy and an ethic of care that allowed them\n                        to step into othersâ perspectives and preserve a cultural memory that future students\n                        will build upon.",
+    "publication_date": "2022-05-03",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Varieties of Digital\n                     Literary Studies: Micro, Macro, Meso",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000616/000616.html",
+    "authors": "Simone Murray, School of Languages, Literatures, Cultures and Linguistics, Monash\n                     University",
+    "author_list": [
+      "Simone Murray, School of Languages, Literatures, Cultures and Linguistics, Monash\n                     University"
+    ],
+    "abstract": "Digital literary studies constitutes a broad church.Â  However, the field tends to\n                        divide into, at one pole, quantitative, macro-level studies of historical literary\n                        texts and, at the other pole, close-readings of individual born-digital literary\n                        works, typically hyper-avant-garde in conception.Â  There is, in practice, little\n                        interplay between the two groupings.Â  This article sketches a proposed âmeso spaceâ\n                        in between the two extant levels.Â  Drawing on methods from book history, literary\n                        sociology, cultural studies, and digital media theory, this mid-level approach examines\n                        digital technologyâs role in recasting the institutions of contemporary mainstream\n                        literature:\n                        the impact of powerful new digital intermediaries; the blurring of\n                        author/reader/reviewer roles; and the continued existence of print artefacts within\n                        online environments.",
+    "publication_date": "2022-05-02",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Detecting and\n                     Characterising Transmission from Legacy Collection Catalogues",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000615/000615.html",
+    "authors": "James Baker, University of Southampton; Andrew Salway, Sussex Humanities Lab, University\n                     of Sussex; Cynthia Roman, Lewis Walpole Library",
+    "author_list": [
+      "James Baker, University of Southampton",
+      "Andrew Salway, Sussex Humanities Lab, University\n                     of Sussex",
+      "Cynthia Roman, Lewis Walpole Library"
+    ],
+    "abstract": "Catalogue records underpin the audit, curatorial, and public access functions of\n                        collecting institutions. And they are relied upon by many humanities researchers,\n                        and\n                        increasingly those looking to analyse collection holdings at scale. However, far from\n                        being a neutral record of collection holdings, catalogues are the products of\n                        cataloguing labour, often spanning many decades, and so are subject to various biases\n                        and inequities. Understanding how collection catalogues are shaped by their histories\n                        is then crucial for addressing many of the contemporary challenges faced by\n                        cataloguing professionals and for enhancing their use in humanities research, as well\n                        as for opening up new directions for historical research. This paper contributes a\n                        computationally-based approach for generating new and important knowledge about\n                        catalogues, in particular for investigating how a catalogue is shaped by an earlier\n                        one. We contend that understanding at scale the transmission of records and style\n                        from one catalogue to another requires the use of computational techniques to detect\n                        and analyse the various ways in which transmission manifests across a catalogue. \n                        Our case study concerns the transmission of Mary Dorothy Georgeâs voice through time,\n                        across space, and between mediums, from the 1930s to the late-twentieth century and\n                        beyond, from the British Museum in London to the Lewis Walpole Library in Farmington,\n                        Connecticut, from printed volumes to networked digital data. It aims to show how\n                        transmission happens, how it can be found, and how it can be characterised. Detecting\n                        and characterising transmission is important because cataloguers like George are the\n                        interlocuters between us and the pasts they described, legacy voices that refuse to\n                        stay in their historical place, and whose raced, sexed, and classed influence on the\n                        future should not go unchecked.\n                        Our contributions are relevant both for historical research into catalogues and\n                        cataloguing, knowledge organisation and infrastructure, and cultural organisations,\n                        and for cataloguing practitioners seeking to rationalise/review their catalogues to\n                        improve user experience, address systemic inequalities in object representation, and\n                        develop best practice for future work. Furthermore, in broad terms, by contributing\n                        to the generation of new knowledge about the biases/inequities of catalogues our work\n                        will enable new and better research into the collections that catalogues\n                        describe.",
+    "publication_date": "2022-05-04",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Worlds and Readers: Augmented Reality in Modern Polaxis",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000619/000619.html",
+    "authors": "Anette Hagen, University of South-Eastern Norway; Elise Seip TÃ¸nnessen, University\n                     of Agder",
+    "author_list": [
+      "Anette Hagen, University of South-Eastern Norway",
+      "Elise Seip TÃ¸nnessen, University\n                     of Agder"
+    ],
+    "abstract": "This article presents a close reading of the augmented reality (AR) comic Modern Polaxis, which was created by Stuart Campbell.\n                        Possible Worlds Theory was applied to discuss how fiction, which creates its own\n                        possible worlds, integrates the additional layer(s) of AR into its storyworld. The\n                        analysis additionally sheds light on the readerâs position and how the augmented\n                        layer may affect the literary experience. We also discuss how the AR interface may\n                        contribute to digital literature more generally.",
+    "publication_date": "2022-05-12",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Using word vector models to trace conceptual change\n                     over time and space in historical newspapers, 1840â1914",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000550/000550.html",
+    "authors": "Jaap Verheul, Utrecht University; Hannu Salmi, University of Turku; Martin Riedl,\n                     University of Stuttgart; Asko Nivala, University of Turku; Lorella Viola, University\n                     of Luxembourg; Jana Keck, German Historical Institute Washington; Emily Bell, University\n                     of Leeds",
+    "author_list": [
+      "Jaap Verheul, Utrecht University",
+      "Hannu Salmi, University of Turku",
+      "Martin Riedl,\n                     University of Stuttgart",
+      "Asko Nivala, University of Turku",
+      "Lorella Viola, University\n                     of Luxembourg",
+      "Jana Keck, German Historical Institute Washington",
+      "Emily Bell, University\n                     of Leeds"
+    ],
+    "abstract": "Linking large digitized newspaper corpora in different languages that have become\n                        available in national and state libraries opens up new possibilities for the\n                        computational analysis of patterns of information flow across national and linguistic\n                        boundaries. The significant contribution this article presents is to demonstrate how\n                        word vector models can be used to explore the way concepts have shifted in meaning\n                        over time, as they migrated across space, by comparing newspapers from different\n                        countries published between 1840 and 1914. We define a concept, rather pragmatically,\n                        as a key term or core idea that has been used in historical discourse: an abstraction\n                        or mental representation that has served as a building block for thoughts and\n                        beliefs. We use historical newspapers in English, Finnish, German and Swedish from\n                        collections in the UK, US, Germany, and Finland, as well as the Europeana collection.\n                        As use cases, we analyze how the different conceptual constructs of ânationâ and\n                        âillnessâ emerged and changed between 1840 and 1920. Conceptual change over time is\n                        simulated by creating a series of overlapping word vector models, each spanning ten\n                        years. Historical vocabularies are retrieved on the basis of vector space proximity.\n                        Conceptual change across space is simulated by comparing the historical change of\n                        vocabularies in newspaper collections from different nations in several languages.\n                        This computational approach to conceptual history opens up new ways to identify\n                        patterns in public discourse over longer periods of time and across borders.",
+    "publication_date": "2022-05-18",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Transmediation as\n                     Radical Pedagogy in Building Queer and Trans Digital Archives",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000610/000610.html",
+    "authors": "Elspeth Brown, University of Toronto; Cait McKinney, Simon Fraser University; Dan\n                     Guadagnolo, University of Toronto; Juan Carlos Mezo Gonzalez, University of Toronto;\n                     Sid Cunningham, York University; Caleigh Inman; Zohar Freeman, Harvard Law School;\n                     Amal Khurram; Alisha Krishna, University of Toronto Faculty of Law; Mackenzie Stewart,\n                     University of Toronto",
+    "author_list": [
+      "Elspeth Brown, University of Toronto",
+      "Cait McKinney, Simon Fraser University",
+      "Dan\n                     Guadagnolo, University of Toronto",
+      "Juan Carlos Mezo Gonzalez, University of Toronto",
+      "Sid Cunningham, York University",
+      "Caleigh Inman",
+      "Zohar Freeman, Harvard Law School",
+      "Amal Khurram",
+      "Alisha Krishna, University of Toronto Faculty of Law",
+      "Mackenzie Stewart,\n                     University of Toronto"
+    ],
+    "abstract": "This article analyzes a one-month, intensive digital collections lab focused on\n                        queer and trans community history, in partnership with the LGBTQ Oral History\n                        Digital Collaboratory, and based at Torontoâs The ArQuives: Canadaâs LGBQT+\n                        Archives. This collaboration between ten intergenerational scholars and two\n                        community organizations produced three digital exhibitions, focusing on post-1945\n                        Toronto-based queer and trans activist history: âNot a Place on the Map: The Desh\n                        Pardesh Project,â an oral history project about the queer South Asian diasporic\n                        arts and culture festival Desh Pardesh (1988 - 2001); the Foolscap Gay Oral\n                        History Project, a 1980s community-based oral history project of Toronto gay life\n                        pre Stonewall; and gendertrash from hell, an early 1990s zine published by\n                        transsexual artists, sex workers, and activists Mirha-Soleil Ross and Xanthra\n                        Phillipa McKay. \n                        In analyzing our work within the context of radical pedagogy and critical DH\n                        practice, we focus on how we mapped spaces, (dis)inherited metadata, and designed\n                        interfaces that would offer tactile, affective engagements with these histories.\n                        We analyze our work through the lens of trans(affective)mediation, an approach\n                        that understands the conversion of analog to digital objects for online archives\n                        in relationship to anti-racist trans studies, affect, and the collaborative\n                        potential of community-engaged DH. We argue that this concept offers queer and\n                        trans community-based DH scholars and practitioners a means of challenging the\n                        ways in which white, cis-normativity is naturalized within both LGBTQ+ community\n                        archives and digital humanities tools and practices.",
+    "publication_date": "2022-05-18",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Sentiment Analysis: Limits and Progress of the\n                     Syuzhet Package and Its Lexicons",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000612/000612.html",
+    "authors": "Hoyeol Kim, Texas A&M University",
+    "author_list": [
+      "Hoyeol Kim, Texas A&M University"
+    ],
+    "abstract": "Syuzhet is a dictionary-based tool for the sentiment analysis of literary texts that\n                        draws upon the Syuzhet, Bing, Afinn, and NRC lexicons. Syuzhet is a work in progress\n                        with the potential to become an invaluable tool for the sentiment analysis of\n                        literary texts. However, there have been doubts about sentiment analysis in the\n                        digital humanities field, especially after Swaffordâs impactful critique of Syuzhet.\n                        Since it is impossible to achieve 100% accuracy in sentiment analysis, we should\n                        embrace the imperfection and continue to use Syuzhet while also making efforts to\n                        fully understand its limits and abilities. In addition, we should continuously\n                        provide feedback for the tool, since the duty of improving digital tools belongs to\n                        all digital humanists who employ digital tools. This article explores the limits of\n                        and improvements made upon Syuzhet by examining and testing its code and functions\n                        with 19th century British novels; the subjectivity of its lexicons; and the validity\n                        of Swaffordâs critique.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Applied Digital Humanities and the Creative\n                     Industries in the United Kingdom",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000628/000628.html",
+    "authors": "James Smithies, King's College London; Sarah Atkinson, King's College London; Elliott\n                     Hall, King's Digital Lab",
+    "author_list": [
+      "James Smithies, King's College London",
+      "Sarah Atkinson, King's College London",
+      "Elliott\n                     Hall, King's Digital Lab"
+    ],
+    "abstract": "The government of the United Kingdom is offering significant amounts of funding to\n                        increase engagement between researchers and technology companies involved in the\n                        âcreative economyâ, a sector worth Â£100b per annum. The sector has naturally\n                        evolved into clusters involving actors as diverse as the BBC, the Victoria and Albert\n                        Museum, and freelance game designers. It collaborates and competes with multinational\n                        powerhouses including Google, Microsoft, and Pixar. The imbrication of academic\n                        researchers in the sector makes it a good example of the extension of academia to\n                        industry, raising ethical but also methodological and practical questions. This\n                        article describes a project that embedded a research software engineer (RSE) from\n                        a\n                        digital humanities (DH) laboratory into a small technology start-up engaged in high\n                        risk R&D of an immersive narrative story-telling platform. The platform is\n                        enabled by artificial intelligence and has the capacity to remember user input and\n                        modify narrative options and character mood accordingly. The team included a\n                        researcher specialising in narrative theory and digital production. The project\n                        demonstrated the utility of the critical application of DH methods and the need to\n                        develop career pipelines to produce people capable of working at the intersection\n                        of\n                        higher education and industry.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "New Digital Worlds:\n                     Postcolonial Digital Humanities in Theory, Praxis and Pedagogy",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000617/000617.html",
+    "authors": "Onyekachi Henry Ibekwe, University of Nigeria",
+    "author_list": [
+      "Onyekachi Henry Ibekwe, University of Nigeria"
+    ],
+    "abstract": "Roopika Risamâs New Digital Worlds interrogates the\n                        ongoing digitization of analog cultural records that came into existence during colonial\n                        times. Risam contends that the processes which produced the initial analog records\n                        were\n                        often animated by a mix of ethical egoism, racial bias and cultural caricature. Risam\n                        proposes a way out by embracing decolonial computing: a spectrum of techniques that\n                        seek\n                        to elevate historically-disadvantaged worldviews. Risam hopes to employ interventionist\n                        data approaches to address the challenges brought to bear upon peoples continually\n                        affected by colonial aggression.",
+    "publication_date": "2022-04-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2022,
+    "volume": 16,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/16/2/index.html",
+    "language": "en]Â",
+    "title": "Data Stories for/from All: Why Data Feminism is for Everyone",
+    "article_url": "https://dhq.digitalhumanities.org/vol/16/2/000618/000618.html",
+    "authors": "Yasamin Rezai, University of Miami",
+    "author_list": [
+      "Yasamin Rezai, University of Miami"
+    ],
+    "abstract": "Looking through the intersectional feminist lens, Catherine DâIgnazio and Lauren\n                        Klein introduce data as a tool of power in the past and present world in their book\n                        Data Feminism (MIT Press, 2020) and reveal how\n                        authorities have used data as a weapon to maintain a hierarchy of power in favor of\n                        their position in the unequal status quo. By calling data a part of the\n                        problem, they also conceive of it as a part of the solution by analyzing how âdata\n                        justiceâ can and ought to be redeployed to challenge power.",
+    "publication_date": "2022-06-25",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "016",
+    "issue_from_coins": "2"
+  }
+]

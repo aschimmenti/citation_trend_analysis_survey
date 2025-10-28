@@ -1,0 +1,174 @@
+[
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Bibliographic Translation Data: Invisibility, Research Challenges, Institutional\n                     and Editorial Practices",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000749/000749.html",
+    "authors": "Lisa Teichmann, Centre de recherche interuniversitaire sur les humanitÃ©s numÃ©riques\n                     (CRIHN) at UniversitÃ© de MontrÃ©al; Karolina Roman, McGill University",
+    "author_list": [
+      "Lisa Teichmann, Centre de recherche interuniversitaire sur les humanitÃ©s numÃ©riques\n                     (CRIHN) at UniversitÃ© de MontrÃ©al",
+      "Karolina Roman, McGill University"
+    ],
+    "abstract": "In this article, we discuss the main challenges in finding and extracting translation\n                        data from national library\n                        catalogues and the literary press and propose solutions for researchers to access\n                        and analyze bibliographic data\n                        for translations. To illustrate these issues, we present two case studies: the first\n                        being dedicated to translation\n                        invisibility in the literary press, i.e., specialized and general literary journals\n                        and magazines, discussing\n                        overall trends in the Canadian literary press and giving specific examples from the\n                        Quill\n                           & Quire and the Montreal Review of Books. The second deals with the\n                        institutional practices of collecting and cataloguing translations according to metadata\n                        standards at three\n                        national libraries: the German National Library (DNB), the Austrian National Library\n                        (ÃNB), and the BibliothÃ¨que et\n                        Archive nationales du QuÃ©bec (BAnQ). By doing so, we problematize how the cataloguing,\n                        collecting, and reviewing of\n                        translated material can be viewed as a systemic issue, highlighting the parallels\n                        between these different types of\n                        practices. We hope to broaden the understanding of translation invisibility by looking\n                        at how institutional,\n                        cultural, and editorial practices inform the cataloguing, collecting, reviewing, and\n                        publishing of\n                        translations.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Manuscript Catalogues as Data for Research: From Provenance to Data Decolonisation",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000751/000751.html",
+    "authors": "Huw Jones, Cambridge University Library; Cambridge Digital Humanities; Yasmin Faghihi,\n                     Cambridge University Library; Cambridge Digital Humanities",
+    "author_list": [
+      "Huw Jones, Cambridge University Library",
+      "Cambridge Digital Humanities",
+      "Yasmin Faghihi,\n                     Cambridge University Library",
+      "Cambridge Digital Humanities"
+    ],
+    "abstract": "This paper discusses a recent project which applied computational methods to catalogue\n                        data in an attempt to generate new information on the \n                        provenance of Islamicate manuscripts in UK repositories. Using a subset of records\n                        taken from the Fihrist Union \n                        Catalogue as a dataset, we analysed and grouped together manuscript descriptions which\n                        shared selected physical features, then examined \n                        the occurrence of records with secure provenance within those groups to see if information\n                        on the place of origin could be extrapolated across \n                        them. While we gained useful information regarding the provenance of manuscripts,\n                        the chief conclusion of the project was that catalogue data, \n                        in its current state, poses serious challenges for quantitative analysis. This is\n                        partly due to the various purposes for which data has \n                        traditionally been collected (in contexts where codicological descriptions had a different\n                        purpose) and partly due to inconsistencies in the \n                        dataset. In our conclusion we put forward strategies for working with inconsistent\n                        data, make suggestions for changes to cataloguing practices to \n                        answer the requirements of digital methods, and propose new research questions addressing\n                        the history of catalogues and cataloguing practices \n                        which came into focus during the project. We also make a case for the potential of\n                        digital methods to enable new approaches to decolonisation, \n                        focusing on data modelling, data provenance, and accessibility.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Conceptual Modeling of European Silk Heritage with the SILKNOW Data Model and\n                     Extension",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000754/000754.html",
+    "authors": "Marie Puren, LRE, EPITA Paris; Pierre Vernus, UniversitÃ© LumiÃ¨re Lyon 2, LARHRA",
+    "author_list": [
+      "Marie Puren, LRE, EPITA Paris",
+      "Pierre Vernus, UniversitÃ© LumiÃ¨re Lyon 2, LARHRA"
+    ],
+    "abstract": "Silk holds significant historical importance in European history, fostering economic\n                        growth, innovation in weaving\n                        techniques, and the creation of exceptional artifacts. Despite the conservation efforts\n                        of numerous institutions,\n                        silk heritage remains at risk due to its fragile nature. This paper outlines the methodology\n                        employed by the\n                        Horizon 2020 SilkNow project aimed at enhancing the promotion and preservation of\n                        silk-related cultural heritage\n                        collections. We present the development of a CIDOC CRM-based data model for the creation\n                        of a comprehensive\n                        knowledge graph. We also introduce the SilkNow extension, designed to encapsulate\n                        the intricate semantics\n                        associated with the production processes of silk fabrics. Our results demonstrate\n                        the potential of Semantic Web\n                        technologies in safeguarding and enriching the visibility of silk heritage through\n                        improved data interoperability\n                        and accessibility.",
+    "publication_date": "2024-08-01",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Towards a differentiated digital-hermeneutic\n                     analysis tool for the detection of short quotations using the example of the Church\n                     Father Jerome",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000716/000716.html",
+    "authors": "Franziska Schropp, University of Konstanz; Thomas E. Konrad, University of Konstanz;\n                     Marie Revellio, University of Konstanz; Barbara Feichtinger, University of Konstanz",
+    "author_list": [
+      "Franziska Schropp, University of Konstanz",
+      "Thomas E. Konrad, University of Konstanz",
+      "Marie Revellio, University of Konstanz",
+      "Barbara Feichtinger, University of Konstanz"
+    ],
+    "abstract": "Late Latin literature is characterized by numerous references to classical texts and\n                        authors. For Jerome of\n                        Stridon in particular, manual-hermeneutic research has revealed various intertextuality\n                        phenomena usually published\n                        in encyclopaedic collections of quotations. In this paper, we present a digital-hermeneutic\n                        analysis toolkit\n                        primarily designed to detect short text-text congruencies that have a high chance\n                        of being evaluated\n                        as an intentional quotation. We favour a mixed-methods approach, which is based on\n                        findings from manual-hermeneutic\n                        research. Our aim is to focus on Jerome's citation technique: Based on hermeneutic\n                        analysis of confirmed\n                        quotations, we formulate differentiated criteria that lead to a deeper understanding\n                        of the phenomenon of quoting\n                        and thus also have the potential to optimize our toolkit.",
+    "publication_date": "2024-08-05",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "A Network Analysis of Figurative Topic Classification: The Case Study of \n                     Timon of Athens",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000753/000753.html",
+    "authors": "Gilad Gutman, Tel-Aviv University; The Open University of Israel",
+    "author_list": [
+      "Gilad Gutman, Tel-Aviv University",
+      "The Open University of Israel"
+    ],
+    "abstract": "This article suggests a computational method for the analysis of figurative language\n                        as a network, using methods from natural \n                        language processing (NLP), particularly topic classification and network analysis.\n                        The analysis of figurative language plays a major \n                        role in literary criticism and, to varying degrees, in other fields of the humanities\n                        and social sciences whose orientation is \n                        textual. The analysis of figurative language, rather than literal language, poses\n                        certain difficulties due to the very structure of \n                        figurative expressions. The suggested method in this articles offers a way to overcome\n                        these difficulties. By taking as a case study \n                        the play Timon of Athens by Shakespeare and Middleton, the article examines \n                        the method's ability to provide insights into the thematic concerns of a text, assess\n                        existing interpretations, and develop a close \n                        reading.",
+    "publication_date": "2024-09-06",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "libEscansiÃ³n: A Recursive Precedence Approach to\n                     Metrical Scansion",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000739/000739.html",
+    "authors": "Fernando Sanz-LÃ¡zaro, Austrian Academy of Sciences",
+    "author_list": [
+      "Fernando Sanz-LÃ¡zaro, Austrian Academy of Sciences"
+    ],
+    "abstract": "In recent years, there has been impressive progress in the automatic analysis of\n                        Spanish verse. However, despite the excellent results of previous attempts,\n                        there is still room for improvement, as this article shows. It presents\n                        libEscansiÃ³n, a new automatic scansion tool that, although initially designed\n                        for analysing the verses of plays, outperforms all its predecessors in the\n                        scansion of fixed-meter poetry. The library uses two novel approaches to achieve\n                        this result: linguistically, it uses Castilian syllabification instead of the\n                        more diphthong-prone American syllabic division. It uses a dedicated module that\n                        can also be run independently. Methodologically, the library resolves metrical\n                        ambiguities using a perceptibility-based recursive prioritisation system. The\n                        combination of both allows libEscansiÃ³n to perform a scansion 0.78% more\n                        accurately than the best of its peers against a gold standard corpus, reaching\n                        an accuracy of 97.01% (99.50% discarding non-erroneous disagreements).",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Sustainability and Swedish Women's History: Digitizing Photographs from the KvinnSam\n                     \n                     Archives",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000746/000746.html",
+    "authors": "Rachel Pierce, KvinnSam, National Library for Gender Studies; Humanities Library,\n                     Gothenburg University",
+    "author_list": [
+      "Rachel Pierce, KvinnSam, National Library for Gender Studies",
+      "Humanities Library,\n                     Gothenburg University"
+    ],
+    "abstract": "Digitization has traditionally been viewed as a method of preservation and accessibility\n                        facilitation. This definition has resulted in \n                        a sense that objectives of sustainability are somehow built into the process of digitization,\n                        allowing institutions to not thoroughly \n                        or systematically consider what digitization and digitized collections are, how to\n                        ensure access over time, and how these groupings \n                        of digital files relate to larger collection management. This paper redefines digitization\n                        as part of collections development, a \n                        broader set of processes with a long history within archival institutions. This definition\n                        allows for the use of \n                        Michel-Rolph Trouillot's framework for understanding historical production, placing\n                        digitization within an ongoing \n                        process that shapes access to and thus alters the historical record. The paper calls\n                        for a queering of the understanding of archival \n                        sustainability to enable the use of paradata in the development of digital archival\n                        description practices. This approach demands an \n                        understanding of archive collections as shifting and overlapping processes that interact\n                        with one another to form the malleable \n                        boundaries of what a cultural heritage institution calls its archives.",
+    "publication_date": "2024-08-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "The Model is the Message: Modelling and the Future of Humanities Scholarship",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000747/000747.html",
+    "authors": "Amanda Furiasse, Nova Southeastern University",
+    "author_list": [
+      "Amanda Furiasse, Nova Southeastern University"
+    ],
+    "abstract": "The increasing prevalence of computer models within humanities research has raised\n                        a number of challenges for humanities scholars. Chief \n                        among them are the ways in which computational modelling fundamentally transforms\n                        the conventional methodologies and epistemological \n                        frameworks that have long defined research within the humanities. In Modelling Between Digital and Humanities: \n                           Thinking in Practice (2023), Arianna Ciula, Ãyvind Eide, Cristina Marras, and \n                        Patrick Sahle evaluate the impact of this paradigm shift on humanities scholarship\n                        and varying strategies for addressing \n                        the challenges that it presents. In particular, the authors take up the idea of formulating\n                        a new digital humanities mode of thinking \n                        that can enable the humanities to adapt and thrive in the digital age while retaining\n                        their core values.",
+    "publication_date": "2024-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2024,
+    "volume": 18,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/18/3/index.html",
+    "language": "en]Â",
+    "title": "Gestured Labor: A Review of Proxies (2021)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/18/3/000750/000750.html",
+    "authors": "Sarah Potvin, Texas A&M University",
+    "author_list": [
+      "Sarah Potvin, Texas A&M University"
+    ],
+    "abstract": "Dylan Mulvin's Proxies: The Cultural Work of Standing In (2021) argues that because proxies \n                        maintain a fiction of representativeness, we must be attentive both to their function\n                        as stand-ins and to the human labor and bodies that \n                        sustain their status.",
+    "publication_date": "2024-08-02",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "018",
+    "issue_from_coins": "3"
+  }
+]

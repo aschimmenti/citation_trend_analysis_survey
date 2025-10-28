@@ -1,0 +1,267 @@
+[
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Transforming Information Into Knowledge: How\n                     Computational Methods Reshape Art History",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000560/000560.html",
+    "authors": "Sabine Lang, Interdisciplinary Center for Scientific Computing, Heidelberg Collaboratory\n                     for Image Processing, Heidelberg University; BjÃ¶rn Ommer, Interdisciplinary Center\n                     for Scientific Computing, Heidelberg Collaboratory for Image Processing, Heidelberg\n                     University",
+    "author_list": [
+      "Sabine Lang, Interdisciplinary Center for Scientific Computing, Heidelberg Collaboratory\n                     for Image Processing, Heidelberg University",
+      "BjÃ¶rn Ommer, Interdisciplinary Center\n                     for Scientific Computing, Heidelberg Collaboratory for Image Processing, Heidelberg\n                     University"
+    ],
+    "abstract": "Current research in computer vision highlights the potential of using computational\n                        methods to analyze and access large datasets of real images and videos, performing\n                        tasks such as object detection or finding visual similarities. This essay describes\n                        how the application of these computational methods to digital art data transforms\n                        information inherent in images into new knowledge. We support this claim by\n                        presenting various research examples in the field of digital art history, which\n                        utilize computational methods for art analysis. We argue that in order to create new\n                        knowledge, we must involve transformative processes â from analog to digital data\n                        and\n                        digital to computational methods. Traditional methods used in art history to access\n                        datasets, link or edit images provide suggestions and validations for current\n                        practices, but are not sufficient role models for the processing of digital data\n                        because they were developed under varying technological conditions and standards and\n                        within a different historical context. Aby Warburgâs (1866-1929) Mnemosyne Atlas, which aimed to visualize visual continuities from\n                        antiquity to the Renaissance, is one method often cited in the context of digital\n                        humanities. We argue that the characteristics of digital data, for example being\n                        reproducible or modifiable, require innovative computer methods that do not have a\n                        direct analog counterpart. Our argument is based on the success of current projects\n                        and personal experience: the authors have expertise in computer vision and art\n                        history. They have created and applied computational methods to analyze art data and\n                        are thus able to identify shortcomings of traditional approaches and suggest possible\n                        solutions. Eventually this essay presents solutions, which demonstrate the great\n                        potential of computational methods for a data analysis: approaches enable an easy\n                        and\n                        explorative access to digital image collections through visualization techniques or\n                        an automatic object search. Computational methods establish links between thousands\n                        of images, thereby identifying the adaptation of specific motifs or styles by artists\n                        over time, or enable a conspicuous editing of images, thus providing new insights\n                        for\n                        art history unobtainable with analog methods.",
+    "publication_date": "2021-08-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "A Model for Representing Diachronic\n                     Terminologies: the Saussure Case Study",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000549/000549.html",
+    "authors": "Silvia Piccini, Institute for Computational Linguistics; Andrea Bellandi, Institute\n                     for Computational Linguistics; Emiliano Giovannetti, Institute for Computational Linguistics",
+    "author_list": [
+      "Silvia Piccini, Institute for Computational Linguistics",
+      "Andrea Bellandi, Institute\n                     for Computational Linguistics",
+      "Emiliano Giovannetti, Institute for Computational Linguistics"
+    ],
+    "abstract": "The aim of this article is to present a model for representing in an explicit and\n                        formal way the diachronic evolution of concepts and terms in a given domain, so\n                        that this formalization can be machine-actionable. The approach we here propose\n                        is based on Semantic Web technologies in order to guarantee interoperability and\n                        reuse across scientific communities of diachronic terminological resources that\n                        can be thus easily accessed, interconnected and mutually enriched. More\n                        specifically, the representation of dynamic evolution of terms and concepts was\n                        performed in OWL using the N-ary relations mechanisms. In addition, a set of\n                        SWRL rules was set up, in order to automatically identify the evolution of the\n                        concepts evoked within a text, as well as the terms representing these concepts.\n                        Our model was adopted to formally represent diachronic aspects of Saussureâs\n                        terminology as they emerge from his works. An example will be provided to\n                        highlight the potential of such a knowledge structuration for gaining a wider\n                        understanding of the profound terminological and conceptual changes brought\n                        about by the paradigmatic and epistemological revolutions in sciences.",
+    "publication_date": "2021-07-30",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Learning Digital Humanities in a Community of\n                     Practice: the DEAR model of Postgraduate Research Training",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000570/000570.html",
+    "authors": "Francesca Benatti, The Open University; Paul Gooding, University of Glasgow; Matthew\n                     Sillence, University of East Anglia",
+    "author_list": [
+      "Francesca Benatti, The Open University",
+      "Paul Gooding, University of Glasgow",
+      "Matthew\n                     Sillence, University of East Anglia"
+    ],
+    "abstract": "To date, there has been relatively little discussion of how the UK doctoral funding\n                        landscape shapes digital humanities pedagogy for postgraduate research students. This\n                        article sets out to address this relative lack, by introducing the inter- and\n                        multi-disciplinary context in which many students in the UK work. We examine the\n                        phenomenon of students who are not necessarily interested in becoming DH\n                        practitioners, but have identified DH as a knowledge gap in their own disciplinary\n                        practice. Such a realisation changes the nature of the learner within DH communities\n                        of practice, requiring a different form of learning.\n                        This study therefore explores learning within a community of practice, the inter-\n                        and\n                        multi-disciplinary space in which digital humanities practitioners operate. First,\n                        drawing on the diverse disciplinary landscape, it highlights an individual's learning\n                        journey through self-determined learning (heutagogy). Second, it outlines an idea\n                        of\n                        digital humanities pedagogy for postgraduate research based on current frameworks\n                        of\n                        digital literacies and broader researcher development in the UK, framing research\n                        activity as learning. Third, it presents the DEAR model for learning and teaching\n                        design, which is based on four principles: Diversity; Employability; Application;\n                        and\n                        Reflection. Finally, it provides an evaluation of the DEAR model in the context of\n                        one UK Doctoral Training Partnership (DTP). It contributes to understanding of\n                        pedagogical practices for doctoral-level DH training and provides a set of\n                        recommendations for instructors to adopt and adapt these pedagogical principles in\n                        their own programmes.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "An Approach to Designing Project-Based Digital Humanities\n                     Internships",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000567/000567.html",
+    "authors": "Clayton McCarl, University of North Florida",
+    "author_list": [
+      "Clayton McCarl, University of North Florida"
+    ],
+    "abstract": "This article proposes an approach to designing project-based, creditâbearing\n                        digital humanities internships, based on experiences engaging students with\n                        digital projects affiliated with the Digital Humanities Institute at the\n                        University of North Florida. The author reviews recent scholarship on\n                        experiential learning and DH pedagogy, and considers why digital humanities\n                        internships are valuable for students, faculty, and institutions. The article\n                        outlines three general types of DH internships, providing examples for each, and\n                        suggesting possible student learning outcomes and a general course structure.\n                        The institutional factors necessary to make such experiences possible are also\n                        examined.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Translation Alignment for Historical Language Learning: a Case\n                     Study",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000563/000563.html",
+    "authors": "Chiara Palladino, Classics, Furman University; Maryam Foradi, University of Leipzig;\n                     Tariq Yousef, Institute of Computer Science, University of Leipzig",
+    "author_list": [
+      "Chiara Palladino, Classics, Furman University",
+      "Maryam Foradi, University of Leipzig",
+      "Tariq Yousef, Institute of Computer Science, University of Leipzig"
+    ],
+    "abstract": "This paper proposes text alignment in digital environments as a way to empower\n                        language learning. It presents the principles and goals of text alignment in\n                        Natural Language Processing, and introduces Ugarit, a web-based translation\n                        alignment editor for the collection of aligned language pairs. Then, it reports\n                        observations on the application of translation alignment in historical language\n                        courses at Tufts and Furman University between 2017 and 2019.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "How to cite this digital edition?",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000561/000561.html",
+    "authors": "Roman Bleier, Centre for Information Modelling, University of Graz",
+    "author_list": [
+      "Roman Bleier, Centre for Information Modelling, University of Graz"
+    ],
+    "abstract": "Citing and referencing is an important aspect of scholarship as it makes research\n                        processes retraceable and transparent. Over centuries citation practices have been\n                        optimized for print publications. However, the digital revolution and the increased\n                        scholarly output online provide new challenges. For instance, the physical form of\n                        the book which was the basis for citation styles in the past is replaces by different\n                        types of online resources of which only some resemble books. Another issue is that\n                        digital resources on the internet are not as durable as printed books that are\n                        distributed in multiple copies in libraries across the world. For scholarly citation\n                        this is a problem as a website referenced today, might not be available tomorrow or\n                        might have changed its address which is frequently used for referencing. Â Editions,\n                        in print or digital, are supposed to be stable reference points for scholarly\n                        discourse as discussions the scholarly community engages today should still be\n                        reproducible in 50 or 100 years â as it is the case with printed scholarly editions\n                        from the 19th century. Consequently, assurance of long-term availability of resources\n                        and clarity of how and what to cite in a digital edition is vital. That the lack of\n                        providing this kind of assurance and information makes online resources less\n                        attractive for citation has been shown in a recently published survey using as a case\n                        study British History Online and Early English Books Online. The survey assessed if\n                        researchers prefer to cite print or digital resources and the results indicate that\n                        there is still a very strong âculture of non-citationâ of electronic resources\n                        among students and researchers in the humanities. The authors of the study suggest\n                        that creators of web content can contribute to facilitate the citation of digital\n                        resources by providing recommendations on how to cite a resource and by having a\n                        solid permalink strategy .The following study\n                        tries to explore this topic further. After a brief introduction and discussion of\n                        the\n                        key issues of digital citation such as âbroken linksâ and strategies to provide\n                        persistent identifiers for the citation and access of online content, the results\n                        of\n                        a survey of 100 digital scholarly editions will be presented. The survey focuses on\n                        citation recommendations provided and permalink strategies used by digital scholarly\n                        editions. In this context the paper will look at how permalink/PID strategies and\n                        citation recommendations can make digital editions better citable. A closer look will\n                        be taken at citation recommendations of selected editions in order to highlight\n                        possible solutions.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Virtual museums as an extended museum experience:\n                     Challenges and impacts for museology, digital humanities, museums and visitors â in\n                     times of (Coronavirus) crisis",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000568/000568.html",
+    "authors": "Bernadette Biedermann, University of Graz",
+    "author_list": [
+      "Bernadette Biedermann, University of Graz"
+    ],
+    "abstract": "Since there has been a recent trend to establishing virtual museums, which various\n                        institutions have swiftly responded to, the objective of this paper is to understand\n                        the nature of virtual and/or digital museums by focusing on their particular\n                        characteristics. In this approach, the paper proceeds from the assumption that museum\n                        representations in the virtual space and/or virtual museums could extend conventional\n                        or physical museum space, leading to enhanced visitor attraction and experience. The\n                        paper thus focuses on the virtual museum as an interdisciplinary and\n                        transdisciplinary object of investigation from the perspective of museology and\n                        digital humanities and seeks to ascertain whether scholarly and practical impacts\n                        are\n                        achieved. It also analyses the expected impacts on practical museum work and visitor\n                        needs, especially with respect to the tasks museums are required to fulfil in times\n                        of crisis.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Developing Research through Podcasts: Circulating\n                     Spaces, A Case Study",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000554/000554.html",
+    "authors": "Christian Howard-Sukhil, University of California, Berkeley; Samantha Wallace, University\n                     of Virginia; Ankita Chakrabarti, University of Virginia",
+    "author_list": [
+      "Christian Howard-Sukhil, University of California, Berkeley",
+      "Samantha Wallace, University\n                     of Virginia",
+      "Ankita Chakrabarti, University of Virginia"
+    ],
+    "abstract": "In this article, we contend that the podcast serves as an alternative method of\n                        conducting and pursuing academic research in an increasingly collaborative,\n                        increasingly global era. Circulating Spaces: Literary and Language Worlds in a Global\n                           Age, a podcast series created, produced, and published by the authors, acts as our\n                        case study. The podcast models a complex network of relations by highlighting topics\n                        and featuring guests who co-exist within academic and âpublicâ (often understood as\n                        non-academic) spaces. These networks help to reshape our understanding of the\n                        âpublicsâ of academia by breaking down the binary between the public and academic.\n                        They point toward ways in which more nuanced networks of affinity between the academy\n                        and the public may be constructed and negotiated by embracing the digital and the\n                        open. Finally, we locate our work within the fields of digital scholarship and the\n                        Digital Humanities more specifically in order to understand the work accomplished\n                        by\n                        non-traditional forms of scholarship.A note on author attribution: Christian\n                        Howard-Sukhil and Samantha Wallace originally drafted and equally contributed to\n                        the ideas expressed in this article. Ankita Chakrabarti, who joined the project\n                        team a year after the initial collaboration, was instrumental in ensuring that\n                        these ideas coalesced, especially given the new presentation of materials in\n                        Season 2 of Circulating Spaces. Christian\n                        Howard-Sukhil and Samantha Wallace were co-hosts and co-producers for Season 1 of\n                        Circulating Spaces; Christian Howard-Sukhil and\n                        Ankita Chakrabarti were co-hosts and co-producers for Season 2 of Circulating Spaces.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "LdoD Visual - A\n                     \t\t\t\t\tVisual Reader for Fernando Pessoaâs Book of Disquiet: An\n                     \t\t\t\t\tIn-Out-In Metaphor",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000569/000569.html",
+    "authors": "JosÃ© Raposo, University of Lisbon, INESC-ID, IST; AntÃ³nio Rito Silva, University of\n                     Lisbon, INESC-ID, IST; Manuel Portela, University of Coimbra, CLP-Centre for Portuguese\n                     Literature",
+    "author_list": [
+      "JosÃ© Raposo, University of Lisbon, INESC-ID, IST",
+      "AntÃ³nio Rito Silva, University of\n                     Lisbon, INESC-ID, IST",
+      "Manuel Portela, University of Coimbra, CLP-Centre for Portuguese\n                     Literature"
+    ],
+    "abstract": "There is an increasing use of information visualization techniques in Digital\n                        \t\t\t\t\tHumanities to support the analysis of literary works. On the other hand, the\n                        rise of\n                        \t\t\t\t\tdigital reading on the web as well as the development of dedicated e-book readers\n                        has\n                        \t\t\t\t\ttriggered a variety of hardware and software solutions to provide new reading\n                        \t\t\t\t\tenvironments and new material engagements with textual forms. In this paper,\n                        we\n                        \t\t\t\t\tpropose a new metaphor, In-Out-In metaphor, to support the reading of literary\n                        works\n                        \t\t\t\t\tin a digital medium. Our model integrates information visualization techniques\n                        with\n                        \t\t\t\t\tplain text reading into the reading flow. This approach differs from the well-known\n                        \t\t\t\t\tdichotomy between close and distant reading because its emphasis is not on supporting\n                        \t\t\t\t\tthe analysis of the texts being read, but on providing a smooth flow between\n                        focus\n                        \t\t\t\t\tand digression, which naturally occurs during a reading experience. We present\n                        a\n                        \t\t\t\t\tsolution to read and explore the Book of Disquiet by\n                        \t\t\t\t\tFernando Pessoa, an unfinished book composed of a set of modular texts that have\n                        been\n                        \t\t\t\t\tedited in different sequences and which can be read multi-sequentially. The research\n                        \t\t\t\t\tand design decisions for the visual reader of the Book of\n                           \t\t\t\t\t\tDisquiet are meant to provide an appealing, rich and interactive online\n                        \t\t\t\t\treading experience through a web-based application, LdoD Visual. The implemented\n                        \t\t\t\t\tfeatures apply information visualization techniques with an emphasis on exploring\n                        the\n                        \t\t\t\t\tmodular nature of the book. Since this is a fragmentary literary work, its reading\n                        \t\t\t\t\tcan be fragmentary as well, but providing a smooth multiple flow reading experience.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Prison Writer\n                     as Witness: Can DH Read for Social Justice?",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000571/000571.html",
+    "authors": "Doran Larson, Hamilton College",
+    "author_list": [
+      "Doran Larson, Hamilton College"
+    ],
+    "abstract": "Drawing from a largest and first fully-searchable digital archive of non-fiction\n                        essays by incarcerated people writing about their experience inside US prisons\n                        and jail, the article proposes that there exists a broad, well established, but\n                        underappreciated mid-range manner of reading that stands between traditional\n                        close reading and computer-aided distant reading of first-person witness\n                        testimony.Â  This mid-range or âcellularâ reading method attends both to the\n                        singularity of each text, and ventures widely enough to grasp that each text\n                        gains credence and expository authority as one among aggregates of witness\n                        testimony; it is, moreover, in facilitating such mid-range reading that DH can\n                        provide readers with the foundation for moving from secondary witness and into\n                        acting for social change. Â",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Probing Through Iranian Architectural History Within\n                     the Framework of an Ontology Development Process",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000559/000559.html",
+    "authors": "Dena Shamsizadeh Hayatdavoodi, Shahid Beheshti University; Niloofar Razavi, Faculty\n                     of Architecture & Urban Planning, Shahid Beheshti University; Mehrdad Qayyoomi Bidhendi,\n                     Faculty of Architecture & Urban Planning, Shahid Beheshti University",
+    "author_list": [
+      "Dena Shamsizadeh Hayatdavoodi, Shahid Beheshti University",
+      "Niloofar Razavi, Faculty\n                     of Architecture & Urban Planning, Shahid Beheshti University",
+      "Mehrdad Qayyoomi Bidhendi,\n                     Faculty of Architecture & Urban Planning, Shahid Beheshti University"
+    ],
+    "abstract": "This paper presents a prototype ontology developed in the field of Iranian\n                        architectural history. The paperâs central arguments offer a response to questions\n                        regarding how to create an ontology in Iranian architectural history, what\n                        consideration must be addressed here, and how to resolve problematic issues in\n                        developing an ontology in a field such as Iranian architectural history, which lacks\n                        a formalized knowledge. The paper is organized into two parts. It primarily presents\n                        a discussion on the specific domain of architectural history and what it encompasses\n                        and moves on to examine why it is deemed complicated. After that, the process of\n                        creating Iranian architectural history ontology and the methodology applied to match\n                        the intended domain is explained. In the second part of the paper, the content of\n                        the\n                        developed ontology is discussed, which includes various parts of the ontology and\n                        what it implies to illustrate how the structure of ontology helps in logically\n                        representing the domain in a machine-readable format.",
+    "publication_date": "2021-10-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "The First Steps of Digital Humanities: A Review of\n                     Tara L. Andrews and Caroline MacÃ©âs Analysis of Ancient and Medieval Texts and\n                     Manuscripts: Digital Approaches",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000546/000546.html",
+    "authors": "Giulia Freni, Classics Department, University of Siena",
+    "author_list": [
+      "Giulia Freni, Classics Department, University of Siena"
+    ],
+    "abstract": "Analysis of Ancient and Medieval Texts and Manuscripts: Digital Approaches discusses\n                        the possibilities offered by collaboration between classical studies and digital\n                        resources, in order to explore what could be the future of digital humanities.",
+    "publication_date": "2021-09-17",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Review: Katherine Bode's A World of Fiction",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000565/000565.html",
+    "authors": "Ryan Cordell, University of Illinois Urbana-Champaign",
+    "author_list": [
+      "Ryan Cordell, University of Illinois Urbana-Champaign"
+    ],
+    "abstract": "Katherine Bode theorizes a new approach to âdata richâ\n                        literary history, in which the researcher constructs a âa\n                        scholarly edition of a literary systemâ pairing annotated data with a\n                        critical apparatus. Bode challenges the rhetoric around distant\n                        reading, arguing it recapitulates the historical oversights of\n                        New Criticism. A World of Fiction comprises a book\n                        and paired database which apply this framework to the fiction published in\n                        nineteenth-century Australian newspapers. Bode's investigation advances new\n                        ideas about the gender of Australian fiction authors, the networks of influence\n                        among provincial and metropolitan newspapers, and the national character of\n                        fiction in the period. A World of Fiction is an\n                        important intervention in conversations about computational literary-historical\n                        analysis, as well as around the construction and use of digitized historical\n                        archives.",
+    "publication_date": "2021-08-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  },
+  {
+    "year": 2021,
+    "volume": 15,
+    "issue": 3,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/15/3/index.html",
+    "language": "en]Â",
+    "title": "Digital Stages for Old Plays: A Review of Shakespeareâs Language in Digital Media: Old Words, New Tools",
+    "article_url": "https://dhq.digitalhumanities.org/vol/15/3/000572/000572.html",
+    "authors": "Jason Boyd, Ryerson University",
+    "author_list": [
+      "Jason Boyd, Ryerson University"
+    ],
+    "abstract": "Shakespeareâs Language in Digital Media: Old Words, New Tools offers a collection of essays focused on Shakespeareâs (or Shakespeare-adjacent)\n                        plays and how they \n                        can be newly-understood and newly-edited with a range of digital repositories, creation\n                        platforms, and tools. \n                        The collection provides solid content and provocative ideas about the possible paths\n                        to integrating Shakespeareâs and other early modern English-focused content online.",
+    "publication_date": "2021-10-15",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "015",
+    "issue_from_coins": "3"
+  }
+]

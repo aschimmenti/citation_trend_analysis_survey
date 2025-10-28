@@ -1,0 +1,507 @@
+[
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Introduction:\n                        Situating Critical Code Studies in the Digital Humanities",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000713/000713.html",
+    "authors": "Mark C. Marino, University of Southern California; Jeremy Douglass, University of\n                        California, Santa Barbara",
+    "author_list": [
+      "Mark C. Marino, University of Southern California",
+      "Jeremy Douglass, University of\n                        California, Santa Barbara"
+    ],
+    "abstract": "In this foreword from the editors we present a brief introduction to the field of\n                           Critical Code Studies, a reflection on its genesis and evolution, and a summary of\n                           the many and varied author contributions to Part 1 of this remarkable special\n                           collection.",
+    "publication_date": "2023-07-19",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Front Matter"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Reverse Engineering the Gendered Design of Amazonâs\n                        Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html",
+    "authors": "Lai-Tze Fan, University of Waterloo",
+    "author_list": [
+      "Lai-Tze Fan, University of Waterloo"
+    ],
+    "abstract": "âThis article examines the gendered design of Amazon Alexaâs voice-driven\n                           capabilities, or, âskills,â in order to better understand how Alexa, as an AI\n                           assistant, mirrors traditionally feminized labour and sociocultural expectations.\n                           While Alexaâs code is closed source â meaning that the code is not available to be\n                           viewed, copied, or edited â certain features of the code architecture may be\n                           identified through methods akin to reverse engineering and black box testing. This\n                           article will examine what is available of Alexaâs code â the official software\n                           developer console through the Alexa Skills Kit, code samples and snippets of official\n                           Amazon-developed skills on Github, and the code of an unofficial, third-party\n                           user-developed skill on Github â in order to demonstrate that Alexa is designed to\n                           be\n                           female presenting, and that, as a consequence, expectations of gendered labour and\n                           behaviour have been built into the code and user experiences of various Alexa skills.\n                           In doing so, this article offers methods in critical code studies toward analyzing\n                           code to which we do not have access. It also provides a better understanding of the\n                           inherently gendered design of AI that is designated for care, assistance, and menial\n                           labour, outlining ways in which these design choices may affect and influence user\n                           behaviours.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Close Readings"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "BASIC FTBALL and Computer Programming for\n                        \t\t\t\t\tAll",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000696/000696.html",
+    "authors": "Annette Vee, University of Pittsburgh",
+    "author_list": [
+      "Annette Vee, University of Pittsburgh"
+    ],
+    "abstract": "In late fall 1965, John Kemeny wrote a 239-line BASIC program called\n                           \t\t\t\t\tFTBALL***. Along with his colleague Thomas Kurtz and a few work-study\n                           \t\t\t\t\tstudents at Dartmouth College, Kemeny had developed the BASIC programming\n                           \t\t\t\t\tlanguage and Dartmouth Time-Sharing System (DTSS). BASIC and DTSS\n                           \t\t\t\t\trepresented perhaps the earliest successful attempt at âcomputer\n                           \t\t\t\t\t\tprogramming for all,â combining English-language vocabulary, simple\n                           \t\t\t\t\tyet robust instructions, and near-realtime access to a mainframe computer.\n                           \t\t\t\t\tThis article takes a closer look at FTBALL as a crucial program in the\n                           \t\t\t\t\thistory of âprogramming for allâ while gesturing to the tension\n                           \t\t\t\t\tbetween a conception of âallâ and FTBALLâs context in an elite,\n                           \t\t\t\t\tall-male college in the mid-1960s. I put FTBALL in a historical, cultural,\n                           \t\t\t\t\tgendered context of âprogramming for allâ as well as the historical\n                           \t\t\t\t\tcontext of programming language development, timesharing technology, and\n                           \t\t\t\t\tthe hardware and financial arrangements necessary to support this kind of\n                           \t\t\t\t\tplayful, interactive program in 1965. I begin with a short history of\n                           \t\t\t\t\tBASICâs early development, compare FTBALL with other early games and sports\n                           \t\t\t\t\tgames, then move into the hardware and technical details that enabled the\n                           \t\t\t\t\tcode before finally reading FTBALLâs code in detail. Using methods from\n                           \t\t\t\t\tcritical code studies (Marino 2020), I point to specific innovations of\n                           \t\t\t\t\tBASIC at the time and outline the program flow of FTBALL. This history and\n                           \t\t\t\t\tcode reading of BASIC FTBALL provides something of interest to computing\n                           \t\t\t\t\thistorians, critical code studies practitioners, and games scholars and\n                           \t\t\t\t\taficionados.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Close Readings"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Computational art Explorations of Linguistic\n                        Possibility Spaces: comparative translingual close readings of Daniel C. Howeâs\n                        Automatype and Radical of the\n                           Vertical Heart å¿",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000705/000705.html",
+    "authors": "John Cayley, Brown University",
+    "author_list": [
+      "John Cayley, Brown University"
+    ],
+    "abstract": "A code-critical close reading of two related works by Daniel C. Howe. The artist's\n                           Automatype is an installation that visualizes and\n                           sonifies minimal-distance paths between English words and thus explores a possibility\n                           space that is relatively familiar to western readers, not only readers of English\n                           but\n                           also readers of any language which uses Latin letters to compose the orthographic\n                           word-level elements of its writing system . In Radical of\n                           the Vertical Heart å¿ (RotVH) Howe engages with\n                           commensurate explorations in certain possibility spaces of the Chinese writing system\n                           and of the languageâs lexicon. Translinguistically these spaces and, as it were,\n                           orthographic architectures, are structured in radically different ways. A comparative\n                           close reading of the two works will bring us into productive discursive relationship\n                           not only with distinct and code-critically significant programming strategies, but\n                           also with under-appreciated comparative linguistic concepts having implications for\n                           the theory of writing systems, of text, and of language as such. Throughout,\n                           questions concerning the aestheticization of this kind of computational exploration\n                           and visualization may also be addressed. His website is programmatology.com.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Close Readings"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "âAny Means Necessary to\n                        \t\t\t\t\t\tRefuse Erasure by Algorithm:â Lillian-Yvonne Bertramâs Travesty\n                        \t\t\t\t\tGenerator",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000707/000707.html",
+    "authors": "Zach Whalen, University of Mary Washington",
+    "author_list": [
+      "Zach Whalen, University of Mary Washington"
+    ],
+    "abstract": "Lillian-Yvonne Bertram's 2019 book of poetry is titled Travesty Generator in reference to Hugh Kenner and Joseph\n                           \t\t\t\t\tO'Rourke's Pascal program to âfabricate\n                           \t\t\t\t\t\tpseudo-textâ by producing text such that each n-length string\n                           \t\t\t\t\tof characters in the output occurs at the same frequency as in the source\n                           \t\t\t\t\ttext. Whereas for Kenner and O'Rourke, labeling their work a\n                           \t\t\t\t\t\tâtravestyâ is a hyperbolic tease or a literary\n                           \t\t\t\t\tburlesque, for Bertram, the travesty is the political reality of racism in\n                           \t\t\t\t\tAmerica. For each of the works Travesty\n                              \t\t\t\t\t\tGenerator, Bertram uses the generators of computer poetry to\n                           \t\t\t\t\tcritique, resist, and replace narratives of oppression and to make explicit\n                           \t\t\t\t\tand specific what is elsewhere algorithmically insidious and\n                           \t\t\t\t\tambivalent.\n                           \n                           \t\t\t\tIn âCounternarrativesâ, Bertram presents\n                           \t\t\t\t\tsentences, fragments, and ellipses that begin ambiguously but gradually\n                           \t\t\t\t\tresolve point clearly to the moment of Trayvon Martin's killing. The poem\n                           \t\t\t\t\tthat opens the book, âthree_last_wordsâ, is at a\n                           \t\t\t\t\tfunctional level a near-echo of the program in Nick Montfort's âI AM THAT I AMâ,\n                           which is itself a version or\n                           \t\t\t\t\tadaptation of Brion Gysin's permutation poem of the same title. But\n                           \t\t\t\t\tBertramâs poem has one important functional difference in that Bertram's\n                           \t\t\t\t\tversion retains and concatenates the entire working result. With this\n                           \t\t\t\t\tmodification, the memory required to produce all permutations of the\n                           \t\t\t\t\tphrase, âI canât breatheâ, is sufficiently\n                           \t\t\t\t\tgreater than the storage available most computers, so the poem will end in\n                           \t\t\t\t\ta crashed runtime or a frozen computer--metaphorically reenacting and\n                           \t\t\t\t\tmemorializing Eric Garnerâs death. Lillian-Yvonne Bertram's Travesty Generator is a challenging, haunting,\n                           \t\t\t\t\tand important achievement of computational literature, and in this essay, I\n                           \t\t\t\t\texpand my reading of this book to dig more broadly and deeply into how\n                           \t\t\t\t\tspecific poems work to better appreciate the collection's contribution to\n                           \t\t\t\t\tthe field of digital poetry.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Close Readings"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Poetry as Code as Interactive Fiction: Engaging\n                        Multiple Text-Based Literacies in Scarlet Portrait\n                           Parlor",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000693/000693.html",
+    "authors": "Jason Boyd, Toronto Metropolitan University",
+    "author_list": [
+      "Jason Boyd, Toronto Metropolitan University"
+    ],
+    "abstract": "In Prismatikâs Scarlet Portrait Parlor (2020) poetry and\n                           code uncannily appear one and the same. This results in a work that is both familiar\n                           and strange, and this, along withScarlet Portrait\n                              Parlorâs brevity, simplicity of construction, and immediate recognizability\n                           as a work of literature (a sonnet) that is also executable source code producing a\n                           work of electronic literature, has the potential to intrigue students and textual\n                           scholars unfamiliar with and perhaps resistant to Critical Code Studies (CCS). A\n                           study of Prismatikâs work also has the potential to refine some simplistic judgements\n                           in CCS scholarship about the efficacy of code that emulates natural, human language.\n                           This case study aims to elaborate the value of Scarlet Portrait\n                              Parlor as a rich example of how poetry, programming, and interactive\n                           fiction can be intertwined if not blurred in a single text and to act as a catalyst\n                           for generative discussions about the overlapping and intertwining of natural\n                           languages, programming languages, creative writing, and coding.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Close Readings"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "How to Do Things with\n                        Deep Learning Code",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000684/000684.html",
+    "authors": "Minh Hua, Johns Hopkins University; Rita Raley, University of California, Santa Barbara",
+    "author_list": [
+      "Minh Hua, Johns Hopkins University",
+      "Rita Raley, University of California, Santa Barbara"
+    ],
+    "abstract": "The premise of this article is that a basic understanding of the composition and\n                           functioning of large language models is critically urgent. To that end, we extract\n                           a\n                           representational map of OpenAIâs GPT-2 with what we articulate as two classes of deep\n                           learning code, that which pertains to the model and that which underwrites\n                           applications built around the model. We then verify this map through case studies\n                           of\n                           two popular GPT-2 applications: the text adventure game, AI\n                              Dungeon, and the language art project, This Word Does\n                              Not Exist. Such an exercise allows us to test the potential of Critical\n                           Code Studies when the object of study is deep learning code and to demonstrate the\n                           validity of code as an analytical focus for researchers in the subfields of Critical\n                           Artificial Intelligence and Critical Machine Learning Studies. More broadly, however,\n                           our work draws attention to the means by which ordinary users might interact with,\n                           and even direct, the behavior of deep learning systems, and by extension works toward\n                           demystifying some of the auratic mystery of âAI.â What is at stake is the\n                           possibility of achieving an informed sociotechnical consensus about the responsible\n                           applications of large language models, as well as a more expansive sense of their\n                           creative capabilities â indeed, understanding how and where engagement occurs allows\n                           all of us to become more active participants in the development of machine learning\n                           systems.",
+    "publication_date": "2023-06-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Legibility and Critical AI"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Tracing âToxicityâ Through Code: Towards a\n                        Method of Explainability and Interpretability in Software",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000706/000706.html",
+    "authors": "David M. Berry, University of Sussex",
+    "author_list": [
+      "David M. Berry, University of Sussex"
+    ],
+    "abstract": "The ubiquity of digital technologies in citizenâs lives marks a major qualitative\n                           shift where automated decisions taken by algorithms deeply affect the lived\n                           experience of ordinary people. But this is not just an action-oriented change as\n                           computational systems can also introduce epistemological transformations in the\n                           constitution of concepts and ideas. However, a lack of public understanding of how\n                           algorithms work also makes them a source of distrust, especially concerning the way\n                           in which they can be used to create frames or channels for social and individual\n                           behaviour. This public concern has been magnified by election hacking, social media\n                           disinformation, data extractivism, and a sense that Silicon Valley companies are out\n                           of control. The wide adoption of algorithms into so many aspects of peoplesâ lives,\n                           often without public debate, has meant that increasingly algorithms are seen as\n                           mysterious and opaque, when they are not seen as inequitable or biased. Up until\n                           recently it has been difficult to challenge algorithms or to question their\n                           functioning, especially with wide acceptance that softwareâs inner workings were\n                           incomprehensible, proprietary or secret (cf. open source). Asking why an algorithm\n                           did what it did often was not thought particularly interesting outside of a strictly\n                           programming context. This meant that there has been a widening explanatory gap in\n                           relation to understanding algorithms and their effect on peoplesâ lived experiences.\n                           This paper argues that Critical Code Studies offers a novel field for developing\n                           theoretical and code-epistemological practices to reflect on the explanatory deficit\n                           in modern societies from a reliance on information technologies. The challenge of\n                           new\n                           forms of social obscurity from the implementation of technical systems is heightened\n                           by the example of machine learning systems that have emerged in the past decade. A\n                           key methodological contribution of this paper is to show how concept formation, in\n                           this case of the notion of âtoxicity,â can be traced through key categories and\n                           classifications deployed in code structures (e.g. modularity and layering software)\n                           but also how these classifications can appear more stable than they actually are by\n                           the tendency of software layers to obscure even as they reveal. How a concept such\n                           as\n                           âtoxicityâ can be constituted through code and discourse and then used\n                           unproblematically is revealing in relation to both its technical deployment but also\n                           for a possible computational sociology of knowledge. By developing a broadened notion\n                           of explainability, this paper argues that critical code studies can make important\n                           theoretical, code-epistemological and methodological contributions to digital\n                           humanities, computer science and related disciplines.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Legibility and Critical AI"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Nonsense Code: A Nonmaterial Performance",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000702/000702.html",
+    "authors": "Barry Rountree, Lawrence Livermore National Laboratory; William Condee, Ohio University",
+    "author_list": [
+      "Barry Rountree, Lawrence Livermore National Laboratory",
+      "William Condee, Ohio University"
+    ],
+    "abstract": "Critical Code Studies often relies on the textual representation of code in order\n                           to\n                           derive extra-textual significance, with less focus on how code performs and in what\n                           contexts. In this paper we analyze three case studies in which a literal reading of\n                           each programâs code is effectively nonsense. In their performance, however, the\n                           programs generate meaning. To discern this meaning, we use the framework of\n                           nonmaterial performance (NMP), which is based on four tenets: code abstracts, code\n                           performs, code acts within a network, and code is vibrant. We begin with what is to\n                           our knowledge the oldest example of nonsense code: a program (now lost) from the\n                           1950s that caused a Univac 1 computer to hum âHappy\n                           Birthdayâ. Second, we critique Firestarter, a processor stress test from\n                           the Technical University of Dresden. Finally, we analyze one of the family of\n                           processor power side-channel attacks known collectively as Platypus. In each case,\n                           the text of the code is a wholly unreliable guide to its extra-textual significance.\n                           This paper builds on work in Critical Code Studies by bringing in methodologies from\n                           actor-network theory and political science, examining code from a performance-studies\n                           perspective and with expertise from computer science. Code can certainly be read as\n                           literature, but ultimately it is text written to be performed. Imagining and\n                           observing the performance forces the critic to engage with the code in its own\n                           network. The three examples we have chosen to critique here are outliers---very\n                           little code in the world is purposed to manipulate the physical machine. Nonsense\n                           shows us the opportunity that nonmaterial performance creates: to decenter text from\n                           privileged position and to recenter code as a performance.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Legibility and Critical AI"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "ááá¦á­á¯á¦áá²á á«á¥ááá¨á¦ááá²áá¦á³áá½ | acahkipehikana mÃ¢mitoneyihicikanihkÃ¢nihk |\n                        \t\t\t\t\tProgramming with Cree# and Ancestral Code:\n                        \t\t\t\t\tNehiyawewin Spirit Markings in an Artificial Brain",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000699/000699.html",
+    "authors": "Jon Corbett, Simon Fraser University",
+    "author_list": [
+      "Jon Corbett, Simon Fraser University"
+    ],
+    "abstract": "In this article, I discuss my project âAncestral\n                           \t\t\t\t\tCodeâ, which consists of an integrated development\n                           \t\t\t\t\t\tenvironment (IDE) and the Nehiyaw (Plains Cree) based programming\n                           \t\t\t\t\tlanguages called Cree# (pronounced: Cree-Sharp) and\n                           \t\t\t\t\t\tááá§ (Ã¢cimow).\n                           \t\t\t\t\tThese languages developed in response to western perspectives on human-computer\n                           \t\t\t\t\trelationships, which I challenge and reframe in Nehiyaw/Indigenous contexts.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Languages and Linguistics"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "The Less Humble\n                        Programmer",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000698/000698.html",
+    "authors": "Daniel Temkin, Bard College",
+    "author_list": [
+      "Daniel Temkin, Bard College"
+    ],
+    "abstract": "Esoteric programming languages (esolangs) break from the norms of language design\n                           by\n                           explicitly refusing practicality and clarity. While some go even further and make\n                           code impossible to write (e.g. Unnecessary), others (e.g. Malboge) retains the\n                           ability to express functional and reliable code, despite the seeming disorder of the\n                           language. To understand the conversation these languages are having, we must look\n                           at\n                           how they challenge or re-affirm wider ideas in programming culture and in how\n                           computer science is taught: specifically the sometimes-contradictory aesthetics of\n                           Humbleness and Computational Idealism.",
+    "publication_date": "2023-07-20",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Code Languages and Linguistics"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "The Explainability Turn",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000685/000685.html",
+    "authors": "David M. Berry, University of Sussex",
+    "author_list": [
+      "David M. Berry, University of Sussex"
+    ],
+    "abstract": "How can we know what our computational infrastructures are doing to us? More to\n                           the point, how can we have any confidence that their effects on our minds are\n                           positive rather than negative? Certainly, it is the case that digital\n                           infrastructures combined with spatial and temporal organisation create forms of\n                           digitally-enabled structures that serve to change the cognitive capacity of\n                           humans. How then to assess these new digital infrastructures and machine\n                           learning systems? One of the most difficult tasks facing the critical theorist\n                           today is understanding the delegation and prescription of agency in digital\n                           infrastructures. These are capital intensive systems and hence tend to be\n                           developed by corporations or governments in order to combine multiple systems\n                           into a single unity. The systems they build are often difficult if not\n                           impossible to understand and require the public to trust but not to be able to\n                           verify the system decisions. In contrast, recent moves to assuage worries over\n                           the opaque and threatening potential of computation have been partially\n                           addressed through a new legal right to challenge algorithms and their decisions.\n                           This requirement, termed âexplainability,â I suggest might contribute to\n                           tool criticism within digital humanities for investigating and potentially\n                           challenging these assemblages and creating a potential for democratic\n                           contestation.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Distant Reading and Viewing: âBig\n                        Questionsâ in Digital Art History and Digital Literary Studies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000686/000686.html",
+    "authors": "Ruta Binkyte, Inria Saclay - Ãle-de-France Research Centre, Institut Polytechnique\n                        de Paris",
+    "author_list": [
+      "Ruta Binkyte, Inria Saclay - Ãle-de-France Research Centre, Institut Polytechnique\n                        de Paris"
+    ],
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Tool criticism\n                        in practice. On methods, tools and aims of computational literary\n                        studies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000687/000687.html",
+    "authors": "J. Berenike Herrmann, UniversitÃ¤t Bielefeld; Anne-Sophie Bories, University of Basel;\n                        Francesca Frontini, CNR - Istituto di Linguistica Computazionale A. Zampolli; ClÃ¨mence\n                        Jacquot; Steffen PielstrÃ¶m, University of WÃ¼rzburg; Simone Rebora, Johannes Gutenberg\n                        University Mainz; Geoffrey Rockwell, University of Alberta; StÃ©fan Sinclair",
+    "author_list": [
+      "J. Berenike Herrmann, UniversitÃ¤t Bielefeld",
+      "Anne-Sophie Bories, University of Basel",
+      "Francesca Frontini, CNR - Istituto di Linguistica Computazionale A. Zampolli",
+      "ClÃ¨mence\n                        Jacquot",
+      "Steffen PielstrÃ¶m, University of WÃ¼rzburg",
+      "Simone Rebora, Johannes Gutenberg\n                        University Mainz",
+      "Geoffrey Rockwell, University of Alberta",
+      "StÃ©fan Sinclair"
+    ],
+    "abstract": "This paper is a case-driven contribution to the discussion on the method-theory\n                           relationship in practices within the field ofÂ Computational Literary\n                           StudiesÂ (CLS). Progress in this field dedicated to the computational\n                           analysis of literary texts has long revolved around the new, digital tools:\n                           tools, as computational devices for analysis, have had here a comparatively\n                           strong status as research entities of their own, while their ontological status\n                           has remained unclear to the day. As a rule, they have widely been imported from\n                           the fields of data science and NLP, while less often being hand-tailored to\n                           specific tasks within interdisciplinary settings. Although studies within CLS\n                           are evolving to both a higher degree of specialization in method (going beyond\n                           the limitations of out-of-the-box tools) and a stronger theoretical modeling,\n                           the technological dimension remains a defining factor. An unreflective adoption\n                           of technology in the shape of tools can compromise the plausibility and the\n                           reproducibility of the results produced using these tools.Â \n                           Our paper presents a multi-faceted intervention to the discussion around tools,\n                           methods, and the research questions that are answered with them. It presents\n                           research perspectives first conceived at the ADHO SIG-DLS workshop Anatomy of tools: A closer look at textual DH\n                              methodologies that took place in Utrecht in July 2019. At that\n                           event, the authors discussed selected case studies to address tool criticism\n                           from several angles. Our goal was to leverage a tool-critical perspective, in\n                           order to âtake stock, reflect upon and critically comment\n                           upon our own practicesâ within CLS. Â \n                           We identifiedÂ TextomÃ©trie, Stylometry, and\n                           Semantic Text MiningÂ as three central types of hands-on CLS.\n                           For each of these sub-fields, we asked:Â What are our tools and\n                           methods-in-use? What are the implications of using a tool-oriented\n                           perspective as opposed to a methodology-oriented one? How do either relate\n                           to research questions and theory? These questions were explored by\n                           case-studies on an exemplary basis.\n                           The unifying perspective of this paper is an applied tool criticismÂ â a critical\n                           inquiry leveraged towards crucial dimensions of CLS practices. Here we\n                           re-compose the original oral papers and add entirely new sections to it, to\n                           create a useful overview of the issue through a combination of perspectives.\n                           While we elaborated the thematic connections between the individual case\n                           studies, we hope the interactive spirit of an exemplary exchange remains\n                           palpable: individual research perspectives shape the case studies reported\n                           forÂ TextomÃ©trie, Stylometry and Semantic\n                           Text Mining, are complemented by further studies showcasing\n                           CLS-specific perspectives\n                           onÂ replicabilityÂ andÂ domain-specific research, and\n                           a short section discussing aÂ tool inventoryÂ as a practical,\n                           community-based incarnation ofÂ tool criticism.Â \n                           The article reflects thus a rich array of perspectives on tool\n                           criticism, including the complementary perspective of tool\n                           defense â arguing that we need tools and methods as a basic common\n                           ground on how to carry out fundamental operations of analysis and interpretation\n                           within a community.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Slow Listening: DigitalÂ Tools for Voice\n                        Studies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000688/000688.html",
+    "authors": "Marit J. MacArthur, University of California, Davis; Lee M. Miller, University of\n                        California, Davis",
+    "author_list": [
+      "Marit J. MacArthur, University of California, Davis",
+      "Lee M. Miller, University of\n                        California, Davis"
+    ],
+    "abstract": "Sound studies in general, and voice studies in particular, present particular\n                           challenges for digital humanities scholarship. The software tools available to\n                           digital humanists who want to study performative speech are less familiar and\n                           less developed for our uses, and the user base is also much smaller than for\n                           text mining or network analysis. This article provides a critical narrative of\n                           our research and an outline of our methodology, in applying, developing and\n                           refining tools for the analysis of pitch and timing patterns in recorded\n                           performances of literary texts. The primary texts and audio considered are\n                           poetry readings, but the tools and methods can and have been applied more widely\n                           to podcasts, talking books, political speeches, etc.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Bias in Big Data, Machine Learning and AI: What\n                        Lessons for the Digital Humanities?",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000689/000689.html",
+    "authors": "Andrew Prescott, University of Glasgow",
+    "author_list": [
+      "Andrew Prescott, University of Glasgow"
+    ],
+    "abstract": "This article surveys the ways in which issues of race and gender bias emerge in\n                           projects involving the use of predictive analytics, big data and artificial\n                           intelligence (AI). It analyses some of the reasons biased results occur and\n                           argues for the importance of open documentation and explainability in combatting\n                           these inequities. Digital humanities can make a significant contribution in\n                           addressing these issues. This article was written in late 2020, and discussion\n                           and public debate about AI and bias has moved on enormously since the article\n                           was completed. Nevertheless, the fundamental proposition of this article has\n                           become even more important and pressing as debates around AI have progressed â\n                           namely, that as a result of the development of big data and AI, it is vital to\n                           foster critical and socially aware approaches to the construction and analysis\n                           of data. The greatest threat to humanity from AI comes not from autonomous\n                           killer robots but rather from the social dislocation and injustices caused by an\n                           overreliance on poorly designed and badly documented commercial black boxes to\n                           administer everything from health care to public order and crime.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "The Politics of Tools",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000690/000690.html",
+    "authors": "Stephen Ramsay, University of Nebraska-Lincoln",
+    "author_list": [
+      "Stephen Ramsay, University of Nebraska-Lincoln"
+    ],
+    "abstract": "A consideration of the political meaning of software that tries to add greater\n                           philosophical precision to statements about the politics of tools and tool\n                           building in the humanities. Using Michael Oakeshott's formulations of the âpolitics\n                           of faithâ and the âpolitics of skepticism,â it suggests\n                           that while declaring our tools be morally or political neutral may be obvious\n                           fallacious, it is equally problematic to suppose that we can predict in advance\n                           the political formations that will arise from our tool building. For indeed (as\n                           Oakeshott suggests), the tools themselves give rise to what is politically\n                           possible.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Sentiment Analysis in Literary Studies. A\n                        Critical Survey",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000691/000691.html",
+    "authors": "Simone Rebora, Johannes Gutenberg University Mainz",
+    "author_list": [
+      "Simone Rebora, Johannes Gutenberg University Mainz"
+    ],
+    "abstract": "The article sets up a critique of Sentiment Analysis (SA) tools in literary\n                           studies, both from a theoretical and a computational point of view. In the first\n                           section, a possible use of SA in narratology and reader response studies is\n                           discussed, highlighting the gaps between literary theories and computational\n                           models, and suggesting possible solutions to fill them. In the second section, a\n                           stratified taxonomy of SA tools is proposed, which distinguishes: (1) the\n                           emotion theory adopted by the tool; (2) the method used to build the emotion\n                           resources; (3) the technique adopted to accomplish the analysis. A critical\n                           survey of six representative SA tools for literary studies (Syuzhet, Vader,\n                           SentiArt, SEANCE, Stanford SA, and Transformers Pipelines) closes the\n                           article.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Unpacking tool criticism as practice, in\n                        practice",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000692/000692.html",
+    "authors": "Karin van Es, Utrecht University",
+    "author_list": [
+      "Karin van Es, Utrecht University"
+    ],
+    "abstract": "Thanks to easy-to-use data analysis tools and digital infrastructures, even those\n                           humanities scholars who lack programming skills can work with large-scale\n                           empirical datasets in order to disclose patterns and correlations within them.\n                           Although empirical research trends have existed throughout the history of the\n                           humanities , these recently emergent possibilities have\n                           revived an empiricist attitude among humanities scholars schooled in more\n                           critical and interpretive traditions. Replying to calls for a\n                           critical digital humanities \n                           , this paper explores âtool\n                           criticismâ\n                           â a critical attitude required of digital humanities\n                           scholars when working with computational tools and digital infrastructures.\n                           First, it explores tool criticism as a response to instrumentalism in the\n                           digital humanities and proposes it to be part of what a critical digital\n                           humanities does. Second, it analyses tool criticism as practice, in practice.\n                           Concretely, it discusses two critical makingâinspired workshops in which\n                           participants explored the affordances of digital tools and infrastructures and\n                           their underlying assumptions and values. The first workshop focused on âgames-as-toolsâ\n                           . Participants in the workshop engaged with the\n                           constraints, material and mechanical, of a card game by making modifications to\n                           it. In the second workshop, drawing on the concept of âdigital infrapunctureâ\n                           , participants examined digital infrastructure in\n                           terms of capacity and care. After first identifying âhurtâ in a chat\n                           environment, they then designed bots to intervene in that hurt and offer\n                           relief.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Computational Paremiology: Charting the temporal, ecological dynamics of proverb use\n                     in books, news articles, and tweets",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000676/000676.html",
+    "authors": "Ethan Davis, Computational Story Lab, Vermont Complex Systems Center, MassMutual Center\n                     of Excellence for Complex Systems and Data Science, Vermont Advanced Computing Core,\n                     Watzek Library, Lewis & Clark College; Christopher Danforth, Computational Story Lab,\n                     Vermont Complex Systems Center, MassMutual Center of Excellence for Complex Systems\n                     and Data Science, Vermont Advanced Computing Core, Department of Mathematics & Statistics,\n                     University of Vermont; Wolfgang Mieder, Department of German & Russian, University\n                     of Vermont; Peter Sheridan Dodds, Computational Story Lab, Vermont Complex Systems\n                     Center, MassMutual Center of Excellence for Complex Systems and Data Science, Vermont\n                     Advanced Computing Core, Department of Computer Science, University of Vermont, Santa\n                     Fe Institute",
+    "author_list": [
+      "Ethan Davis, Computational Story Lab, Vermont Complex Systems Center, MassMutual Center\n                     of Excellence for Complex Systems and Data Science, Vermont Advanced Computing Core,\n                     Watzek Library, Lewis & Clark College",
+      "Christopher Danforth, Computational Story Lab,\n                     Vermont Complex Systems Center, MassMutual Center of Excellence for Complex Systems\n                     and Data Science, Vermont Advanced Computing Core, Department of Mathematics & Statistics,\n                     University of Vermont",
+      "Wolfgang Mieder, Department of German & Russian, University\n                     of Vermont",
+      "Peter Sheridan Dodds, Computational Story Lab, Vermont Complex Systems\n                     Center, MassMutual Center of Excellence for Complex Systems and Data Science, Vermont\n                     Advanced Computing Core, Department of Computer Science, University of Vermont, Santa\n                     Fe Institute"
+    ],
+    "abstract": "Proverbs are an essential component of language and culture, and though much attention\n                        has been paid to their history and currency, there has been comparatively little\n                        quantitative work on changes in the frequency with which they are used over time.\n                        With\n                        wider availability of large corpora reflecting many diverse genres of documents, it\n                        is\n                        now possible to take a broad and dynamic view of the importance of the proverb. Here,\n                        we\n                        measure temporal changes in the relevance of proverbs within four corpora, differing\n                        in\n                        kind, scale, and time frame: Millions of books over centuries; thousands of books\n                        over\n                        centuries; millions of news articles over twenty years; and billions of tweets over\n                        a\n                        decade. While similar methodologies abound lately, they have not yet been performed\n                        using comprehensive phraseological lexica (here, The Dictionary of\n                           American Proverbs). We show that beyond simple partitioning of texts into words,\n                        searches for culturally significant phrases can yield distinct insights from the same\n                        corpora. Comparative analysis between four commonly used corpora show that each reveals\n                        its own relationship to the phenomena being studied. We also find that the frequency\n                        with which proverbs appear in texts follows a similar distribution to that of individual\n                        words.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Historical GIS and\n                     Guidebooks: A Scalable Reading of Czechoslovak Tourist Attractions",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000679/000679.html",
+    "authors": "Sune Bechmann Pedersen, Stockholm University; Mathias Johansson, Lund University",
+    "author_list": [
+      "Sune Bechmann Pedersen, Stockholm University",
+      "Mathias Johansson, Lund University"
+    ],
+    "abstract": "This article demonstrates the value of âscalable readingâ of historical travel\n                        guides, combining traditional close reading with computer-assisted distant reading.\n                        Aiming to scrutinize the persistence of older tourist attractions under communism,\n                        we\n                        analyse guidebooks intended for similar audiences but produced under different\n                        political regimes. More specifically, we compare three travel guides to the same\n                        geographical area produced between 1905 and 1959: one to communist cold war\n                        Czechoslovakia, one to democratic interwar Czechoslovakia, and one to the\n                        Habsburg-era Czech lands and Slovakia. We analyse the geographic distribution of\n                        attractions by geolocating the guidebook toponyms and visualizing them with\n                        Geographic Information Systems (GIS). This distant reading is complemented with a\n                        hermeneutic analysis grounded in a close reading of the guidebook text. The\n                        combination of these approaches documents the similarities in the symbolic\n                        representation of the countryâs attractions across political caesuras and provides\n                        a\n                        methodological template for future explorations of travel guides with historical\n                        GIS.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "An Integral Web-map for the Analysis of Spatial\n                     Change over Time in a Complex Built Environment: Digital Samos",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000652/000652.html",
+    "authors": "EstefanÃ­a LÃ³pez Salas, Universidade da CoruÃ±a",
+    "author_list": [
+      "EstefanÃ­a LÃ³pez Salas, Universidade da CoruÃ±a"
+    ],
+    "abstract": "The paper focuses on a prototype interactive web-map developed for the presentation\n                        and dissemination of architectural transformations at the monastic site of San JuliÃ¡n\n                        de Samos in north-western Spain. The paperâs central argument offers a response to\n                        questions regarding why and how to create an interactive web-map in the field of\n                        architectural history through a particular case study. The paper is organized into\n                        three main parts. It first presents the project focus on spatiotemporal analysis of\n                        a\n                        centuries-old Spanish monastic site. Second part is devoted to the specific domain\n                        of\n                        web-mapping tools and why they can help us to better make sense of complex built\n                        environments that humans have formed and re-formed over time. After that, we explain\n                        how we faced the process of creating an integral scientific web-map that goes beyond\n                        static 2D representations of a multi-layered past physical realm in a definitive\n                        publication, the challenges we faced, and the proposed future developments. The\n                        prototype web-map of Digital Samos integrates the graphic features of spatial objects\n                        with source data in a web publication platform where the reader is granted accessed\n                        to fully uncover, interact with, and learn about a historically rich monastic\n                        palimpsest.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "SEDES: Metrical Position in Greek\n                     \t\t\t\t\tHexameter",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000675/000675.html",
+    "authors": "Stephen A. Sansom, Florida State University; David Fifield, Independent Scholar",
+    "author_list": [
+      "Stephen A. Sansom, Florida State University",
+      "David Fifield, Independent Scholar"
+    ],
+    "abstract": "This article outlines the processes of SEDES, a program that automatically\n                        \t\t\t\t\tidentifies, quantifies, and visualizes the metrical position of lemmata in\n                        \t\t\t\t\tancient Greek hexameter poetry; and gives examples of its application to\n                        \t\t\t\t\tinvestigate the effects of metrical position on poetic features such as\n                        \t\t\t\t\tformularity, expectancy, and intertextuality.",
+    "publication_date": "2023-05-31",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Automatic\n                     Identification of Rhetorical Elements in classical Arabic Poetry",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000673/000673.html",
+    "authors": "Heyam Abd Alhadi, University of Haifa; Ali Ahmad Hussein, University of Haifa; Tsvi\n                     Kuflik, University of Haifa",
+    "author_list": [
+      "Heyam Abd Alhadi, University of Haifa",
+      "Ali Ahmad Hussein, University of Haifa",
+      "Tsvi\n                     Kuflik, University of Haifa"
+    ],
+    "abstract": "A novel, rule-based, automatic framework for identifying rhetorical elements in\n                        classical Arabic poetry is described. Since rule-based approaches have well-known\n                        limitations, it is proposed as an interim solution until a sufficient quantity of\n                        annotated text has been amassed with which to train a machine-learning algorithm.\n                        The\n                        manual process of identifying rhetorical features in classical Arabic poetry is both\n                        time-consuming and requires high-level expertise in Arabic literature. Hence, an\n                        automatic recognition system will solve this challenge. Automatic identification is,\n                        however, challenging, mainly because there is no existing annotated corpus with which\n                        to train a machine-learning-based classifier. The framework proposed here combines\n                        natural language-processing techniques with a rule-based reasoning approach, and will\n                        continually improve as more examples become available. It is intended as an initial\n                        step toward building the essential annotated corpus. Its focus is 20 rhetorical\n                        elements, all of importance according to classical Arabic rhetoricians, and it\n                        achieves the extremely encouraging result of an overall F-measure of 0.902.",
+    "publication_date": "2023-07-07",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Language,\n                     Materiality, and Digital NeapolitanitÃ¡",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000680/000680.html",
+    "authors": "Cristina Migliaccio, CUNY Medgar Evers College",
+    "author_list": [
+      "Cristina Migliaccio, CUNY Medgar Evers College"
+    ],
+    "abstract": "Southern Italian digital humanist Domenico Fiormonte has argued that âDH isâ¦a discipline\n                        and academic discourse dominated materially by an\n                        Anglo-American Ã¨lite and intellectually by a mono-cultural viewâ\n                        and has repeatedly called for a digital\n                        humanities that âimprove[s] and cultivate[s] the marginsâ¦[giving]\n                        more attention [to] variegated cultural and and linguistic cultural\n                        diversityâ\n                        . Similarly, Crystal Hall points out that\n                        both the Digital Humanities and Italian Studies âhave struggled\n                        with inclusivity and the representation for traditionally marginalized\n                        voicesâ¦[though] both fields offer tools and materials of study that can assist in\n                        [a] transformationâ\n                        . This article takes up the work of these\n                        scholars in its investigation of the Neapolitan language on YouTube. According to\n                        UNESCO, the Neapolitan language is a vulnerable language because the number of\n                        speakers has been decreasing steadily in Southern Italy, forecasting the eventual\n                        extinction of the Southern Italian language. UNESCOâs categorization of Neapolitan\n                        as\n                        âvulnerableâ is problematic because it only accounts for speakers in Southern\n                        Italy and not in the Italian diaspora, which involves a physical relocation of\n                        Neapolitans to other parts of the world such as Australia and the United States. It\n                        is also problematic because it indicates that Italians either in Italy or in the\n                        diaspora may no longer want to speak Neapolitan. A Neapolitan digital diaspora,\n                        unaccounted for in UNESCO statistics, also exists on social media, which may include\n                        Neapolitans in Italy and abroad but also may include first-generation Italians,\n                        heritage-language speakers, and other-culture people fluent or familiar with the\n                        language. In this article, I explore how usages of Neapolitan-Italian language on\n                        YouTube might counter the linguistic and cultural subordination of Neapolitans.",
+    "publication_date": "2023-06-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 2,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/2/index.html",
+    "language": "en]Â",
+    "title": "Machine Learning Techniques For Analyzing Inscriptions From Israel",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/2/000681/000681.html",
+    "authors": "Daiki Tagami, Columbia University; Michael Satlow, Brown University",
+    "author_list": [
+      "Daiki Tagami, Columbia University",
+      "Michael Satlow, Brown University"
+    ],
+    "abstract": "The date of artifacts is an important factor for scholars to get a further understanding\n                        of culture and society of the past. However, many\n                        artifacts are damaged over time, and we can often only get fragments of\n                        information regarding the original artifact. Here, we use the\n                        inscription data from Israel as a model dataset and compare the\n                        performances of eleven commonly used regression models. We find that the\n                        random forest model would be the optimal machine learning model to\n                        predict the year of inscriptions from tabular data. We further show how\n                        we can make interpretations from the machine learning prediction model\n                        through a variance important plot. This research shows an overview of\n                        how machine learning techniques could be used to resolve digital\n                        humanities problems by using the Inscription of Israel/Palestine dataset\n                        as a model dataset",
+    "publication_date": "2023-06-21",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "2"
+  }
+]

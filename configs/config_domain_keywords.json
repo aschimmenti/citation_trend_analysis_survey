@@ -1,0 +1,51 @@
+{
+  "Biomedical": ["biomedical", "medical", "clinical", "health", "healthcare", "medicine", "patient"],
+  "Drug Discovery": ["drug", "pharmaceutical", "drug discovery", "drug repurposing", "medication", "therapeutic"],
+  "Disease & Diagnosis": ["disease", "diagnosis", "pathology", "syndrome", "disorder", "clinical diagnosis"],
+  "Genomics & Biology": ["genomics", "biological", "bioinformatics", "genetics", "molecular", "protein"],
+  
+  "Digital Humanities": ["digital humanities", "computational humanities", "humanities computing"],
+  "Cultural Heritage": ["cultural heritage", "heritage", "cultural", "glam", "museum", "archive", "library"],
+  "Historical": ["historical", "historical texts", "archival", "manuscript", "ancient", "medieval", "archaeological"],
+  "Literary": ["literary", "literature", "narrative", "fiction", "poetry", "author", "book"],
+  "Art & Music": ["art", "art history", "visual", "music", "musical", "painting", "sculpture", "artistic"],
+  
+  "Educational": ["educational", "education", "learning", "student", "teacher", "academic", "university"],
+  "E-learning": ["e-learning", "online learning", "mooc", "educational technology", "learning management"],
+  "Scientific Research": ["scientific", "research", "scholarly", "publication", "academic paper", "citation"],
+  
+  "Manufacturing": ["manufacturing", "production", "industrial", "factory", "process", "quality control"],
+  "Engineering": ["engineering", "mechanical", "electrical", "civil", "software engineering"],
+  "Supply Chain": ["supply chain", "logistics", "procurement", "inventory", "distribution"],
+  "Quality Management": ["quality", "quality control", "quality assurance", "compliance", "standards"],
+  
+  "Software Engineering": ["software", "programming", "code", "development", "software development"],
+  "Cybersecurity": ["security", "cybersecurity", "cyber", "privacy", "encryption", "threat"],
+  "IoT & Sensors": ["iot", "internet of things", "sensor", "smart device", "embedded"],
+  "Digital Twin": ["digital twin", "simulation", "virtual model", "digital replica"],
+  
+  "Financial": ["financial", "finance", "banking", "investment", "economic", "fintech"],
+  "Business Intelligence": ["business", "corporate", "enterprise", "commercial", "market", "customer"],
+  "E-commerce": ["e-commerce", "retail", "shopping", "marketplace", "consumer"],
+  "Risk Management": ["risk", "risk management", "fraud", "compliance", "regulatory"],
+  
+  "Legal": ["legal", "law", "judicial", "court", "legislation", "legal document"],
+  "Government": ["government", "public", "policy", "governance", "administration"],
+  "Compliance": ["compliance", "regulatory", "audit", "governance", "standard"],
+  
+  "Social Media": ["social media", "twitter", "facebook", "social network", "online social"],
+  "News & Media": ["news", "journalism", "media", "press", "article", "newspaper"],
+  "Digital Media": ["multimedia", "digital content", "content management", "publishing"],
+  
+  "Transportation": ["transportation", "traffic", "vehicle", "autonomous", "mobility", "logistics"],
+  "Smart City": ["smart city", "urban", "city", "municipal", "urban planning"],
+  "Automotive": ["automotive", "car", "vehicle", "driving", "autonomous vehicle"],
+  
+  "Environmental": ["environmental", "climate", "sustainability", "green", "carbon", "ecology"],
+  "Energy": ["energy", "renewable", "power", "electricity", "solar", "wind"],
+  "Agriculture": ["agricultural", "agriculture", "farming", "crop", "food", "precision agriculture"],
+  
+  "Tourism & Travel": ["tourism", "travel", "tourist", "hospitality", "destination"],
+  "Sports": ["sports", "athletic", "game", "competition", "performance"],
+  "Space & Aerospace": ["space", "aerospace", "satellite", "aviation", "flight"]
+}

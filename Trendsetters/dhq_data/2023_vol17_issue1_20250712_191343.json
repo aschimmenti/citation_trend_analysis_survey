@@ -1,0 +1,345 @@
+[
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Introduction to Special Issue: Project\n                        Resiliency in the Digital Humanities",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000671/000671.html",
+    "authors": "Martin Holmes, University of Victoria Humanities Computing and Media Centre; Janelle\n                        Jenstad, University of Victoria Department of English; J. Matthew Huculak, University\n                        of Victoria Advanced Research Services & Digital Scholarship Librarian",
+    "author_list": [
+      "Martin Holmes, University of Victoria Humanities Computing and Media Centre",
+      "Janelle\n                        Jenstad, University of Victoria Department of English",
+      "J. Matthew Huculak, University\n                        of Victoria Advanced Research Services & Digital Scholarship Librarian"
+    ],
+    "abstract": "This introduction to the Project Resiliency issue argues that we have work to do\n                           in getting projects to the point of being done and archivable. The Endings\n                           Project, a collaboration between three developers, three humanities scholars,\n                           and three librarians, arose from the maintenance burden accrued by the\n                           Humanities Computing and Media Centre at the University of Victoria and our\n                           desire to design projects that, from their inception, are ready for long-term\n                           archiving. After describing the events leading up to the Endings Symposium and\n                           briefly summarizing the articles in this issue, we discuss the necessity of a\n                           culture of constraint if we wish to preserve digital humanities projects in the\n                           same way that libraries preserve books.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Front Matter"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "The Stories\n                        \t\t\t\t\tWe Tell: Project Narratives, Project Endings, and the Affective Value of\n                        \t\t\t\t\tCollaboration",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000665/000665.html",
+    "authors": "Claire Battershill, University of Toronto",
+    "author_list": [
+      "Claire Battershill, University of Toronto"
+    ],
+    "abstract": "This paper considers the the affective and narrative dimensions of\n                           \t\t\t\t\tconsidering project lifespans. How do collaborators feel about endings and\n                           \t\t\t\t\thow does that impact project outcomes and project planning? How might we\n                           \t\t\t\t\tconsider digital projects as temporal and narrative forms deserving of\n                           \t\t\t\t\tanalysis? How do professional relationships, team dynamics, and precarious\n                           \t\t\t\t\tlabour conditions impact the longevity of projects? I argue in this paper\n                           \t\t\t\t\tthat in addition to thoughtful sustainability planning on the technical\n                           \t\t\t\t\tside, there is value in thinking from a literary perspective about digital\n                           \t\t\t\t\thumanities projects, about the stories and relationships we are making\n                           \t\t\t\t\talong with the websites, digital archives, databases, tools, marked-up\n                           \t\t\t\t\ttexts, maps, and innumerable other digital artifacts that arise from\n                           \t\t\t\t\tlarge-scale collaborations in this field. The provocation I offer is that\n                           \t\t\t\t\tapplying some of the discursive analytical structures of literary genres to\n                           \t\t\t\t\tthe construction of a digital project and foregrounding its human\n                           \t\t\t\t\tcomponents of affect and relation can also show a team its ideal duration\n                           \t\t\t\t\tand ending. Thinking about these matters requires a multi-dimensional\n                           \t\t\t\t\tapproach: we need to think beyond institutional repositories and mirror\n                           \t\t\t\t\tsites and consider the lived experience of project making and about the\n                           \t\t\t\t\tstructure of the stories we tell about digital work. The paper uses\n                           \t\t\t\t\texamples from two collaborative projects of different types and durations\n                           \t\t\t\t\tthat I have undertaken.Â",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "âNo Boutique or Fashionable Technologiesâ: Project\n                        \t\t\t\t\tDevelopment, Mentorship, and Sustainability in an Innovation-First\n                        \t\t\t\t\tWorld",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000660/000660.html",
+    "authors": "Constance Crompton, Department of Communication, University of Ottawa",
+    "author_list": [
+      "Constance Crompton, Department of Communication, University of Ottawa"
+    ],
+    "abstract": "In recent decades, university research has become bound up in the expectation\n                           of innovation, often at the expense of sustainability. As a guiding principle, innovation\n                           has shaped the goals of universities and funders; the recent turn to sustainability,\n                           signaled by the rise of data management plans and data deposit requirements, may indicate\n                           a welcome discursive shift. This article explores the interplay of knowledge creation\n                           and mentorship in the development of digital humanities research projects, with the\n                           aim of articulating how to resolve the artificial tension between innovation and sustainability.\n                           While often framed in opposition to each other, or used in a neoliberal framework\n                           to force researchers to do more with fewer resources, innovation and sustainability\n                           can, this article argues, be dual goals in the development of lasting digital humanities\n                           scholarship, with a focus on XML serializationsâ role in this scholarly ecosystem.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Academics Retire\n                        \t\t\t\t\tand Servers Die: Adventures in the Hosting and Storage of Digital Humanities\n                        \t\t\t\t\tProjects",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000669/000669.html",
+    "authors": "James Cummings, Newcastle University",
+    "author_list": [
+      "James Cummings, Newcastle University"
+    ],
+    "abstract": "This article examines the technical development and afterlives of two projects,\n                           \t\t\t\t\t\ttheÂ CURSUSÂ project (2000-2003) and theÂ William\n                              \t\t\t\t\t\t\tGodwinâs Diary project (2007-2010) to undertake case\n                           \t\t\t\t\tstudies in problems relating to hosting and storage of digital humanities\n                           \t\t\t\t\tprojects. In both cases a combination of outside events or project decisions\n                           \t\t\t\t\tnegatively impacted the project. This was discussed as part of a symposium for\n                           \t\t\t\t\ttheÂ Endings Principles for Digital Longevity and reflects on whether following\n                           \t\t\t\t\tthese principles would have benefited these projects. Overall, the case is made\n                           \t\t\t\t\tthat we should always be planning for events that could affect the\n                           \t\t\t\t\tsustainability of digital research projects.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "The Dangers\n                        \t\t\t\t\tof Disappearance, the Opportunities of Recovery",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000670/000670.html",
+    "authors": "Sara Diamond, OCAD University Faculty of Arts & Science",
+    "author_list": [
+      "Sara Diamond, OCAD University Faculty of Arts & Science"
+    ],
+    "abstract": "This essay considers two archives and their traces: the Banff New Media Institute\n                           (BNMI) and the Daniel Langlois Foundation (DLF). Both archives are the product of\n                           transitory but significant initiatives in the media arts and digital media context.\n                           Both suffered unanticipated project endings due to institutional and human agency\n                           and are now in varying stages of recovery and rediscovery. A third personal artistic,\n                           cultural, and social history collection â the Sara Diamond Fonds at VIVO Media Art\n                           Centre's Crista Dahl Library and Archive â seeks lessons from the endings of those\n                           first two archives; administrators of this third archive have developed a dynamic\n                           partnership strategy to prevent the same issues that resulted in the disappearance\n                           of the BNMI and DLF archives.[1] In the instances of the BNMI and DLF, disappearance\n                           has meant the removal from public access. Disappearance has a second meaning in the\n                           context of digital media whether online or platform (such as CDs, DVDs)",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Doing it for\n                        \t\t\t\t\tOurselves: The New Archive Built by and Responsive to the Researcher",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000667/000667.html",
+    "authors": "Nick Thieberger, School of Languages and Linguistics, University of Melbourne, Australia",
+    "author_list": [
+      "Nick Thieberger, School of Languages and Linguistics, University of Melbourne, Australia"
+    ],
+    "abstract": "In this paper I address the following research questions in the context of having\n                           \t\t\t\t\tbuilt a research data repository to safeguard cultural research data. How can\n                           \t\t\t\t\tthe PARADISEC team ensure the records we create in the course of our research\n                           \t\t\t\t\twill exist into the future and remain citable? How can our research data be made\n                           \t\t\t\t\tavailable for a wider public, most importantly for the people recorded and their\n                           \t\t\t\t\tdescendants? How can we prepare our students for this new approach to curation\n                           \t\t\t\t\tof primary research data so that they can build good methodology into their\n                           \t\t\t\t\tnormal research practice, with much more productive outcomes?",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "âFollow the Money?â: Funding and Digital\n                        \t\t\t\t\tSustainability",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000666/000666.html",
+    "authors": "Jessica Otis, Roy Rosenzweig Center for History and New Media, George Mason University",
+    "author_list": [
+      "Jessica Otis, Roy Rosenzweig Center for History and New Media, George Mason University"
+    ],
+    "abstract": "This essay will explore the role of soft and hard funding in the digital\n                           \t\t\t\t\thumanities, with particular attention paid to the ways funding intersects\n                           \t\t\t\t\twith sustainability. It will discuss a variety of types of soft funding\n                           \t\t\t\t\tavailable from public, private, and institutional sources, and the ways the\n                           \t\t\t\t\tneeds of funders can align with or compete with the desires of scholars.\n                           \t\t\t\t\tThe availability and sustainability of funding as project needs change over\n                           \t\t\t\t\ttime, along with funders' agendas, can influence project teams' decisions\n                           \t\t\t\t\tabout the direction a project will take, who leads it, who can contribute\n                           \t\t\t\t\tto it, what technology supports it, on what servers it is hosted, if and\n                           \t\t\t\t\twhen it can be updated, as well as if and where it will be preserved. Not\n                           \t\t\t\t\tconsidering the implications of financial support received can be\n                           \t\t\t\t\tdetrimental to both the project and the researchers involved. Seeking\n                           \t\t\t\t\tfunding should become part of wider strategies that enable the formation of\n                           \t\t\t\t\tmutually beneficial relationships, promising avenues of research, and\n                           \t\t\t\t\tsustainable revenue streams, rather than a time sink that explodes a\n                           \t\t\t\t\tproject's scope in ways that undermine the project.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "From Tamagotchis to Pet Rocks: On Learning to\n                        Love Simplicity through the Endings Principles",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000668/000668.html",
+    "authors": "Martin Holmes, University of Victoria Humanities Computing and Media Centre; Joey\n                        Takeda, Digital Humanities Innovation Lab, Simon Fraser University",
+    "author_list": [
+      "Martin Holmes, University of Victoria Humanities Computing and Media Centre",
+      "Joey\n                        Takeda, Digital Humanities Innovation Lab, Simon Fraser University"
+    ],
+    "abstract": "This article, by two of the technical leads on Project Endings, represents the\n                           culmination of all we have learned over the last few years, during which we have\n                           rescued over a dozen projects from death by software obsolescence and\n                           reconstituted them as entirely static, standalone websites with minimal\n                           dependencies. We now know a great deal, mostly from our own mistakes, about how\n                           not to build robust, long-lasting digital resources, and we have developed a set\n                           of principles, practices, and software tools which we believe provide solid\n                           defences against digital extinction. Below, we describe the institutional\n                           context within which Project Endings was born, and lay out methodically the\n                           guiding principles by which we now develop digital editions and other web\n                           resources.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Reference Rot\n                        \t\t\t\t\tin the Digital Humanities Literature: An Analysis of Citations Containing\n                        \t\t\t\t\tWebsite Links in DHQ",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000662/000662.html",
+    "authors": "Zach Coble, New York University Libraries; Jojo Karlin, New York University Libraries",
+    "author_list": [
+      "Zach Coble, New York University Libraries",
+      "Jojo Karlin, New York University Libraries"
+    ],
+    "abstract": "The ubiquity of the web has dramatically transformed scholarly communication.\n                           \t\t\t\t\tThe shift toward digital publishing has brought great advantages, including\n                           \t\t\t\t\tan increased speed of knowledge dissemination and a greater uptake in open\n                           \t\t\t\t\tscholarship. There is also an increasing range of scholarly material being\n                           \t\t\t\t\tcommunicated and referenced. References have expanded beyond books and\n                           \t\t\t\t\tarticles to include a broad array of assets consulted or created during the\n                           \t\t\t\t\tresearch process, such as datasets, social media content like tweets and\n                           \t\t\t\t\tblogs, and digital exhibitions. There are, however, numerous challenges\n                           \t\t\t\t\tposed by the transition to a constantly evolving digital scholarly\n                           \t\t\t\t\tinfrastructure. This paper examines one of those challenges: link rot. Link\n                           \t\t\t\t\trot is likely most familiar in the form of â404 Not Foundâ error\n                           \t\t\t\t\tmessages, but there are other less prominent obstacles to accessing web\n                           \t\t\t\t\tcontent. Our study examines instances of link rot in Digital Humanities Quarterly articles and its impact on the\n                           \t\t\t\t\tability to access the online content referenced in these articles after\n                           \t\t\t\t\ttheir publication.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "The Project\n                        \t\t\t\t\tEndings Interviews: A Summary of Methodological Foundations",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000661/000661.html",
+    "authors": "Emily Comeau, University of British Columbia",
+    "author_list": [
+      "Emily Comeau, University of British Columbia"
+    ],
+    "abstract": "Project Endings is a collaborative SSHRC-funded\n                           \t\t\t\t\tproject conducted by a team of faculty members, librarians, and programmers\n                           \t\t\t\t\tat the University of Victoria in BC, Canada, that explores questions about\n                           \t\t\t\t\tthe ending and archiving of digital humanities (DH) projects. The main\n                           \t\t\t\t\tgoals of Project Endings are to align the aims of faculty researchers and\n                           \t\t\t\t\tarchivists in the long-term curation and preservation of DH projects, and\n                           \t\t\t\t\tto develop practical tools to assist with the archiving of both data and\n                           \t\t\t\t\tinteractive elements of digital projects. To achieve these goals, we\n                           \t\t\t\t\tconducted a survey followed by a series of interviews with DH scholars\n                           \t\t\t\t\tacross Canada and internationally about their experiences ending and\n                           \t\t\t\t\tarchiving digital projects. In April 2021, we also hosted the Endings\n                           \t\t\t\t\tSymposium, where we brought together members of the Project Endings research team as well as a number of\n                           \t\t\t\t\tinterview participants to further discuss some of the issues facing DH\n                           \t\t\t\t\twork. This paper will summarize the methodological foundations of the\n                           \t\t\t\t\tProject Endings interviews and illustrate how these foundations have been\n                           \t\t\t\t\treflected in the interviews and subsequent analysis conducted by the Project Endings team. The interview process was\n                           \t\t\t\t\tguided by constructivist grounded theory, narrative inquiry, and\n                           \t\t\t\t\tphenomenology. These principles have allowed us to collaboratively\n                           \t\t\t\t\tco-construct knowledge with each other and with research participants. This\n                           \t\t\t\t\tpaper will discuss the ways in which knowledge has been co-constructed over\n                           \t\t\t\t\tthe course of the Project Endings interviews and analysis, as well as\n                           \t\t\t\t\tthrough the 2021 Endings Symposium.",
+    "publication_date": "2023-05-26",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1",
+    "section": "Articles"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "More than\n                     \t\t\t\t\tDistant Viewing: Qualitative Views on Machine Learning as an Automated\n                     \t\t\t\t\tAnalysis Method in Networked Climate Image Communication",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000654/000654.html",
+    "authors": "Paul Heinicker, University of Potsdam; Janna Kienbaum, University of Potsdam; Birgit\n                     Schneider, University of Potsdam",
+    "author_list": [
+      "Paul Heinicker, University of Potsdam",
+      "Janna Kienbaum, University of Potsdam",
+      "Birgit\n                     Schneider, University of Potsdam"
+    ],
+    "abstract": "Machine learning algorithms are increasingly used within the digital\n                        \t\t\t\t\thumanities as heuristic methods in image analysis. Automated image\n                        \t\t\t\t\trecognition methods and the sorting of image similarities provide access to\n                        \t\t\t\t\tlarge image inventories, which are made accessible to a human eye primarily\n                        \t\t\t\t\tvia visual distance methods. In this context, the visualisations as an\n                        \t\t\t\t\tinteractive interface represent only one 'end product' of a dense series of\n                        \t\t\t\t\tboth qualitative and quantitative methodological decisions within a\n                        \t\t\t\t\tresearch design. Especially these decision-making processes are the crucial\n                        \t\t\t\t\tpoints within DH research, since with them the boundaries of\n                        \t\t\t\t\tqualitative-image-scientific and quantitative-algorithmic approaches become\n                        \t\t\t\t\tperceptible. This article addresses the process of a semi-automated\n                        \t\t\t\t\tanalysis procedure of large image data sets using Google Images on climate\n                        \t\t\t\t\tchange as an example. It results from a case study on cross-cultural\n                        \t\t\t\t\tclimate image comparison by the mixed-methods research team anci.\n                        \t\t\t\t\t\thttps://anci.fh-potsdam.de/ With the help of t-SNE\n                        \t\t\t\t\tas a machine learning method for dimensionality reduction and the k-means\n                        \t\t\t\t\tclustering method, the methodological process from data visualisation to\n                        \t\t\t\t\tvisualization is made critically and reflectively transparent. The term\n                        \t\t\t\t\tpipeline serves as a metaphor for the methodological process.",
+    "publication_date": "2022-12-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Whitman Tracked Between Editions, Rossetti as a Complex Subversive, and the\n                     \t\t\t\t\tCollective Sense of Authorship: A Mixed Methods Accounting of a Hyperlinked\n                     \t\t\t\t\tâCalamusâ",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000657/000657.html",
+    "authors": "David Thomson, Independent Scholar",
+    "author_list": [
+      "David Thomson, Independent Scholar"
+    ],
+    "abstract": "I examine the influence of one literary text upon another by the open-source\n                        \t\t\t\t\tprogramming methodology of information science. In particular, I look at\n                        \t\t\t\t\thow the âCalamusâ sequence as rendered in the 1867 Leaves of Grass may be understood to be\n                        \t\t\t\t\ttopically present, although most of the sequence was removed and regrouped\n                        \t\t\t\t\tby William Michael Rossetti toward publishing the first British Whitman\n                        \t\t\t\t\tedition in the 1868 Poems by Walt Whitman. I\n                        \t\t\t\t\tfurther demonstrate the complement of theory testing as I examine the\n                        \t\t\t\t\tlaudatory and cautionary nature of the âCalamusâ poems. Those\n                        \t\t\t\t\tcelebrations and reservations about loving out of bounds may at once apply\n                        \t\t\t\t\teither to the radical inclusivity of a new republic or in same-sex love.\n                        \t\t\t\t\tWhile the utility of that laud-caution categorization remains tenuous,\n                        \t\t\t\t\tlooking at both the limitations and strengths of the approach demonstrate\n                        \t\t\t\t\tthe utility of employing a non-linear, even hypertextual sensibility\n                        \t\t\t\t\treadily available to readers who wish to encounter the social cognitive\n                        \t\t\t\t\tterrain of a literary work. On that terrain, I argue, readers can better\n                        \t\t\t\t\tunderstand a mind produced in time and responding to its time.",
+    "publication_date": "2022-12-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Radically Accessible Shakespeare: Cripping the\n                     Digital Shakespeare Canon through Universal Design and Disability Studies",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000659/000659.html",
+    "authors": "Christine M. Gottlieb, Cal State East Bay",
+    "author_list": [
+      "Christine M. Gottlieb, Cal State East Bay"
+    ],
+    "abstract": "The internet has vastly expanded access to Shakespeare resources, as well as the\n                        range of materials included in the Shakespeare canon. Online Shakespeare resources\n                        often focus on making Shakespeare more accessible to educators, students, and general\n                        audiences. Accessibility for people with disabilities, however, is not often\n                        mentioned. This article argues for making Shakespeare resources radically accessible\n                        and inclusive by incorporating both Universal Design approaches and Disability\n                        Studies perspectives. This dual approach emphasizes the importance of accessible\n                        technologies and the necessity of incorporating Disability Studies theories and\n                        methods, including contributions of Deaf and disabled artists and scholars and\n                        critical analyses of cultural representations of disability. While the\n                        overrepresentation of Shakespeare in digital space is problematic, the massive scope\n                        of Shakespeareâs online presence provides opportunities for radically transforming,\n                        or cripping, the digital canon. Cripping the digital Shakespeare canon involves\n                        centering accessibility, incorporating anti-ableist content, and promoting new\n                        methods of engaging with Shakespeare and digital spaces. Due to Shakespeareâs\n                        outsized presence, cripping the digital Shakespeare canon provides a significant\n                        avenue for advancing the accessibility and inclusivity of digital resources\n                        generally.",
+    "publication_date": "2022-12-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "Tiresias: A Novel Approach for Mining Book\n                     Indices",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000651/000651.html",
+    "authors": "Moshe Blidstein, University of Haifa; Daphne Raban, University of Haifa",
+    "author_list": [
+      "Moshe Blidstein, University of Haifa",
+      "Daphne Raban, University of Haifa"
+    ],
+    "abstract": "Tiresias (https://tiresias.haifa.ac.il/) is a free database designed and\n                        constructed as an efficient tool to access and understand ancient texts for\n                        research purposes. It uniquely associates end-of-book subject indices with the\n                        index locorum. Based on indices of about 460 scholarly books in fields such as\n                        history, religion, biblical studies and more, Tiresias is multilingual, contains\n                        about 140,000 subject tags and about 16.4 million references to ancient primary\n                        sources, including non-digitized sources. It is especially helpful for\n                        comparative research between areas, cultures or languages, or for scholars\n                        working on long-term trends, who are therefore less familiar with sources which\n                        are not in their area of specialization. The paper describes three usage\n                        scenarios employing this newly available resource as an integral part of\n                        historical research and study. Tiresias provides inspiration for the\n                        construction of other databases making use of multiple book indices in various\n                        areas of the humanities and social sciences.",
+    "publication_date": "2022-12-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "âThe Page Is an Image Again:â Bleedmapping as an Analysis Technique for Historical\n                     Newspapers",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000658/000658.html",
+    "authors": "Quintus van Galen, University of Amsterdam",
+    "author_list": [
+      "Quintus van Galen, University of Amsterdam"
+    ],
+    "abstract": "Analysis of historical periodicals through digital tools is still a predominantly\n                        text-based field. This paper seeks to expand the toolbox of researchers of these sources,\n                        and addresses the observed capability gap, by proposing a new technique for the discovery\n                        of appearance patterns in historical newspaper collections. It calls this technique\n                        Bleedmapping after the effect it produces, making it seem as if a multitude of pages\n                        have âbled throughâ each other and showing the greatest concentration of articles\n                        matching a chosen search parameter visually in an intuitive and easy to interpret\n                        manner. This approach greatly extends the toolbox of scholars by providing them a\n                        method to explore the metatextual and spatial context of the texts they study. Using\n                        a case study on Reynolds' Newspaper this article shows the value of Bleedmapping when\n                        used alongside a text-based LDA analysis, showing the prevalence of the British Empire\n                        in the paper's âNotices to Correspondentsâ.",
+    "publication_date": "2023-01-06",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "The case of the golden background, a virtual\n                     restoration and a physical reconstruction of the medieval Crucifixion of the Lindau\n                     Master (c. 1425)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000663/000663.html",
+    "authors": "Liselore Tissen, Leiden University and Delft University of Technology; Sanne Frequin,\n                     Utrecht University; Ruben Wiersma, Delft University of Technology",
+    "author_list": [
+      "Liselore Tissen, Leiden University and Delft University of Technology",
+      "Sanne Frequin,\n                     Utrecht University",
+      "Ruben Wiersma, Delft University of Technology"
+    ],
+    "abstract": "Cleaning and provisional restoration treatments on The\n                           Crucifixion (1425) revealed that the visible azurite layer obscures an\n                        originally golden background. This leads to the question of whether or not the\n                        azurite should be removed as it is not original, or should be kept as part of the\n                        panelâs history. To overcome this dilemma, this paper presents a methodological\n                        solution of approaching this problem by combining the knowledge of art historians,\n                        restorers and by integrating modern 3D technologies before, during, and after the\n                        restoration. By creating a modifiable digital model, a virtual restoration can\n                        potentially attribute to analyzing and visualizing optical changes due to restoration\n                        treatments. Additionally, multiple 3D-printed facsimiles physicalize these\n                        adaptations. A facsimileâs value is demonstrated by analyzing the diversity of\n                        meanings an artwork can have in terms of authenticity whilst respecting the artwork's\n                        material and social integrity. The 3D prints be decisive in the restoration of the\n                        panel.",
+    "publication_date": "2023-02-03",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "A Keyword\n                     \t\t\t\t\tAnalysis of âClimate Changeâ in Contemporary\n                     \t\t\t\t\tLiterary Studies, 2000-2022",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000672/000672.html",
+    "authors": "Matt Morgenstern, Purdue University",
+    "author_list": [
+      "Matt Morgenstern, Purdue University"
+    ],
+    "abstract": "In not only classrooms but also digital spaces, conceptual keywords are rich tools\n                        for scholarship, teaching, and research. This article analyzes âclimate changeâ as\n                        a keyword in contemporary literary studies to assess how the keyword's occurence in\n                        the MLA International Bibliography frames metadata engagement. Encouraging access\n                        to scholarship through effective keyword selection enables finding, citing, and responding\n                        to important scholarship. Among other fields, contemporary literary studies and the\n                        digital humanities will benefit from shared terms of engagement to encourage precision\n                        with terms in a variety of contexts. Drawing on bibliometric analysis tools, I analyze\n                        indexed citations from four academic journals: ISLE: Interdisciplinary Studies in Literature and Environment; Contemporary Literature; MFS Modern Fiction Studies; and PMLA: Publications of the Modern Language Association. Working with ISLE as a reference case and the latter three as test cases, I find\n                        that the occurence of âclimate changeâ as a keyword is less than that of a different,\n                        broader keyword: âenviromental crisis.â The disjunction in occurence rates between\n                        these two terms provides a keyword problematic that requires further review. For each\n                        corpus, I discuss the ramifications of this keyword problematic by highlighting significant\n                        intersections and disconnections. To conclude, I reflect on the benefits of standardized\n                        indexing practices for contemporary literary studies, the digital humanities, and\n                        emergent fields such as the digital environmental humanities.",
+    "publication_date": "2023-02-03",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  },
+  {
+    "year": 2023,
+    "volume": 17,
+    "issue": 1,
+    "issue_url": "https://dhq.digitalhumanities.org/vol/17/1/index.html",
+    "language": "en]Â",
+    "title": "The History of Digital History: A Review of Crymble (2021)",
+    "article_url": "https://dhq.digitalhumanities.org/vol/17/1/000653/000653.html",
+    "authors": "Helen B. Kampmann Marodin, University of South Carolina",
+    "author_list": [
+      "Helen B. Kampmann Marodin, University of South Carolina"
+    ],
+    "abstract": "In Technology and the Historian, Adam Crymble proposes a history of digital history, arguing that understanding the\n                        origins and rationale behind the disciplineâs development is necessary to lead conversations\n                        about its future.",
+    "publication_date": "2022-12-22",
+    "journal": "Digital Humanities Quarterly",
+    "volume_from_coins": "017",
+    "issue_from_coins": "1"
+  }
+]
